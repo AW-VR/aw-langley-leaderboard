@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-11-28T20:02:27.832Z",
+ "generatedAt": "2026-11-29T01:16:23.928Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -87,38 +87,52 @@
      },
      {
       "place": 2,
+      "name": "Steelborn",
+      "side": "red",
+      "raw": "Steelborn R",
+      "score": 3820
+     },
+     {
+      "place": 3,
       "name": "Magma Miners",
       "side": "red",
       "raw": "Magma Miners R",
       "score": 3809
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Storm Surge",
       "side": "red",
       "raw": "Storm Surge R",
       "score": 3265
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Frozen Fang",
       "side": "red",
       "raw": "Frozen Fang R",
       "score": 3181
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Echo Alliance",
       "side": "red",
       "raw": "Echo Alliance R",
       "score": 3104
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Iron Resolve",
       "side": "red",
       "raw": "Iron Resolve R",
       "score": 2830
+     },
+     {
+      "place": 8,
+      "name": "Lunar Lancers",
+      "side": "red",
+      "raw": "Lunar Lancers R",
+      "score": 2755
      }
     ]
    },
@@ -142,6 +156,14 @@
      },
      {
       "place": 3,
+      "name": "Lucas",
+      "team": "Lunar Lancers",
+      "side": "red",
+      "score": 2088,
+      "sessions": 1
+     },
+     {
+      "place": 4,
       "name": "William",
       "team": "The Nomads",
       "side": "red",
@@ -149,7 +171,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Armand",
       "team": "Magma Miners",
       "side": "red",
@@ -157,7 +179,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Daniel",
       "team": "The Nomads",
       "side": "red",
@@ -165,7 +187,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Raiane",
       "team": "Echo Alliance",
       "side": "red",
@@ -173,7 +195,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Egert",
       "team": "Echo Alliance",
       "side": "red",
@@ -181,31 +203,23 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 9,
+      "name": "Jv",
+      "team": "Steelborn",
+      "side": "red",
+      "score": 1102,
+      "sessions": 1
+     },
+     {
+      "place": 10,
       "name": "Tate",
       "team": "Iron Resolve",
       "side": "red",
       "score": 1089,
       "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Elliot",
-      "team": "The Nomads",
-      "side": "red",
-      "score": 1057,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Kristina",
-      "team": "Frozen Fang",
-      "side": "red",
-      "score": 853,
-      "sessions": 1
      }
     ],
-    "total": 26
+    "total": 33
    }
   },
   {
@@ -226,66 +240,66 @@
      },
      {
       "place": 2,
+      "name": "Night'S Fury",
+      "side": null,
+      "raw": "Night'S Fury",
+      "score": 94841
+     },
+     {
+      "place": 3,
       "name": "The Frostfire",
       "side": null,
       "raw": "The Frostfire",
       "score": 65646
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Titan Elite",
       "side": null,
       "raw": "Titan Elite",
       "score": 36776
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Burning Aces",
       "side": null,
       "raw": "Burning Aces",
       "score": 35025
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Solar Wraiths",
       "side": null,
       "raw": "Solar Wraiths",
       "score": 31854
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Cosmic Valor",
       "side": null,
       "raw": "Cosmic Valor",
       "score": 30139
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "The Untamed",
       "side": null,
       "raw": "The Untamed",
       "score": 28921
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Blue Vipers",
       "side": null,
       "raw": "Blue Vipers",
       "score": 28627
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "The Wildfire",
       "side": null,
       "raw": "The Wildfire",
       "score": 25368
-     },
-     {
-      "place": 10,
-      "name": "Dark Matter",
-      "side": null,
-      "raw": "Dark Matter",
-      "score": 19608
      }
     ]
    },
@@ -293,6 +307,14 @@
     "rows": [
      {
       "place": 1,
+      "name": "Ej",
+      "team": "Night'S Fury",
+      "side": null,
+      "score": 25140,
+      "sessions": 1
+     },
+     {
+      "place": 2,
       "name": "Jeff",
       "team": "Titan Elite",
       "side": null,
@@ -300,7 +322,23 @@
       "sessions": 1
      },
      {
-      "place": 2,
+      "place": 3,
+      "name": "Lorenz",
+      "team": "Night'S Fury",
+      "side": null,
+      "score": 20376,
+      "sessions": 1
+     },
+     {
+      "place": 4,
+      "name": "Jv",
+      "team": "Night'S Fury",
+      "side": null,
+      "score": 18627,
+      "sessions": 1
+     },
+     {
+      "place": 5,
       "name": "Prabjot",
       "team": "Burning Aces",
       "side": null,
@@ -308,7 +346,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 6,
       "name": "Marshal",
       "team": "The Frostfire",
       "side": null,
@@ -316,7 +354,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 7,
       "name": "Tyson",
       "team": "Blue Vipers",
       "side": null,
@@ -324,7 +362,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 8,
       "name": "Manjinder",
       "team": "Burning Aces",
       "side": null,
@@ -332,7 +370,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 9,
       "name": "Stefano",
       "team": "Cosmic Valor",
       "side": null,
@@ -340,39 +378,15 @@
       "sessions": 1
      },
      {
-      "place": 7,
-      "name": "Kayden",
-      "team": "The Frostfire",
-      "side": null,
-      "score": 16103,
-      "sessions": 1
-     },
-     {
-      "place": 8,
-      "name": "Cyrus",
-      "team": "The Frostfire",
-      "side": null,
-      "score": 15941,
-      "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Danielle",
-      "team": "The Frostfire",
-      "side": null,
-      "score": 15214,
-      "sessions": 1
-     },
-     {
       "place": 10,
-      "name": "Ruth",
-      "team": "The Untamed",
+      "name": "Elorick",
+      "team": "Night'S Fury",
       "side": null,
-      "score": 14499,
+      "score": 16177,
       "sessions": 1
      }
     ],
-    "total": 48
+    "total": 53
    }
   },
   {
