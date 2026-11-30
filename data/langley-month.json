@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-11-30T00:17:03.237Z",
+ "generatedAt": "2026-11-30T08:40:14.240Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -136,6 +136,13 @@
      },
      {
       "place": 9,
+      "name": "The Vulcans",
+      "side": "red",
+      "raw": "The Vulcans R",
+      "score": 2712
+     },
+     {
+      "place": 10,
       "name": "Rift Riders",
       "side": "red",
       "raw": "Rift Riders R",
@@ -163,6 +170,14 @@
      },
      {
       "place": 3,
+      "name": "Rick",
+      "team": "The Vulcans",
+      "side": "red",
+      "score": 2153,
+      "sessions": 1
+     },
+     {
+      "place": 4,
       "name": "Lucas",
       "team": "Lunar Lancers",
       "side": "red",
@@ -170,7 +185,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "William",
       "team": "The Nomads",
       "side": "red",
@@ -178,7 +193,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Armand",
       "team": "Magma Miners",
       "side": "red",
@@ -186,7 +201,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Daniel",
       "team": "The Nomads",
       "side": "red",
@@ -194,7 +209,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Raiane",
       "team": "Echo Alliance",
       "side": "red",
@@ -202,7 +217,7 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Egert",
       "team": "Echo Alliance",
       "side": "red",
@@ -210,23 +225,15 @@
       "sessions": 1
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Jv",
       "team": "Steelborn",
       "side": "red",
       "score": 1102,
       "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Tate",
-      "team": "Iron Resolve",
-      "side": "red",
-      "score": 1089,
-      "sessions": 1
      }
     ],
-    "total": 40
+    "total": 44
    }
   },
   {
