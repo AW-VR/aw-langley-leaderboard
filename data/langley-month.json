@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-01T11:52:08.942Z",
+ "generatedAt": "2026-12-02T10:54:11.307Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -14,59 +14,11 @@
    "image": "../img/kernel-survival-protocol.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/0dce09d6-f40b-11ed-a573-37ed5aeb30eb?modeId=SurvivalFactory&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Cosmic Valor",
-      "side": "red",
-      "raw": "Cosmic Valor R",
-      "score": 248
-     },
-     {
-      "place": 2,
-      "name": "Iron Shadows",
-      "side": "red",
-      "raw": "Iron Shadows R",
-      "score": 232
-     }
-    ]
+    "rows": []
    },
    "players": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Liam",
-      "team": "Cosmic Valor",
-      "side": "red",
-      "score": 174,
-      "sessions": 1
-     },
-     {
-      "place": 2,
-      "name": "Po",
-      "team": "Iron Shadows",
-      "side": "red",
-      "score": 122,
-      "sessions": 1
-     },
-     {
-      "place": 3,
-      "name": "Karen",
-      "team": "Iron Shadows",
-      "side": "red",
-      "score": 110,
-      "sessions": 1
-     },
-     {
-      "place": 4,
-      "name": "Mason",
-      "team": "Cosmic Valor",
-      "side": "red",
-      "score": 74,
-      "sessions": 1
-     }
-    ],
-    "total": 4
+    "rows": [],
+    "total": null
    }
   },
   {
@@ -77,163 +29,11 @@
    "image": "../img/kernel-safe-night-remake.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/0dce09d6-f40b-11ed-a573-37ed5aeb30eb?modeId=SurvivalSafeNight&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "The Nomads",
-      "side": "red",
-      "raw": "The Nomads R",
-      "score": 7529
-     },
-     {
-      "place": 2,
-      "name": "Steelborn",
-      "side": "red",
-      "raw": "Steelborn R",
-      "score": 3820
-     },
-     {
-      "place": 3,
-      "name": "Magma Miners",
-      "side": "red",
-      "raw": "Magma Miners R",
-      "score": 3809
-     },
-     {
-      "place": 4,
-      "name": "Storm Surge",
-      "side": "red",
-      "raw": "Storm Surge R",
-      "score": 3265
-     },
-     {
-      "place": 5,
-      "name": "Frozen Fang",
-      "side": "red",
-      "raw": "Frozen Fang R",
-      "score": 3181
-     },
-     {
-      "place": 6,
-      "name": "Echo Alliance",
-      "side": "red",
-      "raw": "Echo Alliance R",
-      "score": 3104
-     },
-     {
-      "place": 7,
-      "name": "Iron Resolve",
-      "side": "red",
-      "raw": "Iron Resolve R",
-      "score": 2830
-     },
-     {
-      "place": 8,
-      "name": "Lunar Lancers",
-      "side": "red",
-      "raw": "Lunar Lancers R",
-      "score": 2755
-     },
-     {
-      "place": 9,
-      "name": "The Vulcans",
-      "side": "red",
-      "raw": "The Vulcans R",
-      "score": 2712
-     },
-     {
-      "place": 10,
-      "name": "Rift Riders",
-      "side": "red",
-      "raw": "Rift Riders R",
-      "score": 279
-     }
-    ]
+    "rows": []
    },
    "players": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Brad",
-      "team": "Storm Surge",
-      "side": "red",
-      "score": 2661,
-      "sessions": 1
-     },
-     {
-      "place": 2,
-      "name": "Mckale",
-      "team": "Magma Miners",
-      "side": "red",
-      "score": 2176,
-      "sessions": 1
-     },
-     {
-      "place": 3,
-      "name": "Rick",
-      "team": "The Vulcans",
-      "side": "red",
-      "score": 2153,
-      "sessions": 1
-     },
-     {
-      "place": 4,
-      "name": "Lucas",
-      "team": "Lunar Lancers",
-      "side": "red",
-      "score": 2088,
-      "sessions": 1
-     },
-     {
-      "place": 5,
-      "name": "William",
-      "team": "The Nomads",
-      "side": "red",
-      "score": 1715,
-      "sessions": 1
-     },
-     {
-      "place": 6,
-      "name": "Armand",
-      "team": "Magma Miners",
-      "side": "red",
-      "score": 1508,
-      "sessions": 1
-     },
-     {
-      "place": 7,
-      "name": "Daniel",
-      "team": "The Nomads",
-      "side": "red",
-      "score": 1335,
-      "sessions": 1
-     },
-     {
-      "place": 8,
-      "name": "Raiane",
-      "team": "Echo Alliance",
-      "side": "red",
-      "score": 1164,
-      "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Egert",
-      "team": "Echo Alliance",
-      "side": "red",
-      "score": 1151,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Jv",
-      "team": "Steelborn",
-      "side": "red",
-      "score": 1102,
-      "sessions": 1
-     }
-    ],
-    "total": 44
+    "rows": [],
+    "total": null
    }
   },
   {
@@ -244,163 +44,11 @@
    "image": "../img/starbase-expedition.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/f72a0ae8-83fb-11ec-b677-036020e1a2e8?modeId=Story&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Quantum Crew",
-      "side": null,
-      "raw": "Quantum Crew",
-      "score": 107231
-     },
-     {
-      "place": 2,
-      "name": "Night'S Fury",
-      "side": null,
-      "raw": "Night'S Fury",
-      "score": 94841
-     },
-     {
-      "place": 3,
-      "name": "The Frostfire",
-      "side": null,
-      "raw": "The Frostfire",
-      "score": 65646
-     },
-     {
-      "place": 4,
-      "name": "Titan Elite",
-      "side": null,
-      "raw": "Titan Elite",
-      "score": 36776
-     },
-     {
-      "place": 5,
-      "name": "Burning Aces",
-      "side": null,
-      "raw": "Burning Aces",
-      "score": 35025
-     },
-     {
-      "place": 6,
-      "name": "Solar Wraiths",
-      "side": null,
-      "raw": "Solar Wraiths",
-      "score": 31854
-     },
-     {
-      "place": 7,
-      "name": "Cosmic Valor",
-      "side": null,
-      "raw": "Cosmic Valor",
-      "score": 30139
-     },
-     {
-      "place": 8,
-      "name": "The Untamed",
-      "side": null,
-      "raw": "The Untamed",
-      "score": 28921
-     },
-     {
-      "place": 9,
-      "name": "Blue Vipers",
-      "side": null,
-      "raw": "Blue Vipers",
-      "score": 28627
-     },
-     {
-      "place": 10,
-      "name": "The Wildfire",
-      "side": null,
-      "raw": "The Wildfire",
-      "score": 25368
-     }
-    ]
+    "rows": []
    },
    "players": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Ej",
-      "team": "Night'S Fury",
-      "side": null,
-      "score": 25140,
-      "sessions": 1
-     },
-     {
-      "place": 2,
-      "name": "Jeff",
-      "team": "Titan Elite",
-      "side": null,
-      "score": 21658,
-      "sessions": 1
-     },
-     {
-      "place": 3,
-      "name": "Lorenz",
-      "team": "Night'S Fury",
-      "side": null,
-      "score": 20376,
-      "sessions": 1
-     },
-     {
-      "place": 4,
-      "name": "Jv",
-      "team": "Night'S Fury",
-      "side": null,
-      "score": 18627,
-      "sessions": 1
-     },
-     {
-      "place": 5,
-      "name": "Prabjot",
-      "team": "Burning Aces",
-      "side": null,
-      "score": 18460,
-      "sessions": 1
-     },
-     {
-      "place": 6,
-      "name": "Marshal",
-      "team": "The Frostfire",
-      "side": null,
-      "score": 18388,
-      "sessions": 1
-     },
-     {
-      "place": 7,
-      "name": "Tyson",
-      "team": "Blue Vipers",
-      "side": null,
-      "score": 18284,
-      "sessions": 1
-     },
-     {
-      "place": 8,
-      "name": "Manjinder",
-      "team": "Burning Aces",
-      "side": null,
-      "score": 16565,
-      "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Stefano",
-      "team": "Cosmic Valor",
-      "side": null,
-      "score": 16410,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Elorick",
-      "team": "Night'S Fury",
-      "side": null,
-      "score": 16177,
-      "sessions": 1
-     }
-    ],
-    "total": 53
+    "rows": [],
+    "total": null
    }
   },
   {
@@ -411,135 +59,11 @@
    "image": "../img/starbase-survival.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/f72a0ae8-83fb-11ec-b677-036020e1a2e8?modeId=SwarmIncoming&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "The Frostfire",
-      "side": null,
-      "raw": "The Frostfire",
-      "score": 79977
-     },
-     {
-      "place": 2,
-      "name": "Wild Horizons",
-      "side": null,
-      "raw": "Wild Horizons",
-      "score": 17608
-     },
-     {
-      "place": 3,
-      "name": "Titan Elite",
-      "side": null,
-      "raw": "Titan Elite",
-      "score": 15468
-     },
-     {
-      "place": 4,
-      "name": "Cosmic Valor",
-      "side": null,
-      "raw": "Cosmic Valor",
-      "score": 10691
-     },
-     {
-      "place": 5,
-      "name": "The Wildfire",
-      "side": null,
-      "raw": "The Wildfire",
-      "score": 5538
-     },
-     {
-      "place": 6,
-      "name": "The Avalanche",
-      "side": null,
-      "raw": "The Avalanche",
-      "score": 4079
-     }
-    ]
+    "rows": []
    },
    "players": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Kayden",
-      "team": "The Frostfire",
-      "side": null,
-      "score": 22919,
-      "sessions": 1
-     },
-     {
-      "place": 2,
-      "name": "Cyrus",
-      "team": "The Frostfire",
-      "side": null,
-      "score": 21013,
-      "sessions": 1
-     },
-     {
-      "place": 3,
-      "name": "Marshal",
-      "team": "The Frostfire",
-      "side": null,
-      "score": 18056,
-      "sessions": 1
-     },
-     {
-      "place": 4,
-      "name": "Danielle",
-      "team": "The Frostfire",
-      "side": null,
-      "score": 17989,
-      "sessions": 1
-     },
-     {
-      "place": 5,
-      "name": "Evan",
-      "team": "Titan Elite",
-      "side": null,
-      "score": 11778,
-      "sessions": 1
-     },
-     {
-      "place": 6,
-      "name": "Logan",
-      "team": "Wild Horizons",
-      "side": null,
-      "score": 9999,
-      "sessions": 1
-     },
-     {
-      "place": 7,
-      "name": "Jen",
-      "team": "Wild Horizons",
-      "side": null,
-      "score": 7609,
-      "sessions": 1
-     },
-     {
-      "place": 8,
-      "name": "Tanvir",
-      "team": "Cosmic Valor",
-      "side": null,
-      "score": 5711,
-      "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Warris",
-      "team": "Cosmic Valor",
-      "side": null,
-      "score": 4980,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Ryan",
-      "team": "The Wildfire",
-      "side": null,
-      "score": 3925,
-      "sessions": 1
-     }
-    ],
-    "total": 15
+    "rows": [],
+    "total": null
    }
   },
   {
@@ -550,83 +74,11 @@
    "image": "../img/shmooter-invasion.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/155018a8-0876-11eb-93d4-17c1d1ba34a3?modeId=Invasion&aggByExtraScoreId=TeamRaw&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Iron Legion",
-      "side": "blue",
-      "raw": "Iron Legion B",
-      "score": 18100
-     },
-     {
-      "place": 2,
-      "name": "Blue Vipers",
-      "side": "blue",
-      "raw": "Blue Vipers B",
-      "score": 3700
-     }
-    ]
+    "rows": []
    },
    "players": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Ryan",
-      "team": "Iron Legion",
-      "side": "blue",
-      "score": 140,
-      "sessions": 1
-     },
-     {
-      "place": 2,
-      "name": "Ariya",
-      "team": "Iron Legion",
-      "side": "blue",
-      "score": 84,
-      "sessions": 1
-     },
-     {
-      "place": 3,
-      "name": "Arian",
-      "team": "Iron Legion",
-      "side": "blue",
-      "score": 78,
-      "sessions": 1
-     },
-     {
-      "place": 4,
-      "name": "Ashton",
-      "team": "Iron Legion",
-      "side": "blue",
-      "score": 60,
-      "sessions": 1
-     },
-     {
-      "place": 5,
-      "name": "Luke",
-      "team": "Blue Vipers",
-      "side": "blue",
-      "score": 33,
-      "sessions": 1
-     },
-     {
-      "place": 6,
-      "name": "Collin",
-      "team": "Blue Vipers",
-      "side": "blue",
-      "score": 24,
-      "sessions": 1
-     },
-     {
-      "place": 7,
-      "name": "Maverick",
-      "team": "Blue Vipers",
-      "side": "blue",
-      "score": 17,
-      "sessions": 1
-     }
-    ],
-    "total": 7
+    "rows": [],
+    "total": null
    }
   },
   {
@@ -637,163 +89,11 @@
    "image": "../img/safe-night.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/66d030c4-fc26-11eb-b33e-1b4429da219b?country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "The Eclipse",
-      "side": null,
-      "raw": "The Eclipse",
-      "score": 7785
-     },
-     {
-      "place": 2,
-      "name": "Solar Wraiths",
-      "side": null,
-      "raw": "Solar Wraiths",
-      "score": 5345
-     },
-     {
-      "place": 3,
-      "name": "Phoenix Fire",
-      "side": null,
-      "raw": "Phoenix Fire",
-      "score": 3110
-     },
-     {
-      "place": 4,
-      "name": "Cosmic Valor",
-      "side": null,
-      "raw": "Cosmic Valor",
-      "score": 3010
-     },
-     {
-      "place": 5,
-      "name": "The Avalanche",
-      "side": null,
-      "raw": "The Avalanche",
-      "score": 2110
-     },
-     {
-      "place": 6,
-      "name": "Night'S Fury",
-      "side": null,
-      "raw": "Night'S Fury",
-      "score": 1875
-     },
-     {
-      "place": 7,
-      "name": "Wild Horizons",
-      "side": null,
-      "raw": "Wild Horizons",
-      "score": 1800
-     },
-     {
-      "place": 8,
-      "name": "Chaos Crew",
-      "side": null,
-      "raw": "Chaos Crew",
-      "score": 1770
-     },
-     {
-      "place": 9,
-      "name": "Sonic Strike",
-      "side": null,
-      "raw": "Sonic Strike",
-      "score": 1745
-     },
-     {
-      "place": 10,
-      "name": "The Eclipsers",
-      "side": null,
-      "raw": "The Eclipsers",
-      "score": 1570
-     }
-    ]
+    "rows": []
    },
    "players": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Tanvir",
-      "team": "Cosmic Valor",
-      "side": null,
-      "score": 1570,
-      "sessions": 1
-     },
-     {
-      "place": 2,
-      "name": "Warris",
-      "team": "Cosmic Valor",
-      "side": null,
-      "score": 1490,
-      "sessions": 1
-     },
-     {
-      "place": 3,
-      "name": "Arshdip",
-      "team": "Chaos Crew",
-      "side": null,
-      "score": 1365,
-      "sessions": 1
-     },
-     {
-      "place": 4,
-      "name": "Mangal",
-      "team": "Night'S Fury",
-      "side": null,
-      "score": 1205,
-      "sessions": 1
-     },
-     {
-      "place": 5,
-      "name": "Aaron",
-      "team": "The Eclipse",
-      "side": null,
-      "score": 1180,
-      "sessions": 1
-     },
-     {
-      "place": 6,
-      "name": "Sahaj",
-      "team": "The Avalanche",
-      "side": null,
-      "score": 1110,
-      "sessions": 1
-     },
-     {
-      "place": 7,
-      "name": "Riftbolt",
-      "team": "Solar Wraiths",
-      "side": null,
-      "score": 1070,
-      "sessions": 2
-     },
-     {
-      "place": 8,
-      "name": "Skylight",
-      "team": "Solar Wraiths",
-      "side": null,
-      "score": 1045,
-      "sessions": 2
-     },
-     {
-      "place": 9,
-      "name": "Jen",
-      "team": "Wild Horizons",
-      "side": null,
-      "score": 1025,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Joshua",
-      "team": "The Avalanche",
-      "side": null,
-      "score": 1020,
-      "sessions": 1
-     }
-    ],
-    "total": 46
+    "rows": [],
+    "total": null
    }
   },
   {
@@ -819,75 +119,11 @@
    "image": "../img/ghost-tower-fishing.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/84bca034-5dd3-11ee-a5c2-b372fba7cb83?modeId=Fishing&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Tidal Titans",
-      "side": null,
-      "raw": "Tidal Titans",
-      "score": 88
-     },
-     {
-      "place": 2,
-      "name": "Tidal Tempest",
-      "side": null,
-      "raw": "Tidal Tempest",
-      "score": 37
-     }
-    ]
+    "rows": []
    },
    "players": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Manny",
-      "team": "Tidal Titans",
-      "side": null,
-      "score": 56,
-      "sessions": 1
-     },
-     {
-      "place": 2,
-      "name": "Sajan",
-      "team": "Tidal Titans",
-      "side": null,
-      "score": 31,
-      "sessions": 1
-     },
-     {
-      "place": 3,
-      "name": "Kervin",
-      "team": "Tidal Tempest",
-      "side": null,
-      "score": 19,
-      "sessions": 1
-     },
-     {
-      "place": 4,
-      "name": "Lily",
-      "team": "Tidal Tempest",
-      "side": null,
-      "score": 11,
-      "sessions": 1
-     },
-     {
-      "place": 5,
-      "name": "Josaih",
-      "team": "Tidal Tempest",
-      "side": null,
-      "score": 7,
-      "sessions": 1
-     },
-     {
-      "place": 6,
-      "name": "Parm",
-      "team": "Tidal Titans",
-      "side": null,
-      "score": 1,
-      "sessions": 1
-     }
-    ],
-    "total": 6
+    "rows": [],
+    "total": null
    }
   },
   {
@@ -898,75 +134,11 @@
    "image": "../img/ghost-tower-hunting.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/84bca034-5dd3-11ee-a5c2-b372fba7cb83?modeId=GhostMansion&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Tidal Titans",
-      "side": null,
-      "raw": "Tidal Titans",
-      "score": 393
-     },
-     {
-      "place": 2,
-      "name": "Tidal Tempest",
-      "side": null,
-      "raw": "Tidal Tempest",
-      "score": 366
-     }
-    ]
+    "rows": []
    },
    "players": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Parm",
-      "team": "Tidal Titans",
-      "side": null,
-      "score": 159,
-      "sessions": 1
-     },
-     {
-      "place": 2,
-      "name": "Lily",
-      "team": "Tidal Tempest",
-      "side": null,
-      "score": 134,
-      "sessions": 1
-     },
-     {
-      "place": 3,
-      "name": "Kervin",
-      "team": "Tidal Tempest",
-      "side": null,
-      "score": 132,
-      "sessions": 1
-     },
-     {
-      "place": 4,
-      "name": "Manny",
-      "team": "Tidal Titans",
-      "side": null,
-      "score": 125,
-      "sessions": 1
-     },
-     {
-      "place": 5,
-      "name": "Sajan",
-      "team": "Tidal Titans",
-      "side": null,
-      "score": 109,
-      "sessions": 1
-     },
-     {
-      "place": 6,
-      "name": "Josaih",
-      "team": "Tidal Tempest",
-      "side": null,
-      "score": 100,
-      "sessions": 1
-     }
-    ],
-    "total": 6
+    "rows": [],
+    "total": null
    }
   },
   {
@@ -977,75 +149,11 @@
    "image": "../img/ghost-tower-miners.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/84bca034-5dd3-11ee-a5c2-b372fba7cb83?modeId=Miners&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Tidal Titans",
-      "side": null,
-      "raw": "Tidal Titans",
-      "score": 1737
-     },
-     {
-      "place": 2,
-      "name": "Tidal Tempest",
-      "side": null,
-      "raw": "Tidal Tempest",
-      "score": 1622
-     }
-    ]
+    "rows": []
    },
    "players": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Kervin",
-      "team": "Tidal Tempest",
-      "side": null,
-      "score": 777,
-      "sessions": 1
-     },
-     {
-      "place": 2,
-      "name": "Parm",
-      "team": "Tidal Titans",
-      "side": null,
-      "score": 706,
-      "sessions": 1
-     },
-     {
-      "place": 3,
-      "name": "Lily",
-      "team": "Tidal Tempest",
-      "side": null,
-      "score": 544,
-      "sessions": 1
-     },
-     {
-      "place": 4,
-      "name": "Manny",
-      "team": "Tidal Titans",
-      "side": null,
-      "score": 527,
-      "sessions": 1
-     },
-     {
-      "place": 5,
-      "name": "Sajan",
-      "team": "Tidal Titans",
-      "side": null,
-      "score": 504,
-      "sessions": 1
-     },
-     {
-      "place": 6,
-      "name": "Josaih",
-      "team": "Tidal Tempest",
-      "side": null,
-      "score": 301,
-      "sessions": 1
-     }
-    ],
-    "total": 6
+    "rows": [],
+    "total": null
    }
   },
   {
@@ -1056,36 +164,11 @@
    "image": "../img/ghost-tower-tavern.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/84bca034-5dd3-11ee-a5c2-b372fba7cb83?modeId=TavernV2&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "The Forge",
-      "side": null,
-      "raw": "The Forge",
-      "score": 114
-     }
-    ]
+    "rows": []
    },
    "players": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Darla",
-      "team": "The Forge",
-      "side": null,
-      "score": 57,
-      "sessions": 1
-     },
-     {
-      "place": 1,
-      "name": "Akhtar",
-      "team": "The Forge",
-      "side": null,
-      "score": 57,
-      "sessions": 1
-     }
-    ],
-    "total": 2
+    "rows": [],
+    "total": null
    }
   },
   {
@@ -1096,36 +179,11 @@
    "image": "../img/ghost-tower-harvest.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/84bca034-5dd3-11ee-a5c2-b372fba7cb83?modeId=Harvest&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "The Forge",
-      "side": null,
-      "raw": "The Forge",
-      "score": 265
-     }
-    ]
+    "rows": []
    },
    "players": {
-    "rows": [
-     {
-      "place": 1,
-      "name": "Akhtar",
-      "team": "The Forge",
-      "side": null,
-      "score": 175,
-      "sessions": 1
-     },
-     {
-      "place": 2,
-      "name": "Darla",
-      "team": "The Forge",
-      "side": null,
-      "score": 90,
-      "sessions": 1
-     }
-    ],
-    "total": 2
+    "rows": [],
+    "total": null
    }
   }
  ]
