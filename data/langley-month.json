@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-02T10:54:11.307Z",
+ "generatedAt": "2026-12-03T13:26:12.053Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -29,11 +29,52 @@
    "image": "../img/kernel-safe-night-remake.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/0dce09d6-f40b-11ed-a573-37ed5aeb30eb?modeId=SurvivalSafeNight&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": []
+    "rows": [
+     {
+      "place": 1,
+      "name": "Frozen Armada",
+      "side": "red",
+      "raw": "Frozen Armada R",
+      "score": 2747
+     }
+    ]
    },
    "players": {
-    "rows": [],
-    "total": null
+    "rows": [
+     {
+      "place": 1,
+      "name": "Sahaj",
+      "team": "Frozen Armada",
+      "side": "red",
+      "score": 1111,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Sarab",
+      "team": "Frozen Armada",
+      "side": "red",
+      "score": 1024,
+      "sessions": 1
+     },
+     {
+      "place": 3,
+      "name": "Eathen",
+      "team": "Frozen Armada",
+      "side": "red",
+      "score": 611,
+      "sessions": 1
+     },
+     {
+      "place": 4,
+      "name": "Zeon",
+      "team": "Frozen Armada",
+      "side": "red",
+      "score": 1,
+      "sessions": 1
+     }
+    ],
+    "total": 4
    }
   },
   {
