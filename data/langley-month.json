@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-06T00:05:28.592Z",
+ "generatedAt": "2026-12-06T07:33:30.261Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -32,10 +32,31 @@
     "rows": [
      {
       "place": 1,
+      "name": "Quantum Quest B & Quantum Quest",
+      "side": "red",
+      "raw": "Quantum Quest B & Quantum Quest R",
+      "score": 3954
+     },
+     {
+      "place": 2,
       "name": "Frozen Armada",
       "side": "red",
       "raw": "Frozen Armada R",
       "score": 2747
+     },
+     {
+      "place": 3,
+      "name": "Rogue Rangers",
+      "side": "red",
+      "raw": "Rogue Rangers R",
+      "score": 559
+     },
+     {
+      "place": 4,
+      "name": "Rogue Rangers B & Rogue Rangers",
+      "side": "red",
+      "raw": "Rogue Rangers B & Rogue Rangers R",
+      "score": 0
      }
     ]
    },
@@ -43,6 +64,14 @@
     "rows": [
      {
       "place": 1,
+      "name": "Jude",
+      "team": "Quantum Quest B & Quantum Quest",
+      "side": "red",
+      "score": 1461,
+      "sessions": 1
+     },
+     {
+      "place": 2,
       "name": "Sahaj",
       "team": "Frozen Armada",
       "side": "red",
@@ -50,7 +79,7 @@
       "sessions": 1
      },
      {
-      "place": 2,
+      "place": 3,
       "name": "Sarab",
       "team": "Frozen Armada",
       "side": "red",
@@ -58,7 +87,23 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 4,
+      "name": "Dylan",
+      "team": "Quantum Quest B & Quantum Quest",
+      "side": "red",
+      "score": 934,
+      "sessions": 1
+     },
+     {
+      "place": 5,
+      "name": "Carter",
+      "team": "Quantum Quest B & Quantum Quest",
+      "side": "red",
+      "score": 799,
+      "sessions": 1
+     },
+     {
+      "place": 6,
       "name": "Eathen",
       "team": "Frozen Armada",
       "side": "red",
@@ -66,15 +111,39 @@
       "sessions": 1
      },
      {
-      "place": 4,
-      "name": "Zeon",
-      "team": "Frozen Armada",
+      "place": 7,
+      "name": "Deacon",
+      "team": "Quantum Quest B & Quantum Quest",
       "side": "red",
-      "score": 1,
+      "score": 461,
+      "sessions": 1
+     },
+     {
+      "place": 8,
+      "name": "Asher",
+      "team": "Quantum Quest B & Quantum Quest",
+      "side": "red",
+      "score": 299,
+      "sessions": 1
+     },
+     {
+      "place": 9,
+      "name": "Corey",
+      "team": "Rogue Rangers",
+      "side": "red",
+      "score": 278,
+      "sessions": 1
+     },
+     {
+      "place": 10,
+      "name": "Judah",
+      "team": "Rogue Rangers",
+      "side": "red",
+      "score": 87,
       "sessions": 1
      }
     ],
-    "total": 4
+    "total": 23
    }
   },
   {
@@ -85,11 +154,60 @@
    "image": "../img/starbase-expedition.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/f72a0ae8-83fb-11ec-b677-036020e1a2e8?modeId=Story&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": []
+    "rows": [
+     {
+      "place": 1,
+      "name": "Quantum Quest",
+      "side": null,
+      "raw": "Quantum Quest",
+      "score": 65719
+     }
+    ]
    },
    "players": {
-    "rows": [],
-    "total": null
+    "rows": [
+     {
+      "place": 1,
+      "name": "Declan",
+      "team": "Quantum Quest",
+      "side": null,
+      "score": 23206,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Dominic",
+      "team": "Quantum Quest",
+      "side": null,
+      "score": 15699,
+      "sessions": 1
+     },
+     {
+      "place": 3,
+      "name": "Jeremy",
+      "team": "Quantum Quest",
+      "side": null,
+      "score": 12432,
+      "sessions": 1
+     },
+     {
+      "place": 4,
+      "name": "Easin",
+      "team": "Quantum Quest",
+      "side": null,
+      "score": 9775,
+      "sessions": 1
+     },
+     {
+      "place": 5,
+      "name": "Brandon",
+      "team": "Quantum Quest",
+      "side": null,
+      "score": 4607,
+      "sessions": 1
+     }
+    ],
+    "total": 5
    }
   },
   {
@@ -100,11 +218,60 @@
    "image": "../img/starbase-survival.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/f72a0ae8-83fb-11ec-b677-036020e1a2e8?modeId=SwarmIncoming&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": []
+    "rows": [
+     {
+      "place": 1,
+      "name": "Quantum Quest",
+      "side": null,
+      "raw": "Quantum Quest",
+      "score": 78041
+     }
+    ]
    },
    "players": {
-    "rows": [],
-    "total": null
+    "rows": [
+     {
+      "place": 1,
+      "name": "Declan",
+      "team": "Quantum Quest",
+      "side": null,
+      "score": 21403,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Dominic",
+      "team": "Quantum Quest",
+      "side": null,
+      "score": 15771,
+      "sessions": 1
+     },
+     {
+      "place": 3,
+      "name": "Jeremy",
+      "team": "Quantum Quest",
+      "side": null,
+      "score": 15118,
+      "sessions": 1
+     },
+     {
+      "place": 4,
+      "name": "Easin",
+      "team": "Quantum Quest",
+      "side": null,
+      "score": 13156,
+      "sessions": 1
+     },
+     {
+      "place": 5,
+      "name": "Brandon",
+      "team": "Quantum Quest",
+      "side": null,
+      "score": 12593,
+      "sessions": 1
+     }
+    ],
+    "total": 5
    }
   },
   {
