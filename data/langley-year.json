@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "year",
  "periodLabel": "This year",
- "generatedAt": "2026-12-06T07:33:25.359Z",
+ "generatedAt": "2026-12-06T17:09:47.829Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -671,7 +671,7 @@
       "sessions": 1
      }
     ],
-    "total": 245
+    "total": 250
    }
   },
   {
@@ -859,66 +859,66 @@
      },
      {
       "place": 2,
+      "name": "Rogue Rangers",
+      "side": null,
+      "raw": "Rogue Rangers",
+      "score": 17160
+     },
+     {
+      "place": 3,
       "name": "Titan Elite",
       "side": null,
       "raw": "Titan Elite",
       "score": 14325
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Stormbringers",
       "side": null,
       "raw": "Stormbringers",
       "score": 13670
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Nexus Knights",
       "side": null,
       "raw": "Nexus Knights",
       "score": 11595
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Solar Surge",
       "side": null,
       "raw": "Solar Surge",
       "score": 10525
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Quantum Quest",
       "side": null,
       "raw": "Quantum Quest",
       "score": 10375
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "The Untamed",
       "side": null,
       "raw": "The Untamed",
       "score": 9760
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "The Luminance",
       "side": null,
       "raw": "The Luminance",
       "score": 9120
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Rift Riders",
       "side": null,
       "raw": "Rift Riders",
       "score": 9015
-     },
-     {
-      "place": 10,
-      "name": "Sky Guardians",
-      "side": null,
-      "raw": "Sky Guardians",
-      "score": 8415
      }
     ]
    },
@@ -926,6 +926,14 @@
     "rows": [
      {
       "place": 1,
+      "name": "Cupid",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 2885,
+      "sessions": 2
+     },
+     {
+      "place": 2,
       "name": "Emberstrike",
       "team": "Stormbringers",
       "side": null,
@@ -933,7 +941,7 @@
       "sessions": 9
      },
      {
-      "place": 2,
+      "place": 3,
       "name": "Echo Flame",
       "team": "Starlit Storm",
       "side": null,
@@ -941,7 +949,7 @@
       "sessions": 2
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Echojump",
       "team": "Starlit Storm",
       "side": null,
@@ -949,7 +957,7 @@
       "sessions": 2
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Ben",
       "team": "The Luminous",
       "side": null,
@@ -957,7 +965,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Emmet",
       "team": "Quantum Quest",
       "side": null,
@@ -965,7 +973,7 @@
       "sessions": 2
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Steven T",
       "team": "Titan Elite",
       "side": null,
@@ -973,7 +981,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Aaron",
       "team": "The Eclipse",
       "side": null,
@@ -981,31 +989,23 @@
       "sessions": 2
      },
      {
-      "place": 8,
+      "place": 9,
+      "name": "Rudolph",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 2030,
+      "sessions": 2
+     },
+     {
+      "place": 10,
       "name": "Chad",
       "team": "Tidebreakers",
       "side": null,
       "score": 2025,
       "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Thomas",
-      "team": "Titan Elite",
-      "side": null,
-      "score": 1985,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Hudson",
-      "team": "Stormbringers",
-      "side": null,
-      "score": 1970,
-      "sessions": 2
      }
     ],
-    "total": 445
+    "total": 459
    }
   },
   {
@@ -1459,19 +1459,19 @@
      },
      {
       "place": 5,
-      "name": "Emberstrike",
-      "team": "Stormbringers",
-      "side": null,
-      "score": 185,
-      "sessions": 3
-     },
-     {
-      "place": 5,
       "name": "Riftfall",
       "team": "Shadow Squad",
       "side": null,
       "score": 185,
       "sessions": 4
+     },
+     {
+      "place": 5,
+      "name": "Emberstrike",
+      "team": "Stormbringers",
+      "side": null,
+      "score": 185,
+      "sessions": 3
      },
      {
       "place": 6,
@@ -1761,7 +1761,7 @@
     "rows": [
      {
       "place": 1,
-      "name": "Brynly",
+      "name": "Andy",
       "team": "Shadowflare",
       "side": null,
       "score": 130,
@@ -1769,7 +1769,7 @@
      },
      {
       "place": 1,
-      "name": "Andy",
+      "name": "Brynly",
       "team": "Shadowflare",
       "side": null,
       "score": 130,
@@ -1833,7 +1833,7 @@
      },
      {
       "place": 5,
-      "name": "Lennyn",
+      "name": "Maybelle",
       "team": "The Untamed",
       "side": null,
       "score": 59,

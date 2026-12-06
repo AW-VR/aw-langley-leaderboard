@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "all",
  "periodLabel": "All time",
- "generatedAt": "2026-12-06T07:33:19.283Z",
+ "generatedAt": "2026-12-06T17:09:42.101Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -671,7 +671,7 @@
       "sessions": 1
      }
     ],
-    "total": 391
+    "total": 396
    }
   },
   {
@@ -859,66 +859,66 @@
      },
      {
       "place": 2,
+      "name": "Rogue Rangers",
+      "side": null,
+      "raw": "Rogue Rangers",
+      "score": 17160
+     },
+     {
+      "place": 3,
       "name": "Titan Elite",
       "side": null,
       "raw": "Titan Elite",
       "score": 14325
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Sf Legacy",
       "side": null,
       "raw": "Sf Legacy",
       "score": 14265
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Stormbringers",
       "side": null,
       "raw": "Stormbringers",
       "score": 13825
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Aw",
       "side": null,
       "raw": "Aw",
       "score": 12280
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Nexus Knights",
       "side": null,
       "raw": "Nexus Knights",
       "score": 11595
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Quantum Quest",
       "side": null,
       "raw": "Quantum Quest",
       "score": 10630
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Team Taegan",
       "side": null,
       "raw": "Team Taegan",
       "score": 10580
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Solar Surge",
       "side": null,
       "raw": "Solar Surge",
       "score": 10525
-     },
-     {
-      "place": 10,
-      "name": "Sapphire",
-      "side": null,
-      "raw": "Sapphire",
-      "score": 10235
      }
     ]
    },
@@ -958,6 +958,14 @@
      },
      {
       "place": 5,
+      "name": "Cupid",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 2885,
+      "sessions": 2
+     },
+     {
+      "place": 6,
       "name": "Harman",
       "team": "Aw",
       "side": null,
@@ -965,7 +973,7 @@
       "sessions": 2
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Ashu",
       "team": "Brar",
       "side": null,
@@ -973,7 +981,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Emberstrike",
       "team": "Stormbringers",
       "side": null,
@@ -981,7 +989,7 @@
       "sessions": 9
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Jasmeen",
       "team": "Gray Gang",
       "side": null,
@@ -989,23 +997,15 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Jacob",
       "team": "Sapphire",
       "side": null,
       "score": 2800,
       "sessions": 2
-     },
-     {
-      "place": 9,
-      "name": "Ainsley",
-      "team": "The Crow Club",
-      "side": null,
-      "score": 2795,
-      "sessions": 1
      }
     ],
-    "total": 1130
+    "total": 1144
    }
   },
   {
@@ -1459,19 +1459,19 @@
      },
      {
       "place": 5,
-      "name": "Riftfall",
-      "team": "Shadow Squad",
-      "side": null,
-      "score": 185,
-      "sessions": 4
-     },
-     {
-      "place": 5,
       "name": "Emberstrike",
       "team": "Stormbringers",
       "side": null,
       "score": 185,
       "sessions": 3
+     },
+     {
+      "place": 5,
+      "name": "Riftfall",
+      "team": "Shadow Squad",
+      "side": null,
+      "score": 185,
+      "sessions": 4
      },
      {
       "place": 6,
@@ -1491,19 +1491,19 @@
      },
      {
       "place": 8,
-      "name": "Radiant Flow",
-      "team": "Wild Horizons",
-      "side": null,
-      "score": 174,
-      "sessions": 2
-     },
-     {
-      "place": 8,
       "name": "Ember",
       "team": "Solar Surge",
       "side": null,
       "score": 174,
       "sessions": 1
+     },
+     {
+      "place": 8,
+      "name": "Radiant Flow",
+      "team": "Wild Horizons",
+      "side": null,
+      "score": 174,
+      "sessions": 2
      }
     ],
     "total": 223
@@ -1793,14 +1793,6 @@
      },
      {
       "place": 3,
-      "name": "Jumana",
-      "team": "The Ascenders",
-      "side": null,
-      "score": 90,
-      "sessions": 1
-     },
-     {
-      "place": 3,
       "name": "Alefiyah",
       "team": "The Ascenders",
       "side": null,
@@ -1808,8 +1800,16 @@
       "sessions": 1
      },
      {
+      "place": 3,
+      "name": "Jumana",
+      "team": "The Ascenders",
+      "side": null,
+      "score": 90,
+      "sessions": 1
+     },
+     {
       "place": 4,
-      "name": "Daelin",
+      "name": "Patrick",
       "team": "The New Dawn",
       "side": null,
       "score": 88,
@@ -1817,7 +1817,7 @@
      },
      {
       "place": 4,
-      "name": "Patrick",
+      "name": "Daelin",
       "team": "The New Dawn",
       "side": null,
       "score": 88,

@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-06T07:33:30.261Z",
+ "generatedAt": "2026-12-06T17:09:52.917Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -39,17 +39,17 @@
      },
      {
       "place": 2,
+      "name": "Rogue Rangers",
+      "side": "red",
+      "raw": "Rogue Rangers R",
+      "score": 3558
+     },
+     {
+      "place": 3,
       "name": "Frozen Armada",
       "side": "red",
       "raw": "Frozen Armada R",
       "score": 2747
-     },
-     {
-      "place": 3,
-      "name": "Rogue Rangers",
-      "side": "red",
-      "raw": "Rogue Rangers R",
-      "score": 559
      },
      {
       "place": 4,
@@ -64,6 +64,14 @@
     "rows": [
      {
       "place": 1,
+      "name": "Corey",
+      "team": "Rogue Rangers",
+      "side": "red",
+      "score": 1743,
+      "sessions": 1
+     },
+     {
+      "place": 2,
       "name": "Jude",
       "team": "Quantum Quest B & Quantum Quest",
       "side": "red",
@@ -71,7 +79,7 @@
       "sessions": 1
      },
      {
-      "place": 2,
+      "place": 3,
       "name": "Sahaj",
       "team": "Frozen Armada",
       "side": "red",
@@ -79,7 +87,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Sarab",
       "team": "Frozen Armada",
       "side": "red",
@@ -87,7 +95,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Dylan",
       "team": "Quantum Quest B & Quantum Quest",
       "side": "red",
@@ -95,7 +103,15 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
+      "name": "Aydin",
+      "team": "Rogue Rangers",
+      "side": "red",
+      "score": 849,
+      "sessions": 1
+     },
+     {
+      "place": 7,
       "name": "Carter",
       "team": "Quantum Quest B & Quantum Quest",
       "side": "red",
@@ -103,7 +119,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 8,
       "name": "Eathen",
       "team": "Frozen Armada",
       "side": "red",
@@ -111,35 +127,19 @@
       "sessions": 1
      },
      {
-      "place": 7,
-      "name": "Deacon",
-      "team": "Quantum Quest B & Quantum Quest",
-      "side": "red",
-      "score": 461,
-      "sessions": 1
-     },
-     {
-      "place": 8,
-      "name": "Asher",
-      "team": "Quantum Quest B & Quantum Quest",
-      "side": "red",
-      "score": 299,
-      "sessions": 1
-     },
-     {
       "place": 9,
-      "name": "Corey",
+      "name": "Mason",
       "team": "Rogue Rangers",
       "side": "red",
-      "score": 278,
+      "score": 597,
       "sessions": 1
      },
      {
       "place": 10,
-      "name": "Judah",
-      "team": "Rogue Rangers",
+      "name": "Deacon",
+      "team": "Quantum Quest B & Quantum Quest",
       "side": "red",
-      "score": 87,
+      "score": 461,
       "sessions": 1
      }
     ],
@@ -225,6 +225,13 @@
       "side": null,
       "raw": "Quantum Quest",
       "score": 78041
+     },
+     {
+      "place": 2,
+      "name": "Rogue Rangers",
+      "side": null,
+      "raw": "Rogue Rangers",
+      "score": 31859
      }
     ]
    },
@@ -269,9 +276,49 @@
       "side": null,
       "score": 12593,
       "sessions": 1
+     },
+     {
+      "place": 6,
+      "name": "Thor",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 10967,
+      "sessions": 1
+     },
+     {
+      "place": 7,
+      "name": "Vixen",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 8764,
+      "sessions": 1
+     },
+     {
+      "place": 8,
+      "name": "Iron Man",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 8186,
+      "sessions": 1
+     },
+     {
+      "place": 9,
+      "name": "Frosty",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 3942,
+      "sessions": 1
+     },
+     {
+      "place": 10,
+      "name": "Hulk",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 0,
+      "sessions": 1
      }
     ],
-    "total": 5
+    "total": 10
    }
   },
   {
@@ -297,11 +344,100 @@
    "image": "../img/safe-night.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/66d030c4-fc26-11eb-b33e-1b4429da219b?country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": []
+    "rows": [
+     {
+      "place": 1,
+      "name": "Rogue Rangers",
+      "side": null,
+      "raw": "Rogue Rangers",
+      "score": 17160
+     }
+    ]
    },
    "players": {
-    "rows": [],
-    "total": null
+    "rows": [
+     {
+      "place": 1,
+      "name": "Cupid",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 2885,
+      "sessions": 2
+     },
+     {
+      "place": 2,
+      "name": "Rudolph",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 2030,
+      "sessions": 2
+     },
+     {
+      "place": 3,
+      "name": "Hulk",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 1645,
+      "sessions": 2
+     },
+     {
+      "place": 4,
+      "name": "Blitzen",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 1635,
+      "sessions": 2
+     },
+     {
+      "place": 5,
+      "name": "Donner",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 1390,
+      "sessions": 2
+     },
+     {
+      "place": 6,
+      "name": "Doctor Strange",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 1340,
+      "sessions": 2
+     },
+     {
+      "place": 7,
+      "name": "Vixen",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 1250,
+      "sessions": 2
+     },
+     {
+      "place": 8,
+      "name": "Wolverine",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 1195,
+      "sessions": 2
+     },
+     {
+      "place": 9,
+      "name": "Thor",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 830,
+      "sessions": 2
+     },
+     {
+      "place": 10,
+      "name": "Frosty",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 785,
+      "sessions": 1
+     }
+    ],
+    "total": 14
    }
   },
   {
