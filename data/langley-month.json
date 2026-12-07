@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-07T08:12:00.454Z",
+ "generatedAt": "2026-12-07T21:54:20.840Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -32,27 +32,34 @@
     "rows": [
      {
       "place": 1,
+      "name": "The Pulse",
+      "side": "red",
+      "raw": "The Pulse R",
+      "score": 4314
+     },
+     {
+      "place": 2,
       "name": "Quantum Quest B & Quantum Quest",
       "side": "red",
       "raw": "Quantum Quest B & Quantum Quest R",
       "score": 3954
      },
      {
-      "place": 2,
+      "place": 3,
       "name": "Rogue Rangers",
       "side": "red",
       "raw": "Rogue Rangers R",
       "score": 3558
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Frozen Armada",
       "side": "red",
       "raw": "Frozen Armada R",
       "score": 2747
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Rogue Rangers B & Rogue Rangers",
       "side": "red",
       "raw": "Rogue Rangers B & Rogue Rangers R",
@@ -64,6 +71,14 @@
     "rows": [
      {
       "place": 1,
+      "name": "Isha",
+      "team": "The Pulse",
+      "side": "red",
+      "score": 2469,
+      "sessions": 1
+     },
+     {
+      "place": 2,
       "name": "Corey",
       "team": "Rogue Rangers",
       "side": "red",
@@ -71,7 +86,7 @@
       "sessions": 1
      },
      {
-      "place": 2,
+      "place": 3,
       "name": "Jude",
       "team": "Quantum Quest B & Quantum Quest",
       "side": "red",
@@ -79,7 +94,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Sahaj",
       "team": "Frozen Armada",
       "side": "red",
@@ -87,7 +102,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Sarab",
       "team": "Frozen Armada",
       "side": "red",
@@ -95,7 +110,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Dylan",
       "team": "Quantum Quest B & Quantum Quest",
       "side": "red",
@@ -103,7 +118,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Aydin",
       "team": "Rogue Rangers",
       "side": "red",
@@ -111,7 +126,15 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
+      "name": "Harry",
+      "team": "The Pulse",
+      "side": "red",
+      "score": 833,
+      "sessions": 1
+     },
+     {
+      "place": 9,
       "name": "Carter",
       "team": "Quantum Quest B & Quantum Quest",
       "side": "red",
@@ -119,31 +142,15 @@
       "sessions": 1
      },
      {
-      "place": 8,
-      "name": "Eathen",
-      "team": "Frozen Armada",
-      "side": "red",
-      "score": 611,
-      "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Mason",
-      "team": "Rogue Rangers",
-      "side": "red",
-      "score": 597,
-      "sessions": 1
-     },
-     {
       "place": 10,
-      "name": "Deacon",
-      "team": "Quantum Quest B & Quantum Quest",
+      "name": "Annie",
+      "team": "The Pulse",
       "side": "red",
-      "score": 461,
+      "score": 737,
       "sessions": 1
      }
     ],
-    "total": 23
+    "total": 27
    }
   },
   {
