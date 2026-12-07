@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "year",
  "periodLabel": "This year",
- "generatedAt": "2026-12-06T23:22:55.196Z",
+ "generatedAt": "2026-12-07T08:11:55.553Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -379,45 +379,45 @@
      },
      {
       "place": 5,
+      "name": "Shadow Sabers",
+      "side": null,
+      "raw": "Shadow Sabers",
+      "score": 186844
+     },
+     {
+      "place": 6,
       "name": "Skyforge",
       "side": null,
       "raw": "Skyforge",
       "score": 177488
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Straiton Engineering",
       "side": null,
       "raw": "Straiton Engineering",
       "score": 176858
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Sonic Boom",
       "side": null,
       "raw": "Sonic Boom",
       "score": 175310
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Rift Riders",
       "side": null,
       "raw": "Rift Riders",
       "score": 163835
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Gooners",
       "side": null,
       "raw": "Gooners",
       "score": 161784
-     },
-     {
-      "place": 10,
-      "name": "The Drifters",
-      "side": null,
-      "raw": "The Drifters",
-      "score": 159182
      }
     ]
    },
@@ -504,7 +504,7 @@
       "sessions": 2
      }
     ],
-    "total": 443
+    "total": 455
    }
   },
   {
@@ -553,38 +553,38 @@
      },
      {
       "place": 6,
+      "name": "Shadow Sabers",
+      "side": null,
+      "raw": "Shadow Sabers",
+      "score": 107702
+     },
+     {
+      "place": 7,
       "name": "The Pulse",
       "side": null,
       "raw": "The Pulse",
       "score": 101832
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "The Untamed",
       "side": null,
       "raw": "The Untamed",
       "score": 81767
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Chang Team",
       "side": null,
       "raw": "Chang Team",
       "score": 81382
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Cyber Storm",
       "side": null,
       "raw": "Cyber Storm",
       "score": 81106
-     },
-     {
-      "place": 10,
-      "name": "The Frostfire",
-      "side": null,
-      "raw": "The Frostfire",
-      "score": 79977
      }
     ]
    },
@@ -671,7 +671,7 @@
       "sessions": 1
      }
     ],
-    "total": 250
+    "total": 257
    }
   },
   {
@@ -887,38 +887,38 @@
      },
      {
       "place": 6,
+      "name": "Shadow Sabers",
+      "side": null,
+      "raw": "Shadow Sabers",
+      "score": 10760
+     },
+     {
+      "place": 7,
       "name": "Solar Surge",
       "side": null,
       "raw": "Solar Surge",
       "score": 10525
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Quantum Quest",
       "side": null,
       "raw": "Quantum Quest",
       "score": 10375
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "The Untamed",
       "side": null,
       "raw": "The Untamed",
       "score": 9760
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "The Luminance",
       "side": null,
       "raw": "The Luminance",
       "score": 9120
-     },
-     {
-      "place": 10,
-      "name": "Rift Riders",
-      "side": null,
-      "raw": "Rift Riders",
-      "score": 9015
      }
     ]
    },
@@ -1005,7 +1005,7 @@
       "sessions": 1
      }
     ],
-    "total": 459
+    "total": 465
    }
   },
   {
@@ -1475,19 +1475,19 @@
      },
      {
       "place": 6,
-      "name": "Radiant Flow",
-      "team": "Wild Horizons",
-      "side": null,
-      "score": 174,
-      "sessions": 2
-     },
-     {
-      "place": 6,
       "name": "Ember",
       "team": "Solar Surge",
       "side": null,
       "score": 174,
       "sessions": 1
+     },
+     {
+      "place": 6,
+      "name": "Radiant Flow",
+      "team": "Wild Horizons",
+      "side": null,
+      "score": 174,
+      "sessions": 2
      },
      {
       "place": 7,
@@ -1777,7 +1777,7 @@
      },
      {
       "place": 2,
-      "name": "Pavneet",
+      "name": "Manjot",
       "team": "Rogue Rangers",
       "side": null,
       "score": 106,
@@ -1785,7 +1785,7 @@
      },
      {
       "place": 2,
-      "name": "Manjot",
+      "name": "Pavneet",
       "team": "Rogue Rangers",
       "side": null,
       "score": 106,
@@ -1825,7 +1825,7 @@
      },
      {
       "place": 5,
-      "name": "Maverick",
+      "name": "Lennyn",
       "team": "The Untamed",
       "side": null,
       "score": 59,
@@ -1833,7 +1833,7 @@
      },
      {
       "place": 5,
-      "name": "Maybelle",
+      "name": "Maverick",
       "team": "The Untamed",
       "side": null,
       "score": 59,

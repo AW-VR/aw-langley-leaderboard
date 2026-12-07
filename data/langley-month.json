@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-06T23:23:00.376Z",
+ "generatedAt": "2026-12-07T08:12:00.454Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -157,6 +157,13 @@
     "rows": [
      {
       "place": 1,
+      "name": "Shadow Sabers",
+      "side": null,
+      "raw": "Shadow Sabers",
+      "score": 102298
+     },
+     {
+      "place": 2,
       "name": "Quantum Quest",
       "side": null,
       "raw": "Quantum Quest",
@@ -176,6 +183,14 @@
      },
      {
       "place": 2,
+      "name": "Larson",
+      "team": "Shadow Sabers",
+      "side": null,
+      "score": 17086,
+      "sessions": 1
+     },
+     {
+      "place": 3,
       "name": "Dominic",
       "team": "Quantum Quest",
       "side": null,
@@ -183,7 +198,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Jeremy",
       "team": "Quantum Quest",
       "side": null,
@@ -191,7 +206,31 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
+      "name": "Chase",
+      "team": "Shadow Sabers",
+      "side": null,
+      "score": 12382,
+      "sessions": 1
+     },
+     {
+      "place": 6,
+      "name": "Lachlan",
+      "team": "Shadow Sabers",
+      "side": null,
+      "score": 11370,
+      "sessions": 1
+     },
+     {
+      "place": 7,
+      "name": "Cole",
+      "team": "Shadow Sabers",
+      "side": null,
+      "score": 10272,
+      "sessions": 1
+     },
+     {
+      "place": 8,
       "name": "Easin",
       "team": "Quantum Quest",
       "side": null,
@@ -199,15 +238,23 @@
       "sessions": 1
      },
      {
-      "place": 5,
-      "name": "Brandon",
-      "team": "Quantum Quest",
+      "place": 9,
+      "name": "Christian",
+      "team": "Shadow Sabers",
       "side": null,
-      "score": 4607,
+      "score": 8140,
+      "sessions": 1
+     },
+     {
+      "place": 10,
+      "name": "Boaz",
+      "team": "Shadow Sabers",
+      "side": null,
+      "score": 7532,
       "sessions": 1
      }
     ],
-    "total": 5
+    "total": 17
    }
   },
   {
@@ -228,6 +275,13 @@
      },
      {
       "place": 2,
+      "name": "Shadow Sabers",
+      "side": null,
+      "raw": "Shadow Sabers",
+      "score": 64026
+     },
+     {
+      "place": 3,
       "name": "Rogue Rangers",
       "side": null,
       "raw": "Rogue Rangers",
@@ -247,6 +301,14 @@
      },
      {
       "place": 2,
+      "name": "Larson",
+      "team": "Shadow Sabers",
+      "side": null,
+      "score": 17414,
+      "sessions": 1
+     },
+     {
+      "place": 3,
       "name": "Dominic",
       "team": "Quantum Quest",
       "side": null,
@@ -254,7 +316,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Jeremy",
       "team": "Quantum Quest",
       "side": null,
@@ -262,7 +324,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Easin",
       "team": "Quantum Quest",
       "side": null,
@@ -270,7 +332,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Brandon",
       "team": "Quantum Quest",
       "side": null,
@@ -278,7 +340,15 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
+      "name": "Cole",
+      "team": "Shadow Sabers",
+      "side": null,
+      "score": 11841,
+      "sessions": 1
+     },
+     {
+      "place": 8,
       "name": "Thor",
       "team": "Rogue Rangers",
       "side": null,
@@ -286,39 +356,23 @@
       "sessions": 1
      },
      {
-      "place": 7,
-      "name": "Vixen",
-      "team": "Rogue Rangers",
-      "side": null,
-      "score": 8764,
-      "sessions": 1
-     },
-     {
-      "place": 8,
-      "name": "Iron Man",
-      "team": "Rogue Rangers",
-      "side": null,
-      "score": 8186,
-      "sessions": 1
-     },
-     {
       "place": 9,
-      "name": "Frosty",
-      "team": "Rogue Rangers",
+      "name": "Khalil",
+      "team": "Shadow Sabers",
       "side": null,
-      "score": 3942,
+      "score": 9073,
       "sessions": 1
      },
      {
       "place": 10,
-      "name": "Hulk",
-      "team": "Rogue Rangers",
+      "name": "Christian",
+      "team": "Shadow Sabers",
       "side": null,
-      "score": 0,
+      "score": 8952,
       "sessions": 1
      }
     ],
-    "total": 10
+    "total": 17
    }
   },
   {
@@ -351,6 +405,13 @@
       "side": null,
       "raw": "Rogue Rangers",
       "score": 17160
+     },
+     {
+      "place": 2,
+      "name": "Shadow Sabers",
+      "side": null,
+      "raw": "Shadow Sabers",
+      "score": 3910
      }
     ]
    },
@@ -406,6 +467,14 @@
      },
      {
       "place": 7,
+      "name": "Lachlan",
+      "team": "Shadow Sabers",
+      "side": null,
+      "score": 1295,
+      "sessions": 1
+     },
+     {
+      "place": 8,
       "name": "Vixen",
       "team": "Rogue Rangers",
       "side": null,
@@ -413,7 +482,7 @@
       "sessions": 2
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Wolverine",
       "team": "Rogue Rangers",
       "side": null,
@@ -421,23 +490,15 @@
       "sessions": 2
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Thor",
       "team": "Rogue Rangers",
       "side": null,
       "score": 830,
       "sessions": 2
-     },
-     {
-      "place": 10,
-      "name": "Frosty",
-      "team": "Rogue Rangers",
-      "side": null,
-      "score": 785,
-      "sessions": 1
      }
     ],
-    "total": 14
+    "total": 20
    }
   },
   {
