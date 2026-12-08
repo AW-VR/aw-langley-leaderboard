@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-08T07:43:05.585Z",
+ "generatedAt": "2026-12-08T20:28:00.383Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -289,6 +289,13 @@
      },
      {
       "place": 3,
+      "name": "The Forge",
+      "side": null,
+      "raw": "The Forge",
+      "score": 35231
+     },
+     {
+      "place": 4,
       "name": "Rogue Rangers",
       "side": null,
       "raw": "Rogue Rangers",
@@ -379,7 +386,7 @@
       "sessions": 1
      }
     ],
-    "total": 17
+    "total": 31
    }
   },
   {
@@ -415,6 +422,13 @@
      },
      {
       "place": 2,
+      "name": "The Forge",
+      "side": null,
+      "raw": "The Forge",
+      "score": 4275
+     },
+     {
+      "place": 3,
       "name": "Shadow Sabers",
       "side": null,
       "raw": "Shadow Sabers",
@@ -474,6 +488,14 @@
      },
      {
       "place": 7,
+      "name": "Landon B.",
+      "team": "The Forge",
+      "side": null,
+      "score": 1325,
+      "sessions": 1
+     },
+     {
+      "place": 8,
       "name": "Lachlan",
       "team": "Shadow Sabers",
       "side": null,
@@ -481,7 +503,7 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Vixen",
       "team": "Rogue Rangers",
       "side": null,
@@ -489,23 +511,15 @@
       "sessions": 2
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Wolverine",
       "team": "Rogue Rangers",
       "side": null,
       "score": 1195,
       "sessions": 2
-     },
-     {
-      "place": 10,
-      "name": "Thor",
-      "team": "Rogue Rangers",
-      "side": null,
-      "score": 830,
-      "sessions": 2
      }
     ],
-    "total": 20
+    "total": 24
    }
   },
   {

@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "year",
  "periodLabel": "This year",
- "generatedAt": "2026-12-08T07:42:59.844Z",
+ "generatedAt": "2026-12-08T20:27:55.780Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -518,24 +518,24 @@
     "rows": [
      {
       "place": 1,
+      "name": "The Forge",
+      "side": null,
+      "raw": "The Forge",
+      "score": 151357
+     },
+     {
+      "place": 2,
       "name": "Darkfire Crew",
       "side": null,
       "raw": "Darkfire Crew",
       "score": 142842
      },
      {
-      "place": 2,
+      "place": 3,
       "name": "The Vulcans",
       "side": null,
       "raw": "The Vulcans",
       "score": 122431
-     },
-     {
-      "place": 3,
-      "name": "The Forge",
-      "side": null,
-      "raw": "The Forge",
-      "score": 116126
      },
      {
       "place": 4,
@@ -671,7 +671,7 @@
       "sessions": 1
      }
     ],
-    "total": 257
+    "total": 270
    }
   },
   {
@@ -685,17 +685,17 @@
     "rows": [
      {
       "place": 1,
-      "name": "Dark Nova",
-      "side": "blue",
-      "raw": "Dark Nova B",
-      "score": 75100
-     },
-     {
-      "place": 2,
       "name": "Galactic Edge",
       "side": "blue",
       "raw": "Galactic Edge B",
       "score": 48550
+     },
+     {
+      "place": 2,
+      "name": "Dark Nova",
+      "side": "blue",
+      "raw": "Dark Nova B",
+      "score": 46750
      },
      {
       "place": 3,
@@ -727,31 +727,31 @@
      },
      {
       "place": 7,
+      "name": "Dark Nova",
+      "side": "blue",
+      "raw": "Dark Nova B",
+      "score": 28350
+     },
+     {
+      "place": 8,
       "name": "The Anomalies",
       "side": "blue",
       "raw": "The Anomalies B",
       "score": 26250
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "The Luminance",
       "side": "blue",
       "raw": "The Luminance B",
       "score": 24050
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "The Avalanche",
       "side": "blue",
       "raw": "The Avalanche B",
       "score": 23050
-     },
-     {
-      "place": 10,
-      "name": "Iron Hail",
-      "side": "blue",
-      "raw": "Iron Hail B",
-      "score": 22300
      }
     ]
    },
@@ -1005,7 +1005,7 @@
       "sessions": 1
      }
     ],
-    "total": 465
+    "total": 469
    }
   },
   {
@@ -1761,14 +1761,6 @@
     "rows": [
      {
       "place": 1,
-      "name": "Andy",
-      "team": "Shadowflare",
-      "side": null,
-      "score": 130,
-      "sessions": 1
-     },
-     {
-      "place": 1,
       "name": "Brynly",
       "team": "Shadowflare",
       "side": null,
@@ -1776,8 +1768,16 @@
       "sessions": 1
      },
      {
+      "place": 1,
+      "name": "Andy",
+      "team": "Shadowflare",
+      "side": null,
+      "score": 130,
+      "sessions": 1
+     },
+     {
       "place": 2,
-      "name": "Manjot",
+      "name": "Pavneet",
       "team": "Rogue Rangers",
       "side": null,
       "score": 106,
@@ -1785,7 +1785,7 @@
      },
      {
       "place": 2,
-      "name": "Pavneet",
+      "name": "Manjot",
       "team": "Rogue Rangers",
       "side": null,
       "score": 106,
@@ -1809,14 +1809,6 @@
      },
      {
       "place": 4,
-      "name": "Patrick",
-      "team": "The New Dawn",
-      "side": null,
-      "score": 88,
-      "sessions": 1
-     },
-     {
-      "place": 4,
       "name": "Daelin",
       "team": "The New Dawn",
       "side": null,
@@ -1824,8 +1816,16 @@
       "sessions": 1
      },
      {
+      "place": 4,
+      "name": "Patrick",
+      "team": "The New Dawn",
+      "side": null,
+      "score": 88,
+      "sessions": 1
+     },
+     {
       "place": 5,
-      "name": "Maybelle",
+      "name": "Maverick",
       "team": "The Untamed",
       "side": null,
       "score": 59,
@@ -1833,7 +1833,7 @@
      },
      {
       "place": 5,
-      "name": "Maverick",
+      "name": "Lennyn",
       "team": "The Untamed",
       "side": null,
       "score": 59,
