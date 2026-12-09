@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "year",
  "periodLabel": "This year",
- "generatedAt": "2026-12-09T05:46:19.805Z",
+ "generatedAt": "2026-12-09T20:59:00.123Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -685,17 +685,17 @@
     "rows": [
      {
       "place": 1,
+      "name": "Dark Nova",
+      "side": "blue",
+      "raw": "Dark Nova B",
+      "score": 75100
+     },
+     {
+      "place": 2,
       "name": "Galactic Edge",
       "side": "blue",
       "raw": "Galactic Edge B",
       "score": 48550
-     },
-     {
-      "place": 2,
-      "name": "Dark Nova",
-      "side": "blue",
-      "raw": "Dark Nova B",
-      "score": 46750
      },
      {
       "place": 3,
@@ -727,31 +727,31 @@
      },
      {
       "place": 7,
-      "name": "Dark Nova",
-      "side": "blue",
-      "raw": "Dark Nova B",
-      "score": 28350
-     },
-     {
-      "place": 8,
       "name": "The Anomalies",
       "side": "blue",
       "raw": "The Anomalies B",
       "score": 26250
      },
      {
-      "place": 9,
+      "place": 8,
       "name": "The Luminance",
       "side": "blue",
       "raw": "The Luminance B",
       "score": 24050
      },
      {
-      "place": 10,
+      "place": 9,
       "name": "The Avalanche",
       "side": "blue",
       "raw": "The Avalanche B",
       "score": 23050
+     },
+     {
+      "place": 10,
+      "name": "Iron Hail",
+      "side": "blue",
+      "raw": "Iron Hail B",
+      "score": 22300
      }
     ]
    },
@@ -1809,14 +1809,6 @@
      },
      {
       "place": 4,
-      "name": "Daelin",
-      "team": "The New Dawn",
-      "side": null,
-      "score": 88,
-      "sessions": 1
-     },
-     {
-      "place": 4,
       "name": "Patrick",
       "team": "The New Dawn",
       "side": null,
@@ -1824,8 +1816,16 @@
       "sessions": 1
      },
      {
+      "place": 4,
+      "name": "Daelin",
+      "team": "The New Dawn",
+      "side": null,
+      "score": 88,
+      "sessions": 1
+     },
+     {
       "place": 5,
-      "name": "Maverick",
+      "name": "Lennyn",
       "team": "The Untamed",
       "side": null,
       "score": 59,
@@ -1833,7 +1833,7 @@
      },
      {
       "place": 5,
-      "name": "Lennyn",
+      "name": "Maverick",
       "team": "The Untamed",
       "side": null,
       "score": 59,
