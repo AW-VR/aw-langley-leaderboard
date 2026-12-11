@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-10T09:38:29.300Z",
+ "generatedAt": "2026-12-11T03:28:23.044Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -433,6 +433,13 @@
       "side": null,
       "raw": "Shadow Sabers",
       "score": 3910
+     },
+     {
+      "place": 4,
+      "name": "Rift Riders",
+      "side": null,
+      "raw": "Rift Riders",
+      "score": 1085
      }
     ]
    },
@@ -519,7 +526,7 @@
       "sessions": 2
      }
     ],
-    "total": 24
+    "total": 26
    }
   },
   {
