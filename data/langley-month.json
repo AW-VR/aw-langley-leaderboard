@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-13T02:55:02.337Z",
+ "generatedAt": "2026-12-13T17:43:20.716Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -39,27 +39,34 @@
      },
      {
       "place": 2,
+      "name": "Shadow Squad",
+      "side": "red",
+      "raw": "Shadow Squad R",
+      "score": 4204
+     },
+     {
+      "place": 3,
       "name": "Quantum Quest B & Quantum Quest",
       "side": "red",
       "raw": "Quantum Quest B & Quantum Quest R",
       "score": 3954
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Rogue Rangers",
       "side": "red",
       "raw": "Rogue Rangers R",
       "score": 3558
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Frozen Armada",
       "side": "red",
       "raw": "Frozen Armada R",
       "score": 2747
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Rogue Rangers B & Rogue Rangers",
       "side": "red",
       "raw": "Rogue Rangers B & Rogue Rangers R",
@@ -103,6 +110,14 @@
      },
      {
       "place": 5,
+      "name": "Quantumjump",
+      "team": "Shadow Squad",
+      "side": "red",
+      "score": 1037,
+      "sessions": 1
+     },
+     {
+      "place": 6,
       "name": "Sarab",
       "team": "Frozen Armada",
       "side": "red",
@@ -110,7 +125,15 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
+      "name": "Emberflow",
+      "team": "Shadow Squad",
+      "side": "red",
+      "score": 942,
+      "sessions": 1
+     },
+     {
+      "place": 8,
       "name": "Dylan",
       "team": "Quantum Quest B & Quantum Quest",
       "side": "red",
@@ -118,39 +141,23 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 9,
+      "name": "Dayglow",
+      "team": "Shadow Squad",
+      "side": "red",
+      "score": 914,
+      "sessions": 1
+     },
+     {
+      "place": 10,
       "name": "Aydin",
       "team": "Rogue Rangers",
       "side": "red",
       "score": 849,
       "sessions": 1
-     },
-     {
-      "place": 8,
-      "name": "Harry",
-      "team": "The Pulse",
-      "side": "red",
-      "score": 833,
-      "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Carter",
-      "team": "Quantum Quest B & Quantum Quest",
-      "side": "red",
-      "score": 799,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Annie",
-      "team": "The Pulse",
-      "side": "red",
-      "score": 737,
-      "sessions": 1
      }
     ],
-    "total": 27
+    "total": 32
    }
   },
   {
@@ -397,11 +404,107 @@
    "image": "../img/shmooter-invasion.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/155018a8-0876-11eb-93d4-17c1d1ba34a3?modeId=Invasion&aggByExtraScoreId=TeamRaw&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": []
+    "rows": [
+     {
+      "place": 1,
+      "name": "Shadow Squad",
+      "side": "blue",
+      "raw": "Shadow Squad B",
+      "score": 34800
+     },
+     {
+      "place": 2,
+      "name": "The New Dawn",
+      "side": "blue",
+      "raw": "The New Dawn B",
+      "score": 17000
+     }
+    ]
    },
    "players": {
-    "rows": [],
-    "total": null
+    "rows": [
+     {
+      "place": 1,
+      "name": "Tanner",
+      "team": "The New Dawn",
+      "side": "blue",
+      "score": 172,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Taisto",
+      "team": "Shadow Squad",
+      "side": "blue",
+      "score": 145,
+      "sessions": 1
+     },
+     {
+      "place": 3,
+      "name": "Dayton",
+      "team": "Shadow Squad",
+      "side": "blue",
+      "score": 140,
+      "sessions": 1
+     },
+     {
+      "place": 4,
+      "name": "Bone",
+      "team": "Shadow Squad",
+      "side": "blue",
+      "score": 123,
+      "sessions": 1
+     },
+     {
+      "place": 5,
+      "name": "Jase",
+      "team": "Shadow Squad",
+      "side": "blue",
+      "score": 114,
+      "sessions": 1
+     },
+     {
+      "place": 6,
+      "name": "Mak",
+      "team": "Shadow Squad",
+      "side": "blue",
+      "score": 89,
+      "sessions": 1
+     },
+     {
+      "place": 7,
+      "name": "Sunflare",
+      "team": "Shadow Squad",
+      "side": "blue",
+      "score": 85,
+      "sessions": 1
+     },
+     {
+      "place": 8,
+      "name": "Rob",
+      "team": "The New Dawn",
+      "side": "blue",
+      "score": 78,
+      "sessions": 1
+     },
+     {
+      "place": 9,
+      "name": "Xander",
+      "team": "The New Dawn",
+      "side": "blue",
+      "score": 69,
+      "sessions": 1
+     },
+     {
+      "place": 10,
+      "name": "Onyx",
+      "team": "The New Dawn",
+      "side": "blue",
+      "score": 21,
+      "sessions": 1
+     }
+    ],
+    "total": 10
    }
   },
   {
@@ -552,11 +655,100 @@
    "image": "../img/ghost-tower-fishing.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/84bca034-5dd3-11ee-a5c2-b372fba7cb83?modeId=Fishing&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": []
+    "rows": [
+     {
+      "place": 1,
+      "name": "Dark Matter",
+      "side": null,
+      "raw": "Dark Matter",
+      "score": 985
+     }
+    ]
    },
    "players": {
-    "rows": [],
-    "total": null
+    "rows": [
+     {
+      "place": 1,
+      "name": "Everly",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 130,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Judy",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 122,
+      "sessions": 1
+     },
+     {
+      "place": 3,
+      "name": "Sahiba",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 106,
+      "sessions": 1
+     },
+     {
+      "place": 4,
+      "name": "Macy",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 105,
+      "sessions": 1
+     },
+     {
+      "place": 5,
+      "name": "Nara",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 102,
+      "sessions": 1
+     },
+     {
+      "place": 6,
+      "name": "Lennox",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 97,
+      "sessions": 1
+     },
+     {
+      "place": 7,
+      "name": "Zahra",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 95,
+      "sessions": 1
+     },
+     {
+      "place": 8,
+      "name": "Harlow",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 93,
+      "sessions": 1
+     },
+     {
+      "place": 9,
+      "name": "Harper",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 70,
+      "sessions": 1
+     },
+     {
+      "place": 10,
+      "name": "Sonam",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 43,
+      "sessions": 1
+     }
+    ],
+    "total": 12
    }
   },
   {
@@ -567,11 +759,100 @@
    "image": "../img/ghost-tower-hunting.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/84bca034-5dd3-11ee-a5c2-b372fba7cb83?modeId=GhostMansion&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": []
+    "rows": [
+     {
+      "place": 1,
+      "name": "Dark Matter",
+      "side": null,
+      "raw": "Dark Matter",
+      "score": 1614
+     }
+    ]
    },
    "players": {
-    "rows": [],
-    "total": null
+    "rows": [
+     {
+      "place": 1,
+      "name": "Judy",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 210,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Harper",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 192,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Nara",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 192,
+      "sessions": 1
+     },
+     {
+      "place": 3,
+      "name": "Macy",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 190,
+      "sessions": 1
+     },
+     {
+      "place": 4,
+      "name": "Harlow",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 176,
+      "sessions": 1
+     },
+     {
+      "place": 5,
+      "name": "Everly",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 168,
+      "sessions": 1
+     },
+     {
+      "place": 6,
+      "name": "Zahra",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 161,
+      "sessions": 1
+     },
+     {
+      "place": 7,
+      "name": "Lennox",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 116,
+      "sessions": 1
+     },
+     {
+      "place": 8,
+      "name": "Sahiba",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 115,
+      "sessions": 1
+     },
+     {
+      "place": 9,
+      "name": "Sonam",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 75,
+      "sessions": 1
+     }
+    ],
+    "total": 11
    }
   },
   {
@@ -582,11 +863,107 @@
    "image": "../img/ghost-tower-miners.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/84bca034-5dd3-11ee-a5c2-b372fba7cb83?modeId=Miners&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": []
+    "rows": [
+     {
+      "place": 1,
+      "name": "Dark Matter",
+      "side": null,
+      "raw": "Dark Matter",
+      "score": 6900
+     },
+     {
+      "place": 2,
+      "name": "The Unbroken",
+      "side": null,
+      "raw": "The Unbroken",
+      "score": 2987
+     }
+    ]
    },
    "players": {
-    "rows": [],
-    "total": null
+    "rows": [
+     {
+      "place": 1,
+      "name": "Everly",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 1075,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Harlow",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 1043,
+      "sessions": 1
+     },
+     {
+      "place": 3,
+      "name": "Lennox",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 976,
+      "sessions": 1
+     },
+     {
+      "place": 4,
+      "name": "Nara",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 852,
+      "sessions": 1
+     },
+     {
+      "place": 5,
+      "name": "Zahra",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 678,
+      "sessions": 1
+     },
+     {
+      "place": 6,
+      "name": "Macy",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 612,
+      "sessions": 1
+     },
+     {
+      "place": 7,
+      "name": "Ahvan",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 594,
+      "sessions": 1
+     },
+     {
+      "place": 8,
+      "name": "Radiantpath",
+      "team": "The Unbroken",
+      "side": null,
+      "score": 558,
+      "sessions": 1
+     },
+     {
+      "place": 9,
+      "name": "Skyride",
+      "team": "The Unbroken",
+      "side": null,
+      "score": 538,
+      "sessions": 1
+     },
+     {
+      "place": 10,
+      "name": "Harper",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 301,
+      "sessions": 1
+     }
+    ],
+    "total": 25
    }
   },
   {
