@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-13T17:43:20.716Z",
+ "generatedAt": "2026-12-14T07:54:52.639Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -876,7 +876,7 @@
       "name": "The Unbroken",
       "side": null,
       "raw": "The Unbroken",
-      "score": 2987
+      "score": 4356
      }
     ]
    },
@@ -908,6 +908,14 @@
      },
      {
       "place": 4,
+      "name": "Skyride",
+      "team": "The Unbroken",
+      "side": null,
+      "score": 905,
+      "sessions": 1
+     },
+     {
+      "place": 5,
       "name": "Nara",
       "team": "Dark Matter",
       "side": null,
@@ -915,7 +923,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Zahra",
       "team": "Dark Matter",
       "side": null,
@@ -923,7 +931,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Macy",
       "team": "Dark Matter",
       "side": null,
@@ -931,7 +939,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Ahvan",
       "team": "Dark Matter",
       "side": null,
@@ -939,27 +947,19 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Radiantpath",
       "team": "The Unbroken",
       "side": null,
-      "score": 558,
-      "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Skyride",
-      "team": "The Unbroken",
-      "side": null,
-      "score": 538,
+      "score": 575,
       "sessions": 1
      },
      {
       "place": 10,
-      "name": "Harper",
-      "team": "Dark Matter",
+      "name": "Daydreamer",
+      "team": "The Unbroken",
       "side": null,
-      "score": 301,
+      "score": 556,
       "sessions": 1
      }
     ],
