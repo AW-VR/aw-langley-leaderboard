@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "year",
  "periodLabel": "This year",
- "generatedAt": "2026-12-14T07:54:33.088Z",
+ "generatedAt": "2026-12-15T05:08:24.868Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -685,17 +685,17 @@
     "rows": [
      {
       "place": 1,
+      "name": "Dark Nova",
+      "side": "blue",
+      "raw": "Dark Nova B",
+      "score": 75100
+     },
+     {
+      "place": 2,
       "name": "Galactic Edge",
       "side": "blue",
       "raw": "Galactic Edge B",
       "score": 48550
-     },
-     {
-      "place": 2,
-      "name": "Dark Nova",
-      "side": "blue",
-      "raw": "Dark Nova B",
-      "score": 46750
      },
      {
       "place": 3,
@@ -741,17 +741,17 @@
      },
      {
       "place": 9,
-      "name": "Dark Nova",
-      "side": "blue",
-      "raw": "Dark Nova B",
-      "score": 28350
-     },
-     {
-      "place": 10,
       "name": "The Anomalies",
       "side": "blue",
       "raw": "The Anomalies B",
       "score": 26250
+     },
+     {
+      "place": 10,
+      "name": "The Luminance",
+      "side": "blue",
+      "raw": "The Luminance B",
+      "score": 24050
      }
     ]
    },
@@ -1825,7 +1825,7 @@
      },
      {
       "place": 5,
-      "name": "Lennyn",
+      "name": "Maverick",
       "team": "The Untamed",
       "side": null,
       "score": 59,
