@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-16T01:12:08.490Z",
+ "generatedAt": "2026-12-16T12:25:26.098Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -428,6 +428,13 @@
      },
      {
       "place": 2,
+      "name": "Solar Wraiths",
+      "side": "blue",
+      "raw": "Solar Wraiths B",
+      "score": 21850
+     },
+     {
+      "place": 3,
       "name": "The New Dawn",
       "side": "blue",
       "raw": "The New Dawn B",
@@ -439,6 +446,22 @@
     "rows": [
      {
       "place": 1,
+      "name": "Josh",
+      "team": "Solar Wraiths",
+      "side": "blue",
+      "score": 250,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Emily",
+      "team": "Solar Wraiths",
+      "side": "blue",
+      "score": 187,
+      "sessions": 1
+     },
+     {
+      "place": 3,
       "name": "Tanner",
       "team": "The New Dawn",
       "side": "blue",
@@ -446,7 +469,7 @@
       "sessions": 1
      },
      {
-      "place": 2,
+      "place": 4,
       "name": "Taisto",
       "team": "Shadow Squad",
       "side": "blue",
@@ -454,7 +477,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 5,
       "name": "Dayton",
       "team": "Shadow Squad",
       "side": "blue",
@@ -462,7 +485,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 6,
       "name": "Bone",
       "team": "Shadow Squad",
       "side": "blue",
@@ -470,7 +493,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 7,
       "name": "Jase",
       "team": "Shadow Squad",
       "side": "blue",
@@ -478,7 +501,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 8,
       "name": "Mak",
       "team": "Shadow Squad",
       "side": "blue",
@@ -486,7 +509,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 9,
       "name": "Sunflare",
       "team": "Shadow Squad",
       "side": "blue",
@@ -494,31 +517,15 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 10,
       "name": "Rob",
       "team": "The New Dawn",
       "side": "blue",
       "score": 78,
       "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Xander",
-      "team": "The New Dawn",
-      "side": "blue",
-      "score": 69,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Onyx",
-      "team": "The New Dawn",
-      "side": "blue",
-      "score": 21,
-      "sessions": 1
      }
     ],
-    "total": 10
+    "total": 12
    }
   },
   {
