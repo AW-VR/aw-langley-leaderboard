@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-15T05:08:29.693Z",
+ "generatedAt": "2026-12-16T01:12:08.490Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -32,41 +32,48 @@
     "rows": [
      {
       "place": 1,
+      "name": "Shadow Sabers",
+      "side": "red",
+      "raw": "Shadow Sabers R",
+      "score": 5022
+     },
+     {
+      "place": 2,
       "name": "The Pulse",
       "side": "red",
       "raw": "The Pulse R",
       "score": 4314
      },
      {
-      "place": 2,
+      "place": 3,
       "name": "Shadow Squad",
       "side": "red",
       "raw": "Shadow Squad R",
       "score": 4204
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Quantum Quest B & Quantum Quest",
       "side": "red",
       "raw": "Quantum Quest B & Quantum Quest R",
       "score": 3954
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Rogue Rangers",
       "side": "red",
       "raw": "Rogue Rangers R",
       "score": 3558
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Frozen Armada",
       "side": "red",
       "raw": "Frozen Armada R",
       "score": 2747
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Rogue Rangers B & Rogue Rangers",
       "side": "red",
       "raw": "Rogue Rangers B & Rogue Rangers R",
@@ -78,6 +85,14 @@
     "rows": [
      {
       "place": 1,
+      "name": "Phillip",
+      "team": "Shadow Sabers",
+      "side": "red",
+      "score": 2782,
+      "sessions": 1
+     },
+     {
+      "place": 2,
       "name": "Isha",
       "team": "The Pulse",
       "side": "red",
@@ -85,7 +100,15 @@
       "sessions": 1
      },
      {
-      "place": 2,
+      "place": 3,
+      "name": "Liam",
+      "team": "Shadow Sabers",
+      "side": "red",
+      "score": 2240,
+      "sessions": 1
+     },
+     {
+      "place": 4,
       "name": "Corey",
       "team": "Rogue Rangers",
       "side": "red",
@@ -93,7 +116,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 5,
       "name": "Jude",
       "team": "Quantum Quest B & Quantum Quest",
       "side": "red",
@@ -101,7 +124,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 6,
       "name": "Sahaj",
       "team": "Frozen Armada",
       "side": "red",
@@ -109,7 +132,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 7,
       "name": "Quantumjump",
       "team": "Shadow Squad",
       "side": "red",
@@ -117,7 +140,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 8,
       "name": "Sarab",
       "team": "Frozen Armada",
       "side": "red",
@@ -125,7 +148,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 9,
       "name": "Emberflow",
       "team": "Shadow Squad",
       "side": "red",
@@ -133,31 +156,15 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 10,
       "name": "Dylan",
       "team": "Quantum Quest B & Quantum Quest",
       "side": "red",
       "score": 934,
       "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Dayglow",
-      "team": "Shadow Squad",
-      "side": "red",
-      "score": 914,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Aydin",
-      "team": "Rogue Rangers",
-      "side": "red",
-      "score": 849,
-      "sessions": 1
      }
     ],
-    "total": 32
+    "total": 34
    }
   },
   {
@@ -182,6 +189,13 @@
       "side": null,
       "raw": "Quantum Quest",
       "score": 65719
+     },
+     {
+      "place": 3,
+      "name": "Tidebreakers",
+      "side": null,
+      "raw": "Tidebreakers",
+      "score": 0
      }
     ]
    },
@@ -268,7 +282,7 @@
       "sessions": 1
      }
     ],
-    "total": 17
+    "total": 18
    }
   },
   {
@@ -543,6 +557,13 @@
       "side": null,
       "raw": "Rift Riders",
       "score": 1085
+     },
+     {
+      "place": 5,
+      "name": "Burning Aces",
+      "side": null,
+      "raw": "Burning Aces",
+      "score": 0
      }
     ]
    },
@@ -640,11 +661,100 @@
    "image": "../img/ghost-tower-dancing.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/84bca034-5dd3-11ee-a5c2-b372fba7cb83?modeId=Dancing&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": []
+    "rows": [
+     {
+      "place": 1,
+      "name": "Skywatchers",
+      "side": null,
+      "raw": "Skywatchers",
+      "score": 514
+     }
+    ]
    },
    "players": {
-    "rows": [],
-    "total": null
+    "rows": [
+     {
+      "place": 1,
+      "name": "Cyenna",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 67,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Hank",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 59,
+      "sessions": 1
+     },
+     {
+      "place": 3,
+      "name": "Jayden",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 54,
+      "sessions": 1
+     },
+     {
+      "place": 4,
+      "name": "Elaine",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 50,
+      "sessions": 1
+     },
+     {
+      "place": 5,
+      "name": "Jovi",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 46,
+      "sessions": 1
+     },
+     {
+      "place": 6,
+      "name": "Kaylea",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 45,
+      "sessions": 1
+     },
+     {
+      "place": 7,
+      "name": "Zoey",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 43,
+      "sessions": 1
+     },
+     {
+      "place": 7,
+      "name": "Matteo",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 43,
+      "sessions": 1
+     },
+     {
+      "place": 8,
+      "name": "Mila",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 38,
+      "sessions": 1
+     },
+     {
+      "place": 9,
+      "name": "Avaani",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 37,
+      "sessions": 1
+     }
+    ],
+    "total": 11
    }
   },
   {
@@ -662,6 +772,13 @@
       "side": null,
       "raw": "Dark Matter",
       "score": 985
+     },
+     {
+      "place": 2,
+      "name": "Skywatchers",
+      "side": null,
+      "raw": "Skywatchers",
+      "score": 528
      }
     ]
    },
@@ -677,6 +794,14 @@
      },
      {
       "place": 2,
+      "name": "Cyenna",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 128,
+      "sessions": 1
+     },
+     {
+      "place": 3,
       "name": "Judy",
       "team": "Dark Matter",
       "side": null,
@@ -684,7 +809,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Sahiba",
       "team": "Dark Matter",
       "side": null,
@@ -692,7 +817,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Macy",
       "team": "Dark Matter",
       "side": null,
@@ -700,7 +825,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Nara",
       "team": "Dark Matter",
       "side": null,
@@ -708,7 +833,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Lennox",
       "team": "Dark Matter",
       "side": null,
@@ -716,7 +841,15 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
+      "name": "Hank",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 95,
+      "sessions": 1
+     },
+     {
+      "place": 8,
       "name": "Zahra",
       "team": "Dark Matter",
       "side": null,
@@ -724,31 +857,15 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Harlow",
       "team": "Dark Matter",
       "side": null,
       "score": 93,
       "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Harper",
-      "team": "Dark Matter",
-      "side": null,
-      "score": 70,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Sonam",
-      "team": "Dark Matter",
-      "side": null,
-      "score": 43,
-      "sessions": 1
      }
     ],
-    "total": 12
+    "total": 23
    }
   },
   {
@@ -766,6 +883,13 @@
       "side": null,
       "raw": "Dark Matter",
       "score": 1614
+     },
+     {
+      "place": 2,
+      "name": "Skywatchers",
+      "side": null,
+      "raw": "Skywatchers",
+      "score": 1062
      }
     ]
    },
@@ -829,30 +953,30 @@
      },
      {
       "place": 7,
+      "name": "Cyenna",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 152,
+      "sessions": 1
+     },
+     {
+      "place": 8,
+      "name": "Nigel",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 119,
+      "sessions": 1
+     },
+     {
+      "place": 9,
       "name": "Lennox",
       "team": "Dark Matter",
       "side": null,
       "score": 116,
       "sessions": 1
-     },
-     {
-      "place": 8,
-      "name": "Sahiba",
-      "team": "Dark Matter",
-      "side": null,
-      "score": 115,
-      "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Sonam",
-      "team": "Dark Matter",
-      "side": null,
-      "score": 75,
-      "sessions": 1
      }
     ],
-    "total": 11
+    "total": 25
    }
   },
   {
@@ -877,6 +1001,13 @@
       "side": null,
       "raw": "The Unbroken",
       "score": 4356
+     },
+     {
+      "place": 3,
+      "name": "Skywatchers",
+      "side": null,
+      "raw": "Skywatchers",
+      "score": 1401
      }
     ]
    },
@@ -963,7 +1094,7 @@
       "sessions": 1
      }
     ],
-    "total": 25
+    "total": 39
    }
   },
   {
@@ -989,11 +1120,100 @@
    "image": "../img/ghost-tower-harvest.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/84bca034-5dd3-11ee-a5c2-b372fba7cb83?modeId=Harvest&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": []
+    "rows": [
+     {
+      "place": 1,
+      "name": "Skywatchers",
+      "side": null,
+      "raw": "Skywatchers",
+      "score": 480
+     }
+    ]
    },
    "players": {
-    "rows": [],
-    "total": null
+    "rows": [
+     {
+      "place": 1,
+      "name": "Cyenna",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 73,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Kaylea",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 67,
+      "sessions": 1
+     },
+     {
+      "place": 3,
+      "name": "Zoey",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 57,
+      "sessions": 1
+     },
+     {
+      "place": 4,
+      "name": "Avaani",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 54,
+      "sessions": 1
+     },
+     {
+      "place": 5,
+      "name": "Hank",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 49,
+      "sessions": 1
+     },
+     {
+      "place": 6,
+      "name": "Jolene",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 48,
+      "sessions": 1
+     },
+     {
+      "place": 7,
+      "name": "Elaine",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 42,
+      "sessions": 1
+     },
+     {
+      "place": 8,
+      "name": "Mila",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 29,
+      "sessions": 1
+     },
+     {
+      "place": 9,
+      "name": "Nigel",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 24,
+      "sessions": 1
+     },
+     {
+      "place": 10,
+      "name": "Matteo",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 21,
+      "sessions": 1
+     }
+    ],
+    "total": 14
    }
   }
  ]

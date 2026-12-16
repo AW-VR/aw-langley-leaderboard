@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "year",
  "periodLabel": "This year",
- "generatedAt": "2026-12-15T05:08:24.868Z",
+ "generatedAt": "2026-12-16T01:12:03.299Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -198,59 +198,59 @@
      },
      {
       "place": 3,
+      "name": "Shadow Sabers",
+      "side": "red",
+      "raw": "Shadow Sabers R",
+      "score": 8221
+     },
+     {
+      "place": 4,
       "name": "The Nomads",
       "side": "red",
       "raw": "The Nomads R",
       "score": 7529
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Astral Agents",
       "side": "red",
       "raw": "Astral Agents R",
       "score": 7246
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Nexus Knights",
       "side": "red",
       "raw": "Nexus Knights R",
       "score": 7040
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Stormbringers",
       "side": "red",
       "raw": "Stormbringers R",
       "score": 6588
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Frostguard",
       "side": "red",
       "raw": "Frostguard R",
       "score": 6529
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Solar Surge",
       "side": "red",
       "raw": "Solar Surge R",
       "score": 6488
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Lunar Lancers",
       "side": "red",
       "raw": "Lunar Lancers R",
       "score": 6477
-     },
-     {
-      "place": 10,
-      "name": "The Wildfire",
-      "side": "red",
-      "raw": "The Wildfire R",
-      "score": 5945
      }
     ]
    },
@@ -290,6 +290,14 @@
      },
      {
       "place": 5,
+      "name": "Phillip",
+      "team": "Shadow Sabers",
+      "side": "red",
+      "score": 2782,
+      "sessions": 1
+     },
+     {
+      "place": 6,
       "name": "Aikam",
       "team": "Lunar Lancers",
       "side": "red",
@@ -297,7 +305,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Mehak",
       "team": "The Icebound",
       "side": "red",
@@ -305,7 +313,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Brad",
       "team": "Storm Surge",
       "side": "red",
@@ -313,7 +321,7 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Ashley",
       "team": "Shadow Squad",
       "side": "red",
@@ -321,23 +329,15 @@
       "sessions": 1
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Jude",
       "team": "Stormbringers",
       "side": "red",
       "score": 2515,
       "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Jared",
-      "team": "Nexus Knights",
-      "side": "red",
-      "score": 2493,
-      "sessions": 1
      }
     ],
-    "total": 241
+    "total": 243
    }
   },
   {
@@ -504,7 +504,7 @@
       "sessions": 2
      }
     ],
-    "total": 455
+    "total": 456
    }
   },
   {
@@ -685,17 +685,17 @@
     "rows": [
      {
       "place": 1,
-      "name": "Dark Nova",
-      "side": "blue",
-      "raw": "Dark Nova B",
-      "score": 75100
-     },
-     {
-      "place": 2,
       "name": "Galactic Edge",
       "side": "blue",
       "raw": "Galactic Edge B",
       "score": 48550
+     },
+     {
+      "place": 2,
+      "name": "Dark Nova",
+      "side": "blue",
+      "raw": "Dark Nova B",
+      "score": 46750
      },
      {
       "place": 3,
@@ -741,17 +741,17 @@
      },
      {
       "place": 9,
+      "name": "Dark Nova",
+      "side": "blue",
+      "raw": "Dark Nova B",
+      "score": 28350
+     },
+     {
+      "place": 10,
       "name": "The Anomalies",
       "side": "blue",
       "raw": "The Anomalies B",
       "score": 26250
-     },
-     {
-      "place": 10,
-      "name": "The Luminance",
-      "side": "blue",
-      "raw": "The Luminance B",
-      "score": 24050
      }
     ]
    },
@@ -1033,59 +1033,59 @@
      },
      {
       "place": 3,
+      "name": "Skywatchers",
+      "side": null,
+      "raw": "Skywatchers",
+      "score": 514
+     },
+     {
+      "place": 4,
       "name": "Shadow Squad",
       "side": null,
       "raw": "Shadow Squad",
       "score": 403
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Echo Striders",
       "side": null,
       "raw": "Echo Striders",
       "score": 392
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "The Luminance",
       "side": null,
       "raw": "The Luminance",
       "score": 369
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Nova Nomads",
       "side": null,
       "raw": "Nova Nomads",
       "score": 300
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Raging Rhinos",
       "side": null,
       "raw": "Raging Rhinos",
       "score": 275
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Flame Falcons",
       "side": null,
       "raw": "Flame Falcons",
       "score": 211
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Rift Riders",
       "side": null,
       "raw": "Rift Riders",
       "score": 178
-     },
-     {
-      "place": 10,
-      "name": "Stormbringers",
-      "side": null,
-      "raw": "Stormbringers",
-      "score": 152
      }
     ]
    },
@@ -1172,7 +1172,7 @@
       "sessions": 2
      }
     ],
-    "total": 75
+    "total": 86
    }
   },
   {
@@ -1207,52 +1207,52 @@
      },
      {
       "place": 4,
+      "name": "Skywatchers",
+      "side": null,
+      "raw": "Skywatchers",
+      "score": 528
+     },
+     {
+      "place": 5,
       "name": "Aurora Wolves",
       "side": null,
       "raw": "Aurora Wolves",
       "score": 470
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Dream Chasers",
       "side": null,
       "raw": "Dream Chasers",
       "score": 404
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Nova Blazers",
       "side": null,
       "raw": "Nova Blazers",
       "score": 397
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Shadow Squad",
       "side": null,
       "raw": "Shadow Squad",
       "score": 335
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Stormbringers",
       "side": null,
       "raw": "Stormbringers",
       "score": 272
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Nova Nomads",
       "side": null,
       "raw": "Nova Nomads",
       "score": 242
-     },
-     {
-      "place": 10,
-      "name": "The Eclipsers",
-      "side": null,
-      "raw": "The Eclipsers",
-      "score": 218
      }
     ]
    },
@@ -1308,6 +1308,14 @@
      },
      {
       "place": 7,
+      "name": "Cyenna",
+      "team": "Skywatchers",
+      "side": null,
+      "score": 128,
+      "sessions": 1
+     },
+     {
+      "place": 8,
       "name": "William",
       "team": "The Eclipsers",
       "side": null,
@@ -1315,7 +1323,7 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Judy",
       "team": "Dark Matter",
       "side": null,
@@ -1323,23 +1331,15 @@
       "sessions": 1
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Amar",
       "team": "Nova Blazers",
       "side": null,
       "score": 120,
       "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Mankaran",
-      "team": "Astral Agents",
-      "side": null,
-      "score": 114,
-      "sessions": 1
      }
     ],
-    "total": 129
+    "total": 140
    }
   },
   {
@@ -1360,66 +1360,66 @@
      },
      {
       "place": 2,
+      "name": "Skywatchers",
+      "side": null,
+      "raw": "Skywatchers",
+      "score": 1062
+     },
+     {
+      "place": 3,
       "name": "Solar Surge",
       "side": null,
       "raw": "Solar Surge",
       "score": 955
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Shadow Squad",
       "side": null,
       "raw": "Shadow Squad",
       "score": 935
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Nova Blazers",
       "side": null,
       "raw": "Nova Blazers",
       "score": 861
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Solar Impact",
       "side": null,
       "raw": "Solar Impact",
       "score": 857
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Aurora Wolves",
       "side": null,
       "raw": "Aurora Wolves",
       "score": 646
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Stormbringers",
       "side": null,
       "raw": "Stormbringers",
       "score": 601
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Dream Chasers",
       "side": null,
       "raw": "Dream Chasers",
       "score": 559
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Wild Horizons",
       "side": null,
       "raw": "Wild Horizons",
       "score": 448
-     },
-     {
-      "place": 10,
-      "name": "Skyfire",
-      "side": null,
-      "raw": "Skyfire",
-      "score": 440
      }
     ]
    },
@@ -1491,22 +1491,22 @@
      },
      {
       "place": 8,
-      "name": "Emberstrike",
-      "team": "Stormbringers",
-      "side": null,
-      "score": 185,
-      "sessions": 3
-     },
-     {
-      "place": 8,
       "name": "Riftfall",
       "team": "Shadow Squad",
       "side": null,
       "score": 185,
       "sessions": 4
+     },
+     {
+      "place": 8,
+      "name": "Emberstrike",
+      "team": "Stormbringers",
+      "side": null,
+      "score": 185,
+      "sessions": 3
      }
     ],
-    "total": 141
+    "total": 155
    }
   },
   {
@@ -1673,7 +1673,7 @@
       "sessions": 1
      }
     ],
-    "total": 134
+    "total": 148
    }
   },
   {
@@ -1809,14 +1809,6 @@
      },
      {
       "place": 4,
-      "name": "Patrick",
-      "team": "The New Dawn",
-      "side": null,
-      "score": 88,
-      "sessions": 1
-     },
-     {
-      "place": 4,
       "name": "Daelin",
       "team": "The New Dawn",
       "side": null,
@@ -1824,8 +1816,16 @@
       "sessions": 1
      },
      {
+      "place": 4,
+      "name": "Patrick",
+      "team": "The New Dawn",
+      "side": null,
+      "score": 88,
+      "sessions": 1
+     },
+     {
       "place": 5,
-      "name": "Maverick",
+      "name": "Lennyn",
       "team": "The Untamed",
       "side": null,
       "score": 59,
@@ -1833,7 +1833,7 @@
      },
      {
       "place": 5,
-      "name": "Maybelle",
+      "name": "Maverick",
       "team": "The Untamed",
       "side": null,
       "score": 59,
@@ -1861,48 +1861,55 @@
      },
      {
       "place": 2,
+      "name": "Skywatchers",
+      "side": null,
+      "raw": "Skywatchers",
+      "score": 480
+     },
+     {
+      "place": 3,
       "name": "The Ramparts",
       "side": null,
       "raw": "The Ramparts",
       "score": 338
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "The Forge",
       "side": null,
       "raw": "The Forge",
       "score": 265
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Solar Surge",
       "side": null,
       "raw": "Solar Surge",
       "score": 213
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Rogue Rangers",
       "side": null,
       "raw": "Rogue Rangers",
       "score": 184
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Echo Alliance",
       "side": null,
       "raw": "Echo Alliance",
       "score": 171
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Electric Edge",
       "side": null,
       "raw": "Electric Edge",
       "score": 94
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Sky Serpents",
       "side": null,
       "raw": "Sky Serpents",
@@ -1986,14 +1993,14 @@
      },
      {
       "place": 10,
-      "name": "Ari",
-      "team": "Solar Surge",
+      "name": "Cyenna",
+      "team": "Skywatchers",
       "side": null,
-      "score": 72,
+      "score": 73,
       "sessions": 1
      }
     ],
-    "total": 28
+    "total": 42
    }
   }
  ]
