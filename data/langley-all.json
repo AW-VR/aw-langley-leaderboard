@@ -2,9 +2,14 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "all",
  "periodLabel": "All time",
- "generatedAt": "2026-12-17T02:25:41.782Z",
+ "generatedAt": "2026-12-17T09:51:29.777Z",
  "source": "https://v2.another-world.com/en/leaderboard",
- "errors": [],
+ "errors": [
+  "fetch failed",
+  "fetch failed",
+  "fetch failed",
+  "fetch failed"
+ ],
  "boards": [
   {
    "id": "kernel-survival-protocol",
@@ -85,7 +90,8 @@
       "raw": "Kimpossible B",
       "score": 371
      }
-    ]
+    ],
+    "stale": true
    },
    "players": {
     "rows": [
@@ -170,7 +176,8 @@
       "sessions": 1
      }
     ],
-    "total": 82
+    "total": 82,
+    "stale": true
    }
   },
   {
@@ -252,7 +259,8 @@
       "raw": "Lunar Lancers R",
       "score": 6477
      }
-    ]
+    ],
+    "stale": true
    },
    "players": {
     "rows": [
@@ -337,7 +345,8 @@
       "sessions": 1
      }
     ],
-    "total": 252
+    "total": 252,
+    "stale": true
    }
   },
   {
@@ -1467,7 +1476,7 @@
      },
      {
       "place": 6,
-      "name": "Harper",
+      "name": "Nara",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1475,7 +1484,7 @@
      },
      {
       "place": 6,
-      "name": "Nara",
+      "name": "Harper",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1491,19 +1500,19 @@
      },
      {
       "place": 8,
-      "name": "Riftfall",
-      "team": "Shadow Squad",
-      "side": null,
-      "score": 185,
-      "sessions": 4
-     },
-     {
-      "place": 8,
       "name": "Emberstrike",
       "team": "Stormbringers",
       "side": null,
       "score": 185,
       "sessions": 3
+     },
+     {
+      "place": 8,
+      "name": "Riftfall",
+      "team": "Shadow Squad",
+      "side": null,
+      "score": 185,
+      "sessions": 4
      }
     ],
     "total": 248
@@ -1777,7 +1786,7 @@
      },
      {
       "place": 2,
-      "name": "Pavneet",
+      "name": "Manjot",
       "team": "Rogue Rangers",
       "side": null,
       "score": 106,
@@ -1785,7 +1794,7 @@
      },
      {
       "place": 2,
-      "name": "Manjot",
+      "name": "Pavneet",
       "team": "Rogue Rangers",
       "side": null,
       "score": 106,
@@ -1825,7 +1834,7 @@
      },
      {
       "place": 5,
-      "name": "Linkin",
+      "name": "Elliot",
       "team": "Solar Wraiths",
       "side": null,
       "score": 63,
@@ -1833,7 +1842,7 @@
      },
      {
       "place": 5,
-      "name": "Elliot",
+      "name": "Linkin",
       "team": "Solar Wraiths",
       "side": null,
       "score": 63,
