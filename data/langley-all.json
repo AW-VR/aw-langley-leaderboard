@@ -2,14 +2,9 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "all",
  "periodLabel": "All time",
- "generatedAt": "2026-12-17T09:51:29.777Z",
+ "generatedAt": "2026-12-17T16:35:23.317Z",
  "source": "https://v2.another-world.com/en/leaderboard",
- "errors": [
-  "fetch failed",
-  "fetch failed",
-  "fetch failed",
-  "fetch failed"
- ],
+ "errors": [],
  "boards": [
   {
    "id": "kernel-survival-protocol",
@@ -90,8 +85,7 @@
       "raw": "Kimpossible B",
       "score": 371
      }
-    ],
-    "stale": true
+    ]
    },
    "players": {
     "rows": [
@@ -176,8 +170,7 @@
       "sessions": 1
      }
     ],
-    "total": 82,
-    "stale": true
+    "total": 82
    }
   },
   {
@@ -259,8 +252,7 @@
       "raw": "Lunar Lancers R",
       "score": 6477
      }
-    ],
-    "stale": true
+    ]
    },
    "players": {
     "rows": [
@@ -345,8 +337,7 @@
       "sessions": 1
      }
     ],
-    "total": 252,
-    "stale": true
+    "total": 276
    }
   },
   {
@@ -694,17 +685,17 @@
     "rows": [
      {
       "place": 1,
-      "name": "Dark Nova",
-      "side": "blue",
-      "raw": "Dark Nova B",
-      "score": 75100
-     },
-     {
-      "place": 2,
       "name": "Galactic Edge",
       "side": "blue",
       "raw": "Galactic Edge B",
       "score": 48550
+     },
+     {
+      "place": 2,
+      "name": "Dark Nova",
+      "side": "blue",
+      "raw": "Dark Nova B",
+      "score": 46450
      },
      {
       "place": 3,
@@ -750,17 +741,17 @@
      },
      {
       "place": 9,
+      "name": "Dark Nova",
+      "side": "blue",
+      "raw": "Dark Nova B",
+      "score": 28650
+     },
+     {
+      "place": 10,
       "name": "The Anomalies",
       "side": "blue",
       "raw": "The Anomalies B",
       "score": 26250
-     },
-     {
-      "place": 10,
-      "name": "The Luminance",
-      "side": "blue",
-      "raw": "The Luminance B",
-      "score": 24050
      }
     ]
    },
@@ -1476,7 +1467,7 @@
      },
      {
       "place": 6,
-      "name": "Nara",
+      "name": "Harper",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1484,7 +1475,7 @@
      },
      {
       "place": 6,
-      "name": "Harper",
+      "name": "Nara",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1500,19 +1491,19 @@
      },
      {
       "place": 8,
-      "name": "Emberstrike",
-      "team": "Stormbringers",
-      "side": null,
-      "score": 185,
-      "sessions": 3
-     },
-     {
-      "place": 8,
       "name": "Riftfall",
       "team": "Shadow Squad",
       "side": null,
       "score": 185,
       "sessions": 4
+     },
+     {
+      "place": 8,
+      "name": "Emberstrike",
+      "team": "Stormbringers",
+      "side": null,
+      "score": 185,
+      "sessions": 3
      }
     ],
     "total": 248
@@ -1818,14 +1809,6 @@
      },
      {
       "place": 4,
-      "name": "Patrick",
-      "team": "The New Dawn",
-      "side": null,
-      "score": 88,
-      "sessions": 1
-     },
-     {
-      "place": 4,
       "name": "Daelin",
       "team": "The New Dawn",
       "side": null,
@@ -1833,8 +1816,16 @@
       "sessions": 1
      },
      {
+      "place": 4,
+      "name": "Patrick",
+      "team": "The New Dawn",
+      "side": null,
+      "score": 88,
+      "sessions": 1
+     },
+     {
       "place": 5,
-      "name": "Elliot",
+      "name": "Linkin",
       "team": "Solar Wraiths",
       "side": null,
       "score": 63,
@@ -1842,7 +1833,7 @@
      },
      {
       "place": 5,
-      "name": "Linkin",
+      "name": "Elliot",
       "team": "Solar Wraiths",
       "side": null,
       "score": 63,

@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-17T09:51:39.762Z",
+ "generatedAt": "2026-12-17T16:35:35.728Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -32,48 +32,62 @@
     "rows": [
      {
       "place": 1,
+      "name": "The Luminance",
+      "side": "blue",
+      "raw": "The Luminance B",
+      "score": 6349
+     },
+     {
+      "place": 2,
       "name": "Shadow Sabers",
       "side": "red",
       "raw": "Shadow Sabers R",
       "score": 5022
      },
      {
-      "place": 2,
+      "place": 3,
       "name": "The Pulse",
       "side": "red",
       "raw": "The Pulse R",
       "score": 4314
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Shadow Squad",
       "side": "red",
       "raw": "Shadow Squad R",
       "score": 4204
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Quantum Quest B & Quantum Quest",
       "side": "red",
       "raw": "Quantum Quest B & Quantum Quest R",
       "score": 3954
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Rogue Rangers",
       "side": "red",
       "raw": "Rogue Rangers R",
       "score": 3558
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Frozen Armada",
       "side": "red",
       "raw": "Frozen Armada R",
       "score": 2747
      },
      {
-      "place": 7,
+      "place": 8,
+      "name": "The Luminance B & The Luminance",
+      "side": "red",
+      "raw": "The Luminance B & The Luminance R",
+      "score": 0
+     },
+     {
+      "place": 8,
       "name": "Rogue Rangers B & Rogue Rangers",
       "side": "red",
       "raw": "Rogue Rangers B & Rogue Rangers R",
@@ -149,22 +163,22 @@
      },
      {
       "place": 9,
-      "name": "Emberflow",
-      "team": "Shadow Squad",
-      "side": "red",
-      "score": 942,
+      "name": "Jim",
+      "team": "The Luminance",
+      "side": "blue",
+      "score": 1011,
       "sessions": 1
      },
      {
       "place": 10,
-      "name": "Dylan",
-      "team": "Quantum Quest B & Quantum Quest",
-      "side": "red",
-      "score": 934,
+      "name": "Colin",
+      "team": "The Luminance",
+      "side": "blue",
+      "score": 993,
       "sessions": 1
      }
     ],
-    "total": 34
+    "total": 58
    }
   },
   {
