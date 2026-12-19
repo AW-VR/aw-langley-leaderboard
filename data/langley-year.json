@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "year",
  "periodLabel": "This year",
- "generatedAt": "2026-12-18T22:47:56.482Z",
+ "generatedAt": "2026-12-19T02:11:36.894Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -699,52 +699,52 @@
      },
      {
       "place": 3,
+      "name": "Iron Legion",
+      "side": "blue",
+      "raw": "Iron Legion B",
+      "score": 43400
+     },
+     {
+      "place": 4,
       "name": "Rogue Rangers",
       "side": "blue",
       "raw": "Rogue Rangers B",
       "score": 39950
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "The New Dawn",
       "side": "blue",
       "raw": "The New Dawn B",
       "score": 36800
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "The Spectres",
       "side": "blue",
       "raw": "The Spectres B",
       "score": 35400
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Shadow Squad",
       "side": "blue",
       "raw": "Shadow Squad B",
       "score": 34800
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Sonic Boom",
       "side": "blue",
       "raw": "Sonic Boom B",
       "score": 30350
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "The Anomalies",
       "side": "blue",
       "raw": "The Anomalies B",
       "score": 26250
-     },
-     {
-      "place": 9,
-      "name": "Iron Legion",
-      "side": "blue",
-      "raw": "Iron Legion B",
-      "score": 25300
      },
      {
       "place": 10,
@@ -1467,7 +1467,7 @@
      },
      {
       "place": 6,
-      "name": "Nara",
+      "name": "Harper",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1475,7 +1475,7 @@
      },
      {
       "place": 6,
-      "name": "Harper",
+      "name": "Nara",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
