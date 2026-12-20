@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "all",
  "periodLabel": "All time",
- "generatedAt": "2026-12-19T22:09:18.447Z",
+ "generatedAt": "2026-12-20T00:58:43.407Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -685,59 +685,59 @@
     "rows": [
      {
       "place": 1,
+      "name": "Dark Nova",
+      "side": "blue",
+      "raw": "Dark Nova B",
+      "score": 75100
+     },
+     {
+      "place": 2,
       "name": "Galactic Edge",
       "side": "blue",
       "raw": "Galactic Edge B",
       "score": 48550
      },
      {
-      "place": 2,
-      "name": "Dark Nova",
+      "place": 3,
+      "name": "Iron Legion",
       "side": "blue",
-      "raw": "Dark Nova B",
-      "score": 46750
+      "raw": "Iron Legion B",
+      "score": 43400
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Rogue Rangers",
       "side": "blue",
       "raw": "Rogue Rangers B",
       "score": 39950
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "The New Dawn",
       "side": "blue",
       "raw": "The New Dawn B",
       "score": 36800
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "The Spectres",
       "side": "blue",
       "raw": "The Spectres B",
       "score": 35400
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Shadow Squad",
       "side": "blue",
       "raw": "Shadow Squad B",
       "score": 34800
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Sonic Boom",
       "side": "blue",
       "raw": "Sonic Boom B",
       "score": 30350
-     },
-     {
-      "place": 8,
-      "name": "Dark Nova",
-      "side": "blue",
-      "raw": "Dark Nova B",
-      "score": 28350
      },
      {
       "place": 9,
@@ -748,10 +748,10 @@
      },
      {
       "place": 10,
-      "name": "Iron Legion",
+      "name": "The Luminance",
       "side": "blue",
-      "raw": "Iron Legion B",
-      "score": 25300
+      "raw": "The Luminance B",
+      "score": 24050
      }
     ]
    },
@@ -966,19 +966,19 @@
      },
      {
       "place": 6,
-      "name": "Ashu",
-      "team": "Brar",
-      "side": null,
-      "score": 2875,
-      "sessions": 1
-     },
-     {
-      "place": 6,
       "name": "Harman",
       "team": "Aw",
       "side": null,
       "score": 2875,
       "sessions": 2
+     },
+     {
+      "place": 6,
+      "name": "Ashu",
+      "team": "Brar",
+      "side": null,
+      "score": 2875,
+      "sessions": 1
      },
      {
       "place": 7,
@@ -1467,7 +1467,7 @@
      },
      {
       "place": 6,
-      "name": "Nara",
+      "name": "Harper",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1475,7 +1475,7 @@
      },
      {
       "place": 6,
-      "name": "Harper",
+      "name": "Nara",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1491,19 +1491,19 @@
      },
      {
       "place": 8,
-      "name": "Riftfall",
-      "team": "Shadow Squad",
-      "side": null,
-      "score": 185,
-      "sessions": 4
-     },
-     {
-      "place": 8,
       "name": "Emberstrike",
       "team": "Stormbringers",
       "side": null,
       "score": 185,
       "sessions": 3
+     },
+     {
+      "place": 8,
+      "name": "Riftfall",
+      "team": "Shadow Squad",
+      "side": null,
+      "score": 185,
+      "sessions": 4
      }
     ],
     "total": 248
@@ -1761,14 +1761,6 @@
     "rows": [
      {
       "place": 1,
-      "name": "Brynly",
-      "team": "Shadowflare",
-      "side": null,
-      "score": 130,
-      "sessions": 1
-     },
-     {
-      "place": 1,
       "name": "Andy",
       "team": "Shadowflare",
       "side": null,
@@ -1776,8 +1768,16 @@
       "sessions": 1
      },
      {
+      "place": 1,
+      "name": "Brynly",
+      "team": "Shadowflare",
+      "side": null,
+      "score": 130,
+      "sessions": 1
+     },
+     {
       "place": 2,
-      "name": "Manjot",
+      "name": "Pavneet",
       "team": "Rogue Rangers",
       "side": null,
       "score": 106,
@@ -1785,7 +1785,7 @@
      },
      {
       "place": 2,
-      "name": "Pavneet",
+      "name": "Manjot",
       "team": "Rogue Rangers",
       "side": null,
       "score": 106,
