@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-20T18:22:48.649Z",
+ "generatedAt": "2026-12-20T22:24:16.001Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -800,6 +800,13 @@
       "side": null,
       "raw": "Skywatchers",
       "score": 528
+     },
+     {
+      "place": 3,
+      "name": "The New Dawn",
+      "side": null,
+      "raw": "The New Dawn",
+      "score": 223
      }
     ]
    },
@@ -823,6 +830,14 @@
      },
      {
       "place": 3,
+      "name": "Ryder",
+      "team": "The New Dawn",
+      "side": null,
+      "score": 124,
+      "sessions": 1
+     },
+     {
+      "place": 4,
       "name": "Judy",
       "team": "Dark Matter",
       "side": null,
@@ -830,7 +845,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Sahiba",
       "team": "Dark Matter",
       "side": null,
@@ -838,7 +853,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Macy",
       "team": "Dark Matter",
       "side": null,
@@ -846,7 +861,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Nara",
       "team": "Dark Matter",
       "side": null,
@@ -854,7 +869,15 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
+      "name": "Charlize",
+      "team": "The New Dawn",
+      "side": null,
+      "score": 99,
+      "sessions": 1
+     },
+     {
+      "place": 9,
       "name": "Lennox",
       "team": "Dark Matter",
       "side": null,
@@ -862,31 +885,15 @@
       "sessions": 1
      },
      {
-      "place": 8,
-      "name": "Hank",
-      "team": "Skywatchers",
-      "side": null,
-      "score": 95,
-      "sessions": 1
-     },
-     {
-      "place": 8,
+      "place": 10,
       "name": "Zahra",
       "team": "Dark Matter",
       "side": null,
       "score": 95,
       "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Harlow",
-      "team": "Dark Matter",
-      "side": null,
-      "score": 93,
-      "sessions": 1
      }
     ],
-    "total": 23
+    "total": 25
    }
   },
   {
@@ -911,6 +918,13 @@
       "side": null,
       "raw": "Skywatchers",
       "score": 1062
+     },
+     {
+      "place": 3,
+      "name": "The New Dawn",
+      "side": null,
+      "raw": "The New Dawn",
+      "score": 259
      }
     ]
    },
@@ -982,22 +996,22 @@
      },
      {
       "place": 8,
-      "name": "Nigel",
-      "team": "Skywatchers",
+      "name": "Ryder",
+      "team": "The New Dawn",
       "side": null,
-      "score": 119,
+      "score": 134,
       "sessions": 1
      },
      {
       "place": 9,
-      "name": "Lennox",
-      "team": "Dark Matter",
+      "name": "Charlize",
+      "team": "The New Dawn",
       "side": null,
-      "score": 116,
+      "score": 125,
       "sessions": 1
      }
     ],
-    "total": 25
+    "total": 27
    }
   },
   {
@@ -1025,6 +1039,13 @@
      },
      {
       "place": 3,
+      "name": "The New Dawn",
+      "side": null,
+      "raw": "The New Dawn",
+      "score": 2042
+     },
+     {
+      "place": 4,
       "name": "Skywatchers",
       "side": null,
       "raw": "Skywatchers",
@@ -1036,6 +1057,14 @@
     "rows": [
      {
       "place": 1,
+      "name": "Charlize",
+      "team": "The New Dawn",
+      "side": null,
+      "score": 1126,
+      "sessions": 1
+     },
+     {
+      "place": 2,
       "name": "Everly",
       "team": "Dark Matter",
       "side": null,
@@ -1043,7 +1072,7 @@
       "sessions": 1
      },
      {
-      "place": 2,
+      "place": 3,
       "name": "Harlow",
       "team": "Dark Matter",
       "side": null,
@@ -1051,7 +1080,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Lennox",
       "team": "Dark Matter",
       "side": null,
@@ -1059,7 +1088,15 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
+      "name": "Ryder",
+      "team": "The New Dawn",
+      "side": null,
+      "score": 916,
+      "sessions": 1
+     },
+     {
+      "place": 6,
       "name": "Skyride",
       "team": "The Unbroken",
       "side": null,
@@ -1067,7 +1104,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 7,
       "name": "Nara",
       "team": "Dark Matter",
       "side": null,
@@ -1075,7 +1112,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 8,
       "name": "Zahra",
       "team": "Dark Matter",
       "side": null,
@@ -1083,7 +1120,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 9,
       "name": "Macy",
       "team": "Dark Matter",
       "side": null,
@@ -1091,31 +1128,15 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 10,
       "name": "Ahvan",
       "team": "Dark Matter",
       "side": null,
       "score": 594,
       "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Radiantpath",
-      "team": "The Unbroken",
-      "side": null,
-      "score": 575,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Daydreamer",
-      "team": "The Unbroken",
-      "side": null,
-      "score": 556,
-      "sessions": 1
      }
     ],
-    "total": 39
+    "total": 41
    }
   },
   {
