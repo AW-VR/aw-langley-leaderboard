@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-21T02:05:09.072Z",
+ "generatedAt": "2026-12-21T08:54:48.405Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -32,62 +32,69 @@
     "rows": [
      {
       "place": 1,
+      "name": "Phoenix Talon",
+      "side": "red",
+      "raw": "Phoenix Talon R",
+      "score": 10375
+     },
+     {
+      "place": 2,
       "name": "The Luminance",
       "side": "blue",
       "raw": "The Luminance B",
       "score": 6349
      },
      {
-      "place": 2,
+      "place": 3,
       "name": "Shadow Sabers",
       "side": "red",
       "raw": "Shadow Sabers R",
       "score": 5022
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "The Pulse",
       "side": "red",
       "raw": "The Pulse R",
       "score": 4314
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Shadow Squad",
       "side": "red",
       "raw": "Shadow Squad R",
       "score": 4204
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Quantum Quest B & Quantum Quest",
       "side": "red",
       "raw": "Quantum Quest B & Quantum Quest R",
       "score": 3954
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Rogue Rangers",
       "side": "red",
       "raw": "Rogue Rangers R",
       "score": 3558
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Frozen Armada",
       "side": "red",
       "raw": "Frozen Armada R",
       "score": 2747
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "The Luminance B & The Luminance",
       "side": "red",
       "raw": "The Luminance B & The Luminance R",
       "score": 0
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Rogue Rangers B & Rogue Rangers",
       "side": "red",
       "raw": "Rogue Rangers B & Rogue Rangers R",
@@ -131,6 +138,14 @@
      },
      {
       "place": 5,
+      "name": "Jonathan",
+      "team": "Phoenix Talon",
+      "side": "red",
+      "score": 1474,
+      "sessions": 1
+     },
+     {
+      "place": 6,
       "name": "Jude",
       "team": "Quantum Quest B & Quantum Quest",
       "side": "red",
@@ -138,7 +153,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Sahaj",
       "team": "Frozen Armada",
       "side": "red",
@@ -146,39 +161,31 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
+      "name": "Youssef",
+      "team": "Phoenix Talon",
+      "side": "red",
+      "score": 1082,
+      "sessions": 1
+     },
+     {
+      "place": 9,
+      "name": "Steve",
+      "team": "Phoenix Talon",
+      "side": "red",
+      "score": 1078,
+      "sessions": 1
+     },
+     {
+      "place": 10,
       "name": "Quantumjump",
       "team": "Shadow Squad",
       "side": "red",
       "score": 1037,
       "sessions": 1
-     },
-     {
-      "place": 8,
-      "name": "Sarab",
-      "team": "Frozen Armada",
-      "side": "red",
-      "score": 1024,
-      "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Jim",
-      "team": "The Luminance",
-      "side": "blue",
-      "score": 1011,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Colin",
-      "team": "The Luminance",
-      "side": "blue",
-      "score": 993,
-      "sessions": 1
      }
     ],
-    "total": 58
+    "total": 72
    }
   },
   {

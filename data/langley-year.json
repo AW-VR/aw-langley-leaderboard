@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "year",
  "periodLabel": "This year",
- "generatedAt": "2026-12-21T02:05:04.136Z",
+ "generatedAt": "2026-12-21T08:54:43.647Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -184,73 +184,73 @@
     "rows": [
      {
       "place": 1,
+      "name": "Phoenix Talon",
+      "side": "red",
+      "raw": "Phoenix Talon R",
+      "score": 14341
+     },
+     {
+      "place": 2,
       "name": "The Empyrean",
       "side": "red",
       "raw": "The Empyrean R",
       "score": 11882
      },
      {
-      "place": 2,
+      "place": 3,
       "name": "Shadow Squad",
       "side": "red",
       "raw": "Shadow Squad R",
       "score": 8846
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Shadow Sabers",
       "side": "red",
       "raw": "Shadow Sabers R",
       "score": 8221
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "The Nomads",
       "side": "red",
       "raw": "The Nomads R",
       "score": 7529
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Astral Agents",
       "side": "red",
       "raw": "Astral Agents R",
       "score": 7246
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Nexus Knights",
       "side": "red",
       "raw": "Nexus Knights R",
       "score": 7040
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Stormbringers",
       "side": "red",
       "raw": "Stormbringers R",
       "score": 6588
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Frostguard",
       "side": "red",
       "raw": "Frostguard R",
       "score": 6529
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Solar Surge",
       "side": "red",
       "raw": "Solar Surge R",
       "score": 6488
-     },
-     {
-      "place": 10,
-      "name": "Lunar Lancers",
-      "side": "red",
-      "raw": "Lunar Lancers R",
-      "score": 6477
      }
     ]
    },
@@ -337,7 +337,7 @@
       "sessions": 1
      }
     ],
-    "total": 267
+    "total": 281
    }
   },
   {
@@ -699,52 +699,52 @@
      },
      {
       "place": 3,
+      "name": "Iron Legion",
+      "side": "blue",
+      "raw": "Iron Legion B",
+      "score": 43400
+     },
+     {
+      "place": 4,
       "name": "Rogue Rangers",
       "side": "blue",
       "raw": "Rogue Rangers B",
       "score": 39950
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "The New Dawn",
       "side": "blue",
       "raw": "The New Dawn B",
       "score": 36800
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "The Spectres",
       "side": "blue",
       "raw": "The Spectres B",
       "score": 35400
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Shadow Squad",
       "side": "blue",
       "raw": "Shadow Squad B",
       "score": 34800
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Sonic Boom",
       "side": "blue",
       "raw": "Sonic Boom B",
       "score": 30350
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "The Anomalies",
       "side": "blue",
       "raw": "The Anomalies B",
       "score": 26250
-     },
-     {
-      "place": 9,
-      "name": "Iron Legion",
-      "side": "blue",
-      "raw": "Iron Legion B",
-      "score": 25300
      },
      {
       "place": 10,
@@ -1761,7 +1761,7 @@
     "rows": [
      {
       "place": 1,
-      "name": "Brynly",
+      "name": "Andy",
       "team": "Shadowflare",
       "side": null,
       "score": 130,
@@ -1769,7 +1769,7 @@
      },
      {
       "place": 1,
-      "name": "Andy",
+      "name": "Brynly",
       "team": "Shadowflare",
       "side": null,
       "score": 130,
@@ -1793,14 +1793,6 @@
      },
      {
       "place": 3,
-      "name": "Alefiyah",
-      "team": "The Ascenders",
-      "side": null,
-      "score": 90,
-      "sessions": 1
-     },
-     {
-      "place": 3,
       "name": "Jumana",
       "team": "The Ascenders",
       "side": null,
@@ -1808,11 +1800,11 @@
       "sessions": 1
      },
      {
-      "place": 4,
-      "name": "Daelin",
-      "team": "The New Dawn",
+      "place": 3,
+      "name": "Alefiyah",
+      "team": "The Ascenders",
       "side": null,
-      "score": 88,
+      "score": 90,
       "sessions": 1
      },
      {
@@ -1824,8 +1816,16 @@
       "sessions": 1
      },
      {
+      "place": 4,
+      "name": "Daelin",
+      "team": "The New Dawn",
+      "side": null,
+      "score": 88,
+      "sessions": 1
+     },
+     {
       "place": 5,
-      "name": "Maverick",
+      "name": "Lennyn",
       "team": "The Untamed",
       "side": null,
       "score": 59,
@@ -1833,7 +1833,7 @@
      },
      {
       "place": 5,
-      "name": "Maybelle",
+      "name": "Maverick",
       "team": "The Untamed",
       "side": null,
       "score": 59,
