@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-20T22:24:16.001Z",
+ "generatedAt": "2026-12-21T02:05:09.072Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -886,8 +886,8 @@
      },
      {
       "place": 10,
-      "name": "Zahra",
-      "team": "Dark Matter",
+      "name": "Hank",
+      "team": "Skywatchers",
       "side": null,
       "score": 95,
       "sessions": 1
