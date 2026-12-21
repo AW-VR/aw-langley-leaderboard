@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-21T08:54:48.405Z",
+ "generatedAt": "2026-12-21T18:57:53.636Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -574,20 +574,27 @@
      },
      {
       "place": 3,
+      "name": "The Unbroken",
+      "side": null,
+      "raw": "The Unbroken",
+      "score": 4010
+     },
+     {
+      "place": 4,
       "name": "Shadow Sabers",
       "side": null,
       "raw": "Shadow Sabers",
       "score": 3910
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Rift Riders",
       "side": null,
       "raw": "Rift Riders",
       "score": 1085
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Burning Aces",
       "side": null,
       "raw": "Burning Aces",
@@ -615,6 +622,14 @@
      },
      {
       "place": 3,
+      "name": "Shawn",
+      "team": "The Unbroken",
+      "side": null,
+      "score": 1845,
+      "sessions": 1
+     },
+     {
+      "place": 4,
       "name": "Hulk",
       "team": "Rogue Rangers",
       "side": null,
@@ -622,7 +637,7 @@
       "sessions": 2
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Blitzen",
       "team": "Rogue Rangers",
       "side": null,
@@ -630,7 +645,7 @@
       "sessions": 2
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Donner",
       "team": "Rogue Rangers",
       "side": null,
@@ -638,7 +653,7 @@
       "sessions": 2
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Doctor Strange",
       "team": "Rogue Rangers",
       "side": null,
@@ -646,7 +661,7 @@
       "sessions": 2
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Landon B.",
       "team": "The Forge",
       "side": null,
@@ -654,7 +669,7 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Lachlan",
       "team": "Shadow Sabers",
       "side": null,
@@ -662,23 +677,15 @@
       "sessions": 1
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Vixen",
       "team": "Rogue Rangers",
       "side": null,
       "score": 1250,
       "sessions": 2
-     },
-     {
-      "place": 10,
-      "name": "Wolverine",
-      "team": "Rogue Rangers",
-      "side": null,
-      "score": 1195,
-      "sessions": 2
      }
     ],
-    "total": 26
+    "total": 30
    }
   },
   {
@@ -893,8 +900,8 @@
      },
      {
       "place": 10,
-      "name": "Hank",
-      "team": "Skywatchers",
+      "name": "Zahra",
+      "team": "Dark Matter",
       "side": null,
       "score": 95,
       "sessions": 1
