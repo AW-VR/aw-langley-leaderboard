@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "year",
  "periodLabel": "This year",
- "generatedAt": "2026-12-23T02:20:47.677Z",
+ "generatedAt": "2026-12-23T09:59:47.987Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -838,7 +838,7 @@
       "sessions": 1
      }
     ],
-    "total": 157
+    "total": 158
    }
   },
   {
@@ -1467,7 +1467,7 @@
      },
      {
       "place": 6,
-      "name": "Nara",
+      "name": "Harper",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1475,7 +1475,7 @@
      },
      {
       "place": 6,
-      "name": "Harper",
+      "name": "Nara",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1777,7 +1777,7 @@
      },
      {
       "place": 2,
-      "name": "Manjot",
+      "name": "Pavneet",
       "team": "Rogue Rangers",
       "side": null,
       "score": 106,
@@ -1785,7 +1785,7 @@
      },
      {
       "place": 2,
-      "name": "Pavneet",
+      "name": "Manjot",
       "team": "Rogue Rangers",
       "side": null,
       "score": 106,

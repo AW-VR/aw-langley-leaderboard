@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-23T02:20:52.071Z",
+ "generatedAt": "2026-12-23T09:59:53.903Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -508,6 +508,13 @@
       "side": "blue",
       "raw": "The New Dawn B",
       "score": 17000
+     },
+     {
+      "place": 4,
+      "name": "The Untamed",
+      "side": "blue",
+      "raw": "The Untamed B",
+      "score": 9150
      }
     ]
    },
@@ -531,6 +538,14 @@
      },
      {
       "place": 3,
+      "name": "Driftflare",
+      "team": "The Untamed",
+      "side": "blue",
+      "score": 183,
+      "sessions": 1
+     },
+     {
+      "place": 4,
       "name": "Tanner",
       "team": "The New Dawn",
       "side": "blue",
@@ -538,7 +553,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Taisto",
       "team": "Shadow Squad",
       "side": "blue",
@@ -546,7 +561,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Dayton",
       "team": "Shadow Squad",
       "side": "blue",
@@ -554,7 +569,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Bone",
       "team": "Shadow Squad",
       "side": "blue",
@@ -562,7 +577,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Jase",
       "team": "Shadow Squad",
       "side": "blue",
@@ -570,7 +585,7 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Mak",
       "team": "Shadow Squad",
       "side": "blue",
@@ -578,23 +593,15 @@
       "sessions": 1
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Sunflare",
       "team": "Shadow Squad",
       "side": "blue",
       "score": 85,
       "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Rob",
-      "team": "The New Dawn",
-      "side": "blue",
-      "score": 78,
-      "sessions": 1
      }
     ],
-    "total": 12
+    "total": 13
    }
   },
   {
