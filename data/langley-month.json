@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-22T21:58:08.322Z",
+ "generatedAt": "2026-12-23T02:20:52.071Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -14,11 +14,52 @@
    "image": "../img/kernel-survival-protocol.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/0dce09d6-f40b-11ed-a573-37ed5aeb30eb?modeId=SurvivalFactory&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": []
+    "rows": [
+     {
+      "place": 1,
+      "name": "The Untamed",
+      "side": "red",
+      "raw": "The Untamed R",
+      "score": 292
+     }
+    ]
    },
    "players": {
-    "rows": [],
-    "total": null
+    "rows": [
+     {
+      "place": 1,
+      "name": "Aiden",
+      "team": "The Untamed",
+      "side": "red",
+      "score": 106,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Alex",
+      "team": "The Untamed",
+      "side": "red",
+      "score": 65,
+      "sessions": 1
+     },
+     {
+      "place": 3,
+      "name": "Andy",
+      "team": "The Untamed",
+      "side": "red",
+      "score": 61,
+      "sessions": 1
+     },
+     {
+      "place": 4,
+      "name": "Westley",
+      "team": "The Untamed",
+      "side": "red",
+      "score": 60,
+      "sessions": 1
+     }
+    ],
+    "total": 4
    }
   },
   {
@@ -199,20 +240,27 @@
     "rows": [
      {
       "place": 1,
+      "name": "Sky Sentinels",
+      "side": null,
+      "raw": "Sky Sentinels",
+      "score": 104918
+     },
+     {
+      "place": 2,
       "name": "Shadow Sabers",
       "side": null,
       "raw": "Shadow Sabers",
       "score": 102298
      },
      {
-      "place": 2,
+      "place": 3,
       "name": "Quantum Quest",
       "side": null,
       "raw": "Quantum Quest",
       "score": 65719
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Tidebreakers",
       "side": null,
       "raw": "Tidebreakers",
@@ -224,6 +272,22 @@
     "rows": [
      {
       "place": 1,
+      "name": "Andy",
+      "team": "Sky Sentinels",
+      "side": null,
+      "score": 35468,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Alex",
+      "team": "Sky Sentinels",
+      "side": null,
+      "score": 23896,
+      "sessions": 1
+     },
+     {
+      "place": 3,
       "name": "Declan",
       "team": "Quantum Quest",
       "side": null,
@@ -231,7 +295,23 @@
       "sessions": 1
      },
      {
-      "place": 2,
+      "place": 4,
+      "name": "Aiden",
+      "team": "Sky Sentinels",
+      "side": null,
+      "score": 22802,
+      "sessions": 1
+     },
+     {
+      "place": 5,
+      "name": "Westley",
+      "team": "Sky Sentinels",
+      "side": null,
+      "score": 22752,
+      "sessions": 1
+     },
+     {
+      "place": 6,
       "name": "Larson",
       "team": "Shadow Sabers",
       "side": null,
@@ -239,7 +319,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 7,
       "name": "Dominic",
       "team": "Quantum Quest",
       "side": null,
@@ -247,7 +327,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 8,
       "name": "Jeremy",
       "team": "Quantum Quest",
       "side": null,
@@ -255,7 +335,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 9,
       "name": "Chase",
       "team": "Shadow Sabers",
       "side": null,
@@ -263,47 +343,15 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 10,
       "name": "Lachlan",
       "team": "Shadow Sabers",
       "side": null,
       "score": 11370,
       "sessions": 1
-     },
-     {
-      "place": 7,
-      "name": "Cole",
-      "team": "Shadow Sabers",
-      "side": null,
-      "score": 10272,
-      "sessions": 1
-     },
-     {
-      "place": 8,
-      "name": "Easin",
-      "team": "Quantum Quest",
-      "side": null,
-      "score": 9775,
-      "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Christian",
-      "team": "Shadow Sabers",
-      "side": null,
-      "score": 8140,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Boaz",
-      "team": "Shadow Sabers",
-      "side": null,
-      "score": 7532,
-      "sessions": 1
      }
     ],
-    "total": 18
+    "total": 23
    }
   },
   {
@@ -821,6 +869,13 @@
       "side": null,
       "raw": "The New Dawn",
       "score": 223
+     },
+     {
+      "place": 4,
+      "name": "The Untamed",
+      "side": null,
+      "raw": "The Untamed",
+      "score": 189
      }
     ]
    },
@@ -860,6 +915,14 @@
      },
      {
       "place": 5,
+      "name": "Clayton",
+      "team": "The Untamed",
+      "side": null,
+      "score": 108,
+      "sessions": 1
+     },
+     {
+      "place": 6,
       "name": "Sahiba",
       "team": "Dark Matter",
       "side": null,
@@ -867,7 +930,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Macy",
       "team": "Dark Matter",
       "side": null,
@@ -875,7 +938,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Nara",
       "team": "Dark Matter",
       "side": null,
@@ -883,7 +946,7 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Charlize",
       "team": "The New Dawn",
       "side": null,
@@ -891,23 +954,15 @@
       "sessions": 1
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Lennox",
       "team": "Dark Matter",
       "side": null,
       "score": 97,
       "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Hank",
-      "team": "Skywatchers",
-      "side": null,
-      "score": 95,
-      "sessions": 1
      }
     ],
-    "total": 25
+    "total": 27
    }
   },
   {
@@ -935,6 +990,13 @@
      },
      {
       "place": 3,
+      "name": "The Untamed",
+      "side": null,
+      "raw": "The Untamed",
+      "score": 270
+     },
+     {
+      "place": 4,
       "name": "The New Dawn",
       "side": null,
       "raw": "The New Dawn",
@@ -994,6 +1056,14 @@
      },
      {
       "place": 6,
+      "name": "Skylight",
+      "team": "The Untamed",
+      "side": null,
+      "score": 166,
+      "sessions": 1
+     },
+     {
+      "place": 7,
       "name": "Zahra",
       "team": "Dark Matter",
       "side": null,
@@ -1001,7 +1071,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Cyenna",
       "team": "Skywatchers",
       "side": null,
@@ -1009,23 +1079,15 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Ryder",
       "team": "The New Dawn",
       "side": null,
       "score": 134,
       "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Charlize",
-      "team": "The New Dawn",
-      "side": null,
-      "score": 125,
-      "sessions": 1
      }
     ],
-    "total": 27
+    "total": 29
    }
   },
   {
@@ -1064,6 +1126,13 @@
       "side": null,
       "raw": "Skywatchers",
       "score": 1401
+     },
+     {
+      "place": 5,
+      "name": "The Untamed",
+      "side": null,
+      "raw": "The Untamed",
+      "score": 839
      }
     ]
    },
@@ -1150,7 +1219,7 @@
       "sessions": 1
      }
     ],
-    "total": 41
+    "total": 43
    }
   },
   {
