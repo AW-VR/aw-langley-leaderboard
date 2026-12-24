@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "all",
  "periodLabel": "All time",
- "generatedAt": "2026-12-23T21:59:17.351Z",
+ "generatedAt": "2026-12-24T02:39:06.516Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -966,19 +966,19 @@
      },
      {
       "place": 6,
-      "name": "Harman",
-      "team": "Aw",
-      "side": null,
-      "score": 2875,
-      "sessions": 2
-     },
-     {
-      "place": 6,
       "name": "Ashu",
       "team": "Brar",
       "side": null,
       "score": 2875,
       "sessions": 1
+     },
+     {
+      "place": 6,
+      "name": "Harman",
+      "team": "Aw",
+      "side": null,
+      "score": 2875,
+      "sessions": 2
      },
      {
       "place": 7,
@@ -1193,66 +1193,66 @@
      },
      {
       "place": 2,
+      "name": "The Untamed",
+      "side": null,
+      "raw": "The Untamed",
+      "score": 873
+     },
+     {
+      "place": 3,
       "name": "Echo Striders",
       "side": null,
       "raw": "Echo Striders",
       "score": 671
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Mens Toes",
       "side": null,
       "raw": "Mens Toes",
       "score": 623
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Solar Surge",
       "side": null,
       "raw": "Solar Surge",
       "score": 535
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Skywatchers",
       "side": null,
       "raw": "Skywatchers",
       "score": 528
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Trevor",
       "side": null,
       "raw": "Trevor",
       "score": 521
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Another World",
       "side": null,
       "raw": "Another World",
       "score": 514
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Aurora Wolves",
       "side": null,
       "raw": "Aurora Wolves",
       "score": 470
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Nova Blazers",
       "side": null,
       "raw": "Nova Blazers",
       "score": 446
-     },
-     {
-      "place": 10,
-      "name": "Simon",
-      "side": null,
-      "raw": "Simon",
-      "score": 431
      }
     ]
    },
@@ -1268,6 +1268,14 @@
      },
      {
       "place": 2,
+      "name": "Ethan",
+      "team": "The Untamed",
+      "side": null,
+      "score": 186,
+      "sessions": 1
+     },
+     {
+      "place": 3,
       "name": "Lilly",
       "team": "Trevor",
       "side": null,
@@ -1275,7 +1283,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Angellina",
       "team": "Trevor",
       "side": null,
@@ -1283,7 +1291,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Skylift",
       "team": "Echo Striders",
       "side": null,
@@ -1291,7 +1299,15 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
+      "name": "Ryan",
+      "team": "The Untamed",
+      "side": null,
+      "score": 152,
+      "sessions": 1
+     },
+     {
+      "place": 7,
       "name": "True",
       "team": "Mens Toes",
       "side": null,
@@ -1299,7 +1315,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 8,
       "name": "Tristan",
       "team": "Mens Toes",
       "side": null,
@@ -1307,7 +1323,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 9,
       "name": "Sienna",
       "team": "Mens Toes",
       "side": null,
@@ -1315,31 +1331,15 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 10,
       "name": "Daybound",
       "team": "Stormbringers",
       "side": null,
       "score": 142,
       "sessions": 3
-     },
-     {
-      "place": 9,
-      "name": "Stardust",
-      "team": "Echo Striders",
-      "side": null,
-      "score": 141,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Lilly",
-      "team": "Simon",
-      "side": null,
-      "score": 139,
-      "sessions": 1
      }
     ],
-    "total": 252
+    "total": 256
    }
   },
   {
@@ -1360,52 +1360,52 @@
      },
      {
       "place": 2,
+      "name": "The Untamed",
+      "side": null,
+      "raw": "The Untamed",
+      "score": 1345
+     },
+     {
+      "place": 3,
       "name": "Skywatchers",
       "side": null,
       "raw": "Skywatchers",
       "score": 1062
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Solar Surge",
       "side": null,
       "raw": "Solar Surge",
       "score": 955
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Shadow Squad",
       "side": null,
       "raw": "Shadow Squad",
       "score": 935
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Nova Blazers",
       "side": null,
       "raw": "Nova Blazers",
       "score": 921
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Solar Impact",
       "side": null,
       "raw": "Solar Impact",
       "score": 890
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Aurora Wolves",
       "side": null,
       "raw": "Aurora Wolves",
       "score": 646
-     },
-     {
-      "place": 8,
-      "name": "The Untamed",
-      "side": null,
-      "raw": "The Untamed",
-      "score": 622
      },
      {
       "place": 9,
@@ -1435,6 +1435,14 @@
      },
      {
       "place": 2,
+      "name": "Ryan",
+      "team": "The Untamed",
+      "side": null,
+      "score": 229,
+      "sessions": 1
+     },
+     {
+      "place": 3,
       "name": "Spirit Dash",
       "team": "Shadow Squad",
       "side": null,
@@ -1442,7 +1450,7 @@
       "sessions": 6
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Skylift",
       "team": "Stormbringers",
       "side": null,
@@ -1450,7 +1458,7 @@
       "sessions": 3
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Judy",
       "team": "Dark Matter",
       "side": null,
@@ -1458,7 +1466,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Daybound",
       "team": "Stormbringers",
       "side": null,
@@ -1466,15 +1474,7 @@
       "sessions": 3
      },
      {
-      "place": 6,
-      "name": "Harper",
-      "team": "Dark Matter",
-      "side": null,
-      "score": 192,
-      "sessions": 1
-     },
-     {
-      "place": 6,
+      "place": 7,
       "name": "Nara",
       "team": "Dark Matter",
       "side": null,
@@ -1483,6 +1483,14 @@
      },
      {
       "place": 7,
+      "name": "Harper",
+      "team": "Dark Matter",
+      "side": null,
+      "score": 192,
+      "sessions": 1
+     },
+     {
+      "place": 8,
       "name": "Macy",
       "team": "Dark Matter",
       "side": null,
@@ -1491,22 +1499,14 @@
      },
      {
       "place": 8,
-      "name": "Emberstrike",
-      "team": "Stormbringers",
+      "name": "Ethan",
+      "team": "The Untamed",
       "side": null,
-      "score": 185,
-      "sessions": 3
-     },
-     {
-      "place": 8,
-      "name": "Riftfall",
-      "team": "Shadow Squad",
-      "side": null,
-      "score": 185,
-      "sessions": 4
+      "score": 190,
+      "sessions": 1
      }
     ],
-    "total": 252
+    "total": 256
    }
   },
   {
@@ -1555,38 +1555,38 @@
      },
      {
       "place": 6,
+      "name": "The Untamed",
+      "side": null,
+      "raw": "The Untamed",
+      "score": 6162
+     },
+     {
+      "place": 7,
       "name": "Sky Serpents",
       "side": null,
       "raw": "Sky Serpents",
       "score": 6135
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Electric Edge",
       "side": null,
       "raw": "Electric Edge",
       "score": 5828
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Team Evan 2",
       "side": null,
       "raw": "Team Evan 2",
       "score": 5719
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Solar Surge",
       "side": null,
       "raw": "Solar Surge",
       "score": 5354
-     },
-     {
-      "place": 10,
-      "name": "Skyfire",
-      "side": null,
-      "raw": "Skyfire",
-      "score": 4939
      }
     ]
    },
@@ -1673,7 +1673,7 @@
       "sessions": 1
      }
     ],
-    "total": 283
+    "total": 287
    }
   },
   {
@@ -1825,7 +1825,7 @@
      },
      {
       "place": 5,
-      "name": "Elliot",
+      "name": "Linkin",
       "team": "Solar Wraiths",
       "side": null,
       "score": 63,
@@ -1833,7 +1833,7 @@
      },
      {
       "place": 5,
-      "name": "Linkin",
+      "name": "Elliot",
       "team": "Solar Wraiths",
       "side": null,
       "score": 63,
