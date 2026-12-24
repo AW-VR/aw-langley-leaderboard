@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-24T17:44:48.955Z",
+ "generatedAt": "2026-12-24T22:55:19.204Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -1054,16 +1054,16 @@
      },
      {
       "place": 4,
-      "name": "Macy",
-      "team": "Dark Matter",
+      "name": "Ethan",
+      "team": "The Untamed",
       "side": null,
       "score": 190,
       "sessions": 1
      },
      {
       "place": 4,
-      "name": "Ethan",
-      "team": "The Untamed",
+      "name": "Macy",
+      "team": "Dark Matter",
       "side": null,
       "score": 190,
       "sessions": 1
