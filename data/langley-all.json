@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "all",
  "periodLabel": "All time",
- "generatedAt": "2026-12-24T22:55:11.023Z",
+ "generatedAt": "2026-12-25T03:07:15.527Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -966,19 +966,19 @@
      },
      {
       "place": 6,
-      "name": "Harman",
-      "team": "Aw",
-      "side": null,
-      "score": 2875,
-      "sessions": 2
-     },
-     {
-      "place": 6,
       "name": "Ashu",
       "team": "Brar",
       "side": null,
       "score": 2875,
       "sessions": 1
+     },
+     {
+      "place": 6,
+      "name": "Harman",
+      "team": "Aw",
+      "side": null,
+      "score": 2875,
+      "sessions": 2
      },
      {
       "place": 7,
@@ -1005,7 +1005,7 @@
       "sessions": 2
      }
     ],
-    "total": 1164
+    "total": 1167
    }
   },
   {
@@ -1475,7 +1475,7 @@
      },
      {
       "place": 7,
-      "name": "Harper",
+      "name": "Nara",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1483,7 +1483,7 @@
      },
      {
       "place": 7,
-      "name": "Nara",
+      "name": "Harper",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1777,7 +1777,7 @@
      },
      {
       "place": 2,
-      "name": "Manjot",
+      "name": "Pavneet",
       "team": "Rogue Rangers",
       "side": null,
       "score": 106,
@@ -1785,7 +1785,7 @@
      },
      {
       "place": 2,
-      "name": "Pavneet",
+      "name": "Manjot",
       "team": "Rogue Rangers",
       "side": null,
       "score": 106,
