@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "year",
  "periodLabel": "This year",
- "generatedAt": "2026-12-28T06:33:46.407Z",
+ "generatedAt": "2026-12-28T17:49:44.072Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -504,7 +504,7 @@
       "sessions": 2
      }
     ],
-    "total": 461
+    "total": 465
    }
   },
   {
@@ -567,24 +567,24 @@
      },
      {
       "place": 8,
+      "name": "Tundra Tigers",
+      "side": null,
+      "raw": "Tundra Tigers",
+      "score": 101285
+     },
+     {
+      "place": 9,
       "name": "The Untamed",
       "side": null,
       "raw": "The Untamed",
       "score": 81767
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Chang Team",
       "side": null,
       "raw": "Chang Team",
       "score": 81382
-     },
-     {
-      "place": 10,
-      "name": "Cyber Storm",
-      "side": null,
-      "raw": "Cyber Storm",
-      "score": 81106
      }
     ]
    },
@@ -664,14 +664,14 @@
      },
      {
       "place": 10,
-      "name": "Kayden",
-      "team": "The Frostfire",
+      "name": "Shawn",
+      "team": "Tundra Tigers",
       "side": null,
-      "score": 22919,
+      "score": 22980,
       "sessions": 1
      }
     ],
-    "total": 270
+    "total": 276
    }
   },
   {
@@ -1005,7 +1005,7 @@
       "sessions": 1
      }
     ],
-    "total": 482
+    "total": 484
    }
   },
   {
@@ -1761,7 +1761,7 @@
     "rows": [
      {
       "place": 1,
-      "name": "Brynly",
+      "name": "Andy",
       "team": "Shadowflare",
       "side": null,
       "score": 130,
@@ -1769,7 +1769,7 @@
      },
      {
       "place": 1,
-      "name": "Andy",
+      "name": "Brynly",
       "team": "Shadowflare",
       "side": null,
       "score": 130,
@@ -1809,7 +1809,7 @@
      },
      {
       "place": 4,
-      "name": "Daelin",
+      "name": "Patrick",
       "team": "The New Dawn",
       "side": null,
       "score": 88,
@@ -1817,7 +1817,7 @@
      },
      {
       "place": 4,
-      "name": "Patrick",
+      "name": "Daelin",
       "team": "The New Dawn",
       "side": null,
       "score": 88,

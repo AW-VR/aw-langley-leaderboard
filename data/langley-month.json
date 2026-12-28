@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-28T06:33:50.515Z",
+ "generatedAt": "2026-12-28T17:49:47.852Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -293,13 +293,20 @@
      },
      {
       "place": 3,
+      "name": "Tundra Tigers",
+      "side": null,
+      "raw": "Tundra Tigers",
+      "score": 82689
+     },
+     {
+      "place": 4,
       "name": "Quantum Quest",
       "side": null,
       "raw": "Quantum Quest",
       "score": 65719
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Tidebreakers",
       "side": null,
       "raw": "Tidebreakers",
@@ -319,6 +326,14 @@
      },
      {
       "place": 2,
+      "name": "Ethan",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 25262,
+      "sessions": 1
+     },
+     {
+      "place": 3,
       "name": "Alex",
       "team": "Sky Sentinels",
       "side": null,
@@ -326,7 +341,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Declan",
       "team": "Quantum Quest",
       "side": null,
@@ -334,7 +349,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Aiden",
       "team": "Sky Sentinels",
       "side": null,
@@ -342,7 +357,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Westley",
       "team": "Sky Sentinels",
       "side": null,
@@ -350,7 +365,23 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
+      "name": "Kristina",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 21014,
+      "sessions": 1
+     },
+     {
+      "place": 8,
+      "name": "Jake",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 20310,
+      "sessions": 1
+     },
+     {
+      "place": 9,
       "name": "Larson",
       "team": "Shadow Sabers",
       "side": null,
@@ -358,39 +389,15 @@
       "sessions": 1
      },
      {
-      "place": 7,
-      "name": "Dominic",
-      "team": "Quantum Quest",
-      "side": null,
-      "score": 15699,
-      "sessions": 1
-     },
-     {
-      "place": 8,
-      "name": "Jeremy",
-      "team": "Quantum Quest",
-      "side": null,
-      "score": 12432,
-      "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Chase",
-      "team": "Shadow Sabers",
-      "side": null,
-      "score": 12382,
-      "sessions": 1
-     },
-     {
       "place": 10,
-      "name": "Lachlan",
-      "team": "Shadow Sabers",
+      "name": "Hudson",
+      "team": "Tundra Tigers",
       "side": null,
-      "score": 11370,
+      "score": 16103,
       "sessions": 1
      }
     ],
-    "total": 23
+    "total": 27
    }
   },
   {
@@ -404,27 +411,34 @@
     "rows": [
      {
       "place": 1,
+      "name": "Tundra Tigers",
+      "side": null,
+      "raw": "Tundra Tigers",
+      "score": 101285
+     },
+     {
+      "place": 2,
       "name": "Quantum Quest",
       "side": null,
       "raw": "Quantum Quest",
       "score": 78041
      },
      {
-      "place": 2,
+      "place": 3,
       "name": "Shadow Sabers",
       "side": null,
       "raw": "Shadow Sabers",
       "score": 64026
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "The Forge",
       "side": null,
       "raw": "The Forge",
       "score": 35231
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Rogue Rangers",
       "side": null,
       "raw": "Rogue Rangers",
@@ -436,6 +450,14 @@
     "rows": [
      {
       "place": 1,
+      "name": "Shawn",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 22980,
+      "sessions": 1
+     },
+     {
+      "place": 2,
       "name": "Declan",
       "team": "Quantum Quest",
       "side": null,
@@ -443,7 +465,23 @@
       "sessions": 1
      },
      {
-      "place": 2,
+      "place": 3,
+      "name": "Jake",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 19639,
+      "sessions": 1
+     },
+     {
+      "place": 4,
+      "name": "Jeff",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 19103,
+      "sessions": 1
+     },
+     {
+      "place": 5,
       "name": "Larson",
       "team": "Shadow Sabers",
       "side": null,
@@ -451,7 +489,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 6,
       "name": "Dominic",
       "team": "Quantum Quest",
       "side": null,
@@ -459,7 +497,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 7,
       "name": "Jeremy",
       "team": "Quantum Quest",
       "side": null,
@@ -467,55 +505,31 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 8,
+      "name": "Kristina",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 14147,
+      "sessions": 1
+     },
+     {
+      "place": 9,
+      "name": "Ethan",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 13593,
+      "sessions": 1
+     },
+     {
+      "place": 10,
       "name": "Easin",
       "team": "Quantum Quest",
       "side": null,
       "score": 13156,
       "sessions": 1
-     },
-     {
-      "place": 6,
-      "name": "Brandon",
-      "team": "Quantum Quest",
-      "side": null,
-      "score": 12593,
-      "sessions": 1
-     },
-     {
-      "place": 7,
-      "name": "Cole",
-      "team": "Shadow Sabers",
-      "side": null,
-      "score": 11841,
-      "sessions": 1
-     },
-     {
-      "place": 8,
-      "name": "Thor",
-      "team": "Rogue Rangers",
-      "side": null,
-      "score": 10967,
-      "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Khalil",
-      "team": "Shadow Sabers",
-      "side": null,
-      "score": 9073,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Christian",
-      "team": "Shadow Sabers",
-      "side": null,
-      "score": 8952,
-      "sessions": 1
      }
     ],
-    "total": 31
+    "total": 37
    }
   },
   {
@@ -668,31 +682,31 @@
      },
      {
       "place": 2,
+      "name": "Tundra Tigers",
+      "side": null,
+      "raw": "Tundra Tigers",
+      "score": 6070
+     },
+     {
+      "place": 3,
       "name": "The Forge",
       "side": null,
       "raw": "The Forge",
       "score": 4275
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "The Unbroken",
       "side": null,
       "raw": "The Unbroken",
       "score": 4010
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Shadow Sabers",
       "side": null,
       "raw": "Shadow Sabers",
       "score": 3910
-     },
-     {
-      "place": 5,
-      "name": "Tundra Tigers",
-      "side": null,
-      "raw": "Tundra Tigers",
-      "score": 3470
      },
      {
       "place": 6,
@@ -753,14 +767,6 @@
      },
      {
       "place": 5,
-      "name": "Blitzen",
-      "team": "Rogue Rangers",
-      "side": null,
-      "score": 1635,
-      "sessions": 2
-     },
-     {
-      "place": 5,
       "name": "Damon",
       "team": "Tundra Tigers",
       "side": null,
@@ -768,7 +774,23 @@
       "sessions": 1
      },
      {
+      "place": 5,
+      "name": "Blitzen",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 1635,
+      "sessions": 2
+     },
+     {
       "place": 6,
+      "name": "Shawn",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 1460,
+      "sessions": 1
+     },
+     {
+      "place": 7,
       "name": "Donner",
       "team": "Rogue Rangers",
       "side": null,
@@ -776,7 +798,7 @@
       "sessions": 2
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Doctor Strange",
       "team": "Rogue Rangers",
       "side": null,
@@ -784,23 +806,15 @@
       "sessions": 2
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Landon B.",
       "team": "The Forge",
       "side": null,
       "score": 1325,
       "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Lachlan",
-      "team": "Shadow Sabers",
-      "side": null,
-      "score": 1295,
-      "sessions": 1
      }
     ],
-    "total": 37
+    "total": 39
    }
   },
   {
@@ -1121,7 +1135,7 @@
      },
      {
       "place": 5,
-      "name": "Nara",
+      "name": "Harper",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1129,7 +1143,7 @@
      },
      {
       "place": 5,
-      "name": "Harper",
+      "name": "Nara",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1161,8 +1175,8 @@
      },
      {
       "place": 8,
-      "name": "Emmy",
-      "team": "The Untamed",
+      "name": "Everly",
+      "team": "Dark Matter",
       "side": null,
       "score": 168,
       "sessions": 1
