@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "year",
  "periodLabel": "This year",
- "generatedAt": "2026-12-27T23:54:55.075Z",
+ "generatedAt": "2026-12-28T06:33:46.407Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -73,17 +73,17 @@
      },
      {
       "place": 9,
+      "name": "Tundra Tigers",
+      "side": "blue",
+      "raw": "Tundra Tigers B",
+      "score": 335
+     },
+     {
+      "place": 10,
       "name": "Lunar Lancers",
       "side": "red",
       "raw": "Lunar Lancers R",
       "score": 323
-     },
-     {
-      "place": 10,
-      "name": "The Untamed",
-      "side": "red",
-      "raw": "The Untamed R",
-      "score": 292
      }
     ]
    },
@@ -170,7 +170,7 @@
       "sessions": 1
      }
     ],
-    "total": 58
+    "total": 62
    }
   },
   {
@@ -838,7 +838,7 @@
       "sessions": 1
      }
     ],
-    "total": 158
+    "total": 162
    }
   },
   {
@@ -1242,17 +1242,17 @@
      },
      {
       "place": 9,
+      "name": "Tundra Tigers",
+      "side": null,
+      "raw": "Tundra Tigers",
+      "score": 336
+     },
+     {
+      "place": 10,
       "name": "Shadow Squad",
       "side": null,
       "raw": "Shadow Squad",
       "score": 335
-     },
-     {
-      "place": 10,
-      "name": "Stormbringers",
-      "side": null,
-      "raw": "Stormbringers",
-      "score": 272
      }
     ]
    },
@@ -1268,6 +1268,14 @@
      },
      {
       "place": 2,
+      "name": "Katie",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 167,
+      "sessions": 1
+     },
+     {
+      "place": 3,
       "name": "Skylift",
       "team": "Echo Striders",
       "side": null,
@@ -1275,7 +1283,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Ryan",
       "team": "The Untamed",
       "side": null,
@@ -1283,7 +1291,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Daybound",
       "team": "Stormbringers",
       "side": null,
@@ -1291,7 +1299,7 @@
       "sessions": 3
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Stardust",
       "team": "Echo Striders",
       "side": null,
@@ -1299,7 +1307,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Corey",
       "team": "Dream Chasers",
       "side": null,
@@ -1307,7 +1315,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "London",
       "team": "The Untamed",
       "side": null,
@@ -1315,7 +1323,7 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Everly",
       "team": "Dark Matter",
       "side": null,
@@ -1323,23 +1331,15 @@
       "sessions": 1
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Sam",
       "team": "Aurora Wolves",
       "side": null,
       "score": 129,
       "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Cyenna",
-      "team": "Skywatchers",
-      "side": null,
-      "score": 128,
-      "sessions": 1
      }
     ],
-    "total": 148
+    "total": 151
    }
   },
   {
@@ -1402,24 +1402,24 @@
      },
      {
       "place": 8,
+      "name": "Tundra Tigers",
+      "side": null,
+      "raw": "Tundra Tigers",
+      "score": 844
+     },
+     {
+      "place": 9,
       "name": "Aurora Wolves",
       "side": null,
       "raw": "Aurora Wolves",
       "score": 646
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Stormbringers",
       "side": null,
       "raw": "Stormbringers",
       "score": 601
-     },
-     {
-      "place": 10,
-      "name": "Dream Chasers",
-      "side": null,
-      "raw": "Dream Chasers",
-      "score": 559
      }
     ]
    },
@@ -1435,6 +1435,22 @@
      },
      {
       "place": 2,
+      "name": "Katie",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 255,
+      "sessions": 1
+     },
+     {
+      "place": 3,
+      "name": "Iain",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 234,
+      "sessions": 1
+     },
+     {
+      "place": 4,
       "name": "Ryan",
       "team": "The Untamed",
       "side": null,
@@ -1442,7 +1458,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 5,
       "name": "Spirit Dash",
       "team": "Shadow Squad",
       "side": null,
@@ -1450,7 +1466,7 @@
       "sessions": 6
      },
      {
-      "place": 4,
+      "place": 6,
       "name": "Skylift",
       "team": "Stormbringers",
       "side": null,
@@ -1458,7 +1474,7 @@
       "sessions": 3
      },
      {
-      "place": 5,
+      "place": 7,
       "name": "Judy",
       "team": "Dark Matter",
       "side": null,
@@ -1466,7 +1482,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 8,
       "name": "Daybound",
       "team": "Stormbringers",
       "side": null,
@@ -1474,7 +1490,7 @@
       "sessions": 3
      },
      {
-      "place": 7,
+      "place": 9,
       "name": "Nara",
       "team": "Dark Matter",
       "side": null,
@@ -1482,31 +1498,15 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 9,
       "name": "Harper",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
       "sessions": 1
-     },
-     {
-      "place": 8,
-      "name": "Macy",
-      "team": "Dark Matter",
-      "side": null,
-      "score": 190,
-      "sessions": 1
-     },
-     {
-      "place": 8,
-      "name": "Ethan",
-      "team": "The Untamed",
-      "side": null,
-      "score": 190,
-      "sessions": 1
      }
     ],
-    "total": 163
+    "total": 166
    }
   },
   {
@@ -1673,7 +1673,7 @@
       "sessions": 1
      }
     ],
-    "total": 156
+    "total": 159
    }
   },
   {
@@ -1761,7 +1761,7 @@
     "rows": [
      {
       "place": 1,
-      "name": "Andy",
+      "name": "Brynly",
       "team": "Shadowflare",
       "side": null,
       "score": 130,
@@ -1769,7 +1769,7 @@
      },
      {
       "place": 1,
-      "name": "Brynly",
+      "name": "Andy",
       "team": "Shadowflare",
       "side": null,
       "score": 130,
@@ -1809,7 +1809,7 @@
      },
      {
       "place": 4,
-      "name": "Patrick",
+      "name": "Daelin",
       "team": "The New Dawn",
       "side": null,
       "score": 88,
@@ -1817,7 +1817,7 @@
      },
      {
       "place": 4,
-      "name": "Daelin",
+      "name": "Patrick",
       "team": "The New Dawn",
       "side": null,
       "score": 88,

@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-27T23:54:58.845Z",
+ "generatedAt": "2026-12-28T06:33:50.515Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -17,6 +17,13 @@
     "rows": [
      {
       "place": 1,
+      "name": "Tundra Tigers",
+      "side": "blue",
+      "raw": "Tundra Tigers B",
+      "score": 335
+     },
+     {
+      "place": 2,
       "name": "The Untamed",
       "side": "red",
       "raw": "The Untamed R",
@@ -28,6 +35,14 @@
     "rows": [
      {
       "place": 1,
+      "name": "Liam",
+      "team": "Tundra Tigers",
+      "side": "blue",
+      "score": 146,
+      "sessions": 1
+     },
+     {
+      "place": 2,
       "name": "Aiden",
       "team": "The Untamed",
       "side": "red",
@@ -35,7 +50,15 @@
       "sessions": 1
      },
      {
-      "place": 2,
+      "place": 3,
+      "name": "Matt",
+      "team": "Tundra Tigers",
+      "side": "blue",
+      "score": 85,
+      "sessions": 1
+     },
+     {
+      "place": 4,
       "name": "Alex",
       "team": "The Untamed",
       "side": "red",
@@ -43,7 +66,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 5,
       "name": "Andy",
       "team": "The Untamed",
       "side": "red",
@@ -51,15 +74,31 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 6,
       "name": "Westley",
       "team": "The Untamed",
       "side": "red",
       "score": 60,
       "sessions": 1
+     },
+     {
+      "place": 7,
+      "name": "Linda",
+      "team": "Tundra Tigers",
+      "side": "blue",
+      "score": 59,
+      "sessions": 1
+     },
+     {
+      "place": 8,
+      "name": "Shawn",
+      "team": "Tundra Tigers",
+      "side": "blue",
+      "score": 45,
+      "sessions": 1
      }
     ],
-    "total": 4
+    "total": 8
    }
   },
   {
@@ -515,6 +554,13 @@
       "side": "blue",
       "raw": "The Untamed B",
       "score": 9150
+     },
+     {
+      "place": 5,
+      "name": "Tundra Tigers",
+      "side": "blue",
+      "raw": "Tundra Tigers B",
+      "score": 7300
      }
     ]
    },
@@ -601,7 +647,7 @@
       "sessions": 1
      }
     ],
-    "total": 13
+    "total": 17
    }
   },
   {
@@ -707,19 +753,19 @@
      },
      {
       "place": 5,
-      "name": "Damon",
-      "team": "Tundra Tigers",
-      "side": null,
-      "score": 1635,
-      "sessions": 1
-     },
-     {
-      "place": 5,
       "name": "Blitzen",
       "team": "Rogue Rangers",
       "side": null,
       "score": 1635,
       "sessions": 2
+     },
+     {
+      "place": 5,
+      "name": "Damon",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 1635,
+      "sessions": 1
      },
      {
       "place": 6,
@@ -893,6 +939,13 @@
      },
      {
       "place": 4,
+      "name": "Tundra Tigers",
+      "side": null,
+      "raw": "Tundra Tigers",
+      "score": 336
+     },
+     {
+      "place": 5,
       "name": "The New Dawn",
       "side": null,
       "raw": "The New Dawn",
@@ -912,6 +965,14 @@
      },
      {
       "place": 2,
+      "name": "Katie",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 167,
+      "sessions": 1
+     },
+     {
+      "place": 3,
       "name": "Ryan",
       "team": "The Untamed",
       "side": null,
@@ -919,7 +980,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "London",
       "team": "The Untamed",
       "side": null,
@@ -927,7 +988,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Everly",
       "team": "Dark Matter",
       "side": null,
@@ -935,7 +996,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Cyenna",
       "team": "Skywatchers",
       "side": null,
@@ -943,7 +1004,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Ryder",
       "team": "The New Dawn",
       "side": null,
@@ -951,7 +1012,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Judy",
       "team": "Dark Matter",
       "side": null,
@@ -959,31 +1020,23 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 9,
+      "name": "Iain",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 120,
+      "sessions": 1
+     },
+     {
+      "place": 10,
       "name": "Emmy",
       "team": "The Untamed",
       "side": null,
       "score": 119,
       "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Clayton",
-      "team": "The Untamed",
-      "side": null,
-      "score": 108,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Sahiba",
-      "team": "Dark Matter",
-      "side": null,
-      "score": 106,
-      "sessions": 1
      }
     ],
-    "total": 31
+    "total": 34
    }
   },
   {
@@ -1018,6 +1071,13 @@
      },
      {
       "place": 4,
+      "name": "Tundra Tigers",
+      "side": null,
+      "raw": "Tundra Tigers",
+      "score": 623
+     },
+     {
+      "place": 5,
       "name": "The New Dawn",
       "side": null,
       "raw": "The New Dawn",
@@ -1029,6 +1089,22 @@
     "rows": [
      {
       "place": 1,
+      "name": "Katie",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 255,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Iain",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 234,
+      "sessions": 1
+     },
+     {
+      "place": 3,
       "name": "Ryan",
       "team": "The Untamed",
       "side": null,
@@ -1036,7 +1112,7 @@
       "sessions": 1
      },
      {
-      "place": 2,
+      "place": 4,
       "name": "Judy",
       "team": "Dark Matter",
       "side": null,
@@ -1044,15 +1120,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
-      "name": "Harper",
-      "team": "Dark Matter",
-      "side": null,
-      "score": 192,
-      "sessions": 1
-     },
-     {
-      "place": 3,
+      "place": 5,
       "name": "Nara",
       "team": "Dark Matter",
       "side": null,
@@ -1060,15 +1128,15 @@
       "sessions": 1
      },
      {
-      "place": 4,
-      "name": "Ethan",
-      "team": "The Untamed",
+      "place": 5,
+      "name": "Harper",
+      "team": "Dark Matter",
       "side": null,
-      "score": 190,
+      "score": 192,
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 6,
       "name": "Macy",
       "team": "Dark Matter",
       "side": null,
@@ -1076,7 +1144,15 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
+      "name": "Ethan",
+      "team": "The Untamed",
+      "side": null,
+      "score": 190,
+      "sessions": 1
+     },
+     {
+      "place": 7,
       "name": "Harlow",
       "team": "Dark Matter",
       "side": null,
@@ -1084,31 +1160,15 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 8,
       "name": "Emmy",
       "team": "The Untamed",
       "side": null,
       "score": 168,
       "sessions": 1
-     },
-     {
-      "place": 6,
-      "name": "Everly",
-      "team": "Dark Matter",
-      "side": null,
-      "score": 168,
-      "sessions": 1
-     },
-     {
-      "place": 7,
-      "name": "Skylight",
-      "team": "The Untamed",
-      "side": null,
-      "score": 166,
-      "sessions": 1
      }
     ],
-    "total": 33
+    "total": 36
    }
   },
   {
@@ -1143,13 +1203,20 @@
      },
      {
       "place": 4,
+      "name": "Tundra Tigers",
+      "side": null,
+      "raw": "Tundra Tigers",
+      "score": 2511
+     },
+     {
+      "place": 5,
       "name": "The New Dawn",
       "side": null,
       "raw": "The New Dawn",
       "score": 2042
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Skywatchers",
       "side": null,
       "raw": "Skywatchers",
@@ -1193,6 +1260,14 @@
      },
      {
       "place": 5,
+      "name": "Katie",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 1037,
+      "sessions": 1
+     },
+     {
+      "place": 6,
       "name": "Lennox",
       "team": "Dark Matter",
       "side": null,
@@ -1200,7 +1275,15 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
+      "name": "Iain",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 969,
+      "sessions": 1
+     },
+     {
+      "place": 8,
       "name": "Ryder",
       "team": "The New Dawn",
       "side": null,
@@ -1208,7 +1291,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 9,
       "name": "Skyride",
       "team": "The Unbroken",
       "side": null,
@@ -1216,31 +1299,15 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 10,
       "name": "Nara",
       "team": "Dark Matter",
       "side": null,
       "score": 852,
       "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Ethan",
-      "team": "The Untamed",
-      "side": null,
-      "score": 838,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "London",
-      "team": "The Untamed",
-      "side": null,
-      "score": 813,
-      "sessions": 1
      }
     ],
-    "total": 47
+    "total": 50
    }
   },
   {
