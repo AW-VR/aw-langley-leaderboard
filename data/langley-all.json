@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "all",
  "periodLabel": "All time",
- "generatedAt": "2026-12-29T01:54:27.275Z",
+ "generatedAt": "2026-12-29T09:36:23.659Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -212,45 +212,45 @@
      },
      {
       "place": 5,
+      "name": "Tundra Tigers",
+      "side": "red",
+      "raw": "Tundra Tigers R",
+      "score": 7534
+     },
+     {
+      "place": 6,
       "name": "The Nomads",
       "side": "red",
       "raw": "The Nomads R",
       "score": 7529
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Astral Agents",
       "side": "red",
       "raw": "Astral Agents R",
       "score": 7246
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Nexus Knights",
       "side": "red",
       "raw": "Nexus Knights R",
       "score": 7040
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Stormbringers",
       "side": "red",
       "raw": "Stormbringers R",
       "score": 6588
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Frostguard",
       "side": "red",
       "raw": "Frostguard R",
       "score": 6529
-     },
-     {
-      "place": 10,
-      "name": "Solar Surge",
-      "side": "red",
-      "raw": "Solar Surge R",
-      "score": 6488
      }
     ]
    },
@@ -337,7 +337,7 @@
       "sessions": 1
      }
     ],
-    "total": 290
+    "total": 296
    }
   },
   {
@@ -1491,7 +1491,7 @@
      },
      {
       "place": 9,
-      "name": "Harper",
+      "name": "Nara",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1499,7 +1499,7 @@
      },
      {
       "place": 9,
-      "name": "Nara",
+      "name": "Harper",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1761,7 +1761,7 @@
     "rows": [
      {
       "place": 1,
-      "name": "Andy",
+      "name": "Brynly",
       "team": "Shadowflare",
       "side": null,
       "score": 130,
@@ -1769,7 +1769,7 @@
      },
      {
       "place": 1,
-      "name": "Brynly",
+      "name": "Andy",
       "team": "Shadowflare",
       "side": null,
       "score": 130,
@@ -1809,7 +1809,7 @@
      },
      {
       "place": 4,
-      "name": "Patrick",
+      "name": "Daelin",
       "team": "The New Dawn",
       "side": null,
       "score": 88,
@@ -1817,7 +1817,7 @@
      },
      {
       "place": 4,
-      "name": "Daelin",
+      "name": "Patrick",
       "team": "The New Dawn",
       "side": null,
       "score": 88,

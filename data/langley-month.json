@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-29T01:54:37.991Z",
+ "generatedAt": "2026-12-29T09:36:31.350Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -119,62 +119,62 @@
      },
      {
       "place": 2,
+      "name": "Tundra Tigers",
+      "side": "red",
+      "raw": "Tundra Tigers R",
+      "score": 7534
+     },
+     {
+      "place": 3,
       "name": "The Luminance",
       "side": "blue",
       "raw": "The Luminance B",
       "score": 6349
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Shadow Sabers",
       "side": "red",
       "raw": "Shadow Sabers R",
       "score": 5022
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "The Pulse",
       "side": "red",
       "raw": "The Pulse R",
       "score": 4314
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Shadow Squad",
       "side": "red",
       "raw": "Shadow Squad R",
       "score": 4204
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Quantum Quest B & Quantum Quest",
       "side": "red",
       "raw": "Quantum Quest B & Quantum Quest R",
       "score": 3954
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Rogue Rangers",
       "side": "red",
       "raw": "Rogue Rangers R",
       "score": 3558
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Frozen Armada",
       "side": "red",
       "raw": "Frozen Armada R",
       "score": 2747
      },
      {
-      "place": 9,
-      "name": "The Luminance B & The Luminance",
-      "side": "red",
-      "raw": "The Luminance B & The Luminance R",
-      "score": 0
-     },
-     {
-      "place": 9,
+      "place": 10,
       "name": "Rogue Rangers B & Rogue Rangers",
       "side": "red",
       "raw": "Rogue Rangers B & Rogue Rangers R",
@@ -202,6 +202,14 @@
      },
      {
       "place": 3,
+      "name": "Levi",
+      "team": "Tundra Tigers",
+      "side": "red",
+      "score": 2406,
+      "sessions": 1
+     },
+     {
+      "place": 4,
       "name": "Liam",
       "team": "Shadow Sabers",
       "side": "red",
@@ -209,7 +217,15 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
+      "name": "Manpreet",
+      "team": "Tundra Tigers",
+      "side": "red",
+      "score": 1797,
+      "sessions": 1
+     },
+     {
+      "place": 6,
       "name": "Corey",
       "team": "Rogue Rangers",
       "side": "red",
@@ -217,7 +233,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 7,
       "name": "Jonathan",
       "team": "Phoenix Talon",
       "side": "red",
@@ -225,7 +241,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 8,
       "name": "Jude",
       "team": "Quantum Quest B & Quantum Quest",
       "side": "red",
@@ -233,39 +249,23 @@
       "sessions": 1
      },
      {
-      "place": 7,
-      "name": "Sahaj",
-      "team": "Frozen Armada",
-      "side": "red",
-      "score": 1111,
-      "sessions": 1
-     },
-     {
-      "place": 8,
-      "name": "Youssef",
-      "team": "Phoenix Talon",
-      "side": "red",
-      "score": 1082,
-      "sessions": 1
-     },
-     {
       "place": 9,
-      "name": "Steve",
-      "team": "Phoenix Talon",
+      "name": "Lukah",
+      "team": "Tundra Tigers",
       "side": "red",
-      "score": 1078,
+      "score": 1316,
       "sessions": 1
      },
      {
       "place": 10,
-      "name": "Quantumjump",
-      "team": "Shadow Squad",
+      "name": "Arshdeep",
+      "team": "Tundra Tigers",
       "side": "red",
-      "score": 1037,
+      "score": 1127,
       "sessions": 1
      }
     ],
-    "total": 72
+    "total": 78
    }
   },
   {
@@ -1135,14 +1135,6 @@
      },
      {
       "place": 5,
-      "name": "Harper",
-      "team": "Dark Matter",
-      "side": null,
-      "score": 192,
-      "sessions": 1
-     },
-     {
-      "place": 5,
       "name": "Nara",
       "team": "Dark Matter",
       "side": null,
@@ -1150,17 +1142,25 @@
       "sessions": 1
      },
      {
-      "place": 6,
-      "name": "Macy",
+      "place": 5,
+      "name": "Harper",
       "team": "Dark Matter",
       "side": null,
-      "score": 190,
+      "score": 192,
       "sessions": 1
      },
      {
       "place": 6,
       "name": "Ethan",
       "team": "The Untamed",
+      "side": null,
+      "score": 190,
+      "sessions": 1
+     },
+     {
+      "place": 6,
+      "name": "Macy",
+      "team": "Dark Matter",
       "side": null,
       "score": 190,
       "sessions": 1
