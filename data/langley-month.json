@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-29T09:36:31.350Z",
+ "generatedAt": "2026-12-29T18:01:26.162Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -767,19 +767,19 @@
      },
      {
       "place": 5,
-      "name": "Blitzen",
-      "team": "Rogue Rangers",
-      "side": null,
-      "score": 1635,
-      "sessions": 2
-     },
-     {
-      "place": 5,
       "name": "Damon",
       "team": "Tundra Tigers",
       "side": null,
       "score": 1635,
       "sessions": 1
+     },
+     {
+      "place": 5,
+      "name": "Blitzen",
+      "team": "Rogue Rangers",
+      "side": null,
+      "score": 1635,
+      "sessions": 2
      },
      {
       "place": 6,
@@ -1151,16 +1151,16 @@
      },
      {
       "place": 6,
-      "name": "Ethan",
-      "team": "The Untamed",
+      "name": "Macy",
+      "team": "Dark Matter",
       "side": null,
       "score": 190,
       "sessions": 1
      },
      {
       "place": 6,
-      "name": "Macy",
-      "team": "Dark Matter",
+      "name": "Ethan",
+      "team": "The Untamed",
       "side": null,
       "score": 190,
       "sessions": 1
@@ -1175,8 +1175,8 @@
      },
      {
       "place": 8,
-      "name": "Everly",
-      "team": "Dark Matter",
+      "name": "Emmy",
+      "team": "The Untamed",
       "side": null,
       "score": 168,
       "sessions": 1
