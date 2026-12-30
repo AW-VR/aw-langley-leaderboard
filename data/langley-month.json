@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-29T23:39:00.145Z",
+ "generatedAt": "2026-12-30T06:27:36.852Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -689,41 +689,48 @@
      },
      {
       "place": 3,
+      "name": "The Luminance",
+      "side": null,
+      "raw": "The Luminance",
+      "score": 4895
+     },
+     {
+      "place": 4,
       "name": "The Forge",
       "side": null,
       "raw": "The Forge",
       "score": 4275
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "The Unbroken",
       "side": null,
       "raw": "The Unbroken",
       "score": 4010
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Shadow Sabers",
       "side": null,
       "raw": "Shadow Sabers",
       "score": 3910
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "The Untamed",
       "side": null,
       "raw": "The Untamed",
       "score": 1320
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Rift Riders",
       "side": null,
       "raw": "Rift Riders",
       "score": 1085
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Burning Aces",
       "side": null,
       "raw": "Burning Aces",
@@ -767,19 +774,19 @@
      },
      {
       "place": 5,
-      "name": "Damon",
-      "team": "Tundra Tigers",
-      "side": null,
-      "score": 1635,
-      "sessions": 1
-     },
-     {
-      "place": 5,
       "name": "Blitzen",
       "team": "Rogue Rangers",
       "side": null,
       "score": 1635,
       "sessions": 2
+     },
+     {
+      "place": 5,
+      "name": "Damon",
+      "team": "Tundra Tigers",
+      "side": null,
+      "score": 1635,
+      "sessions": 1
      },
      {
       "place": 6,
@@ -814,7 +821,7 @@
       "sessions": 1
      }
     ],
-    "total": 39
+    "total": 45
    }
   },
   {
@@ -1135,14 +1142,6 @@
      },
      {
       "place": 5,
-      "name": "Nara",
-      "team": "Dark Matter",
-      "side": null,
-      "score": 192,
-      "sessions": 1
-     },
-     {
-      "place": 5,
       "name": "Harper",
       "team": "Dark Matter",
       "side": null,
@@ -1150,17 +1149,25 @@
       "sessions": 1
      },
      {
-      "place": 6,
-      "name": "Ethan",
-      "team": "The Untamed",
+      "place": 5,
+      "name": "Nara",
+      "team": "Dark Matter",
       "side": null,
-      "score": 190,
+      "score": 192,
       "sessions": 1
      },
      {
       "place": 6,
       "name": "Macy",
       "team": "Dark Matter",
+      "side": null,
+      "score": 190,
+      "sessions": 1
+     },
+     {
+      "place": 6,
+      "name": "Ethan",
+      "team": "The Untamed",
       "side": null,
       "score": 190,
       "sessions": 1
@@ -1175,8 +1182,8 @@
      },
      {
       "place": 8,
-      "name": "Emmy",
-      "team": "The Untamed",
+      "name": "Everly",
+      "team": "Dark Matter",
       "side": null,
       "score": 168,
       "sessions": 1
