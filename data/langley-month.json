@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-30T06:27:36.852Z",
+ "generatedAt": "2026-12-30T15:10:42.615Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -175,9 +175,9 @@
      },
      {
       "place": 10,
-      "name": "Rogue Rangers B & Rogue Rangers",
+      "name": "The Luminance B & The Luminance",
       "side": "red",
-      "raw": "Rogue Rangers B & Rogue Rangers R",
+      "raw": "The Luminance B & The Luminance R",
       "score": 0
      }
     ]
@@ -293,20 +293,27 @@
      },
      {
       "place": 3,
+      "name": "Astral Agents",
+      "side": null,
+      "raw": "Astral Agents",
+      "score": 90616
+     },
+     {
+      "place": 4,
       "name": "Tundra Tigers",
       "side": null,
       "raw": "Tundra Tigers",
       "score": 82689
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Quantum Quest",
       "side": null,
       "raw": "Quantum Quest",
       "score": 65719
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Tidebreakers",
       "side": null,
       "raw": "Tidebreakers",
@@ -342,6 +349,14 @@
      },
      {
       "place": 4,
+      "name": "Rushiewar",
+      "team": "Astral Agents",
+      "side": null,
+      "score": 23607,
+      "sessions": 1
+     },
+     {
+      "place": 5,
       "name": "Declan",
       "team": "Quantum Quest",
       "side": null,
@@ -349,7 +364,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Aiden",
       "team": "Sky Sentinels",
       "side": null,
@@ -357,7 +372,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Westley",
       "team": "Sky Sentinels",
       "side": null,
@@ -365,7 +380,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Kristina",
       "team": "Tundra Tigers",
       "side": null,
@@ -373,7 +388,7 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Jake",
       "team": "Tundra Tigers",
       "side": null,
@@ -381,23 +396,15 @@
       "sessions": 1
      },
      {
-      "place": 9,
-      "name": "Larson",
-      "team": "Shadow Sabers",
-      "side": null,
-      "score": 17086,
-      "sessions": 1
-     },
-     {
       "place": 10,
-      "name": "Hudson",
-      "team": "Tundra Tigers",
+      "name": "Murali",
+      "team": "Astral Agents",
       "side": null,
-      "score": 16103,
+      "score": 19238,
       "sessions": 1
      }
     ],
-    "total": 27
+    "total": 32
    }
   },
   {
@@ -1142,14 +1149,6 @@
      },
      {
       "place": 5,
-      "name": "Harper",
-      "team": "Dark Matter",
-      "side": null,
-      "score": 192,
-      "sessions": 1
-     },
-     {
-      "place": 5,
       "name": "Nara",
       "team": "Dark Matter",
       "side": null,
@@ -1157,17 +1156,25 @@
       "sessions": 1
      },
      {
-      "place": 6,
-      "name": "Macy",
+      "place": 5,
+      "name": "Harper",
       "team": "Dark Matter",
       "side": null,
-      "score": 190,
+      "score": 192,
       "sessions": 1
      },
      {
       "place": 6,
       "name": "Ethan",
       "team": "The Untamed",
+      "side": null,
+      "score": 190,
+      "sessions": 1
+     },
+     {
+      "place": 6,
+      "name": "Macy",
+      "team": "Dark Matter",
       "side": null,
       "score": 190,
       "sessions": 1
@@ -1182,8 +1189,8 @@
      },
      {
       "place": 8,
-      "name": "Everly",
-      "team": "Dark Matter",
+      "name": "Emmy",
+      "team": "The Untamed",
       "side": null,
       "score": 168,
       "sessions": 1
