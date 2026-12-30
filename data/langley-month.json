@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-30T15:10:42.615Z",
+ "generatedAt": "2026-12-30T21:24:16.453Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -175,9 +175,9 @@
      },
      {
       "place": 10,
-      "name": "The Luminance B & The Luminance",
+      "name": "Rogue Rangers B & Rogue Rangers",
       "side": "red",
-      "raw": "The Luminance B & The Luminance R",
+      "raw": "Rogue Rangers B & Rogue Rangers R",
       "score": 0
      }
     ]
