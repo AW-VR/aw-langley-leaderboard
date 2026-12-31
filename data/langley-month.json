@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-30T21:24:16.453Z",
+ "generatedAt": "2026-12-31T02:42:41.780Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -314,6 +314,13 @@
      },
      {
       "place": 6,
+      "name": "Cyber Storm",
+      "side": null,
+      "raw": "Cyber Storm",
+      "score": 1240
+     },
+     {
+      "place": 7,
       "name": "Tidebreakers",
       "side": null,
       "raw": "Tidebreakers",
@@ -404,7 +411,7 @@
       "sessions": 1
      }
     ],
-    "total": 32
+    "total": 33
    }
   },
   {
