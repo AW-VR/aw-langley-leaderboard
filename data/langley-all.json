@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "all",
  "periodLabel": "All time",
- "generatedAt": "2026-12-31T02:42:33.073Z",
+ "generatedAt": "2026-12-31T10:55:36.367Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -226,31 +226,31 @@
      },
      {
       "place": 7,
+      "name": "Frozen Fang",
+      "side": "red",
+      "raw": "Frozen Fang R",
+      "score": 7304
+     },
+     {
+      "place": 8,
       "name": "Astral Agents",
       "side": "red",
       "raw": "Astral Agents R",
       "score": 7246
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Nexus Knights",
       "side": "red",
       "raw": "Nexus Knights R",
       "score": 7040
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Stormbringers",
       "side": "red",
       "raw": "Stormbringers R",
       "score": 6588
-     },
-     {
-      "place": 10,
-      "name": "Frostguard",
-      "side": "red",
-      "raw": "Frostguard R",
-      "score": 6529
      }
     ]
    },
@@ -322,22 +322,22 @@
      },
      {
       "place": 9,
+      "name": "Jesse",
+      "team": "Frozen Fang",
+      "side": "red",
+      "score": 2602,
+      "sessions": 1
+     },
+     {
+      "place": 10,
       "name": "Ashley",
       "team": "Shadow Squad",
       "side": "red",
       "score": 2532,
       "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Jude",
-      "team": "Stormbringers",
-      "side": "red",
-      "score": 2515,
-      "sessions": 1
      }
     ],
-    "total": 296
+    "total": 298
    }
   },
   {
@@ -1005,7 +1005,7 @@
       "sessions": 2
      }
     ],
-    "total": 1175
+    "total": 1177
    }
   },
   {
@@ -1491,7 +1491,7 @@
      },
      {
       "place": 9,
-      "name": "Harper",
+      "name": "Nara",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1499,7 +1499,7 @@
      },
      {
       "place": 9,
-      "name": "Nara",
+      "name": "Harper",
       "team": "Dark Matter",
       "side": null,
       "score": 192,
@@ -1761,7 +1761,7 @@
     "rows": [
      {
       "place": 1,
-      "name": "Andy",
+      "name": "Brynly",
       "team": "Shadowflare",
       "side": null,
       "score": 130,
@@ -1769,7 +1769,7 @@
      },
      {
       "place": 1,
-      "name": "Brynly",
+      "name": "Andy",
       "team": "Shadowflare",
       "side": null,
       "score": 130,

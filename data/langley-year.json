@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "year",
  "periodLabel": "This year",
- "generatedAt": "2026-12-31T02:42:37.746Z",
+ "generatedAt": "2026-12-31T10:55:41.571Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -226,31 +226,31 @@
      },
      {
       "place": 7,
+      "name": "Frozen Fang",
+      "side": "red",
+      "raw": "Frozen Fang R",
+      "score": 7304
+     },
+     {
+      "place": 8,
       "name": "Astral Agents",
       "side": "red",
       "raw": "Astral Agents R",
       "score": 7246
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Nexus Knights",
       "side": "red",
       "raw": "Nexus Knights R",
       "score": 7040
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Stormbringers",
       "side": "red",
       "raw": "Stormbringers R",
       "score": 6588
-     },
-     {
-      "place": 10,
-      "name": "Frostguard",
-      "side": "red",
-      "raw": "Frostguard R",
-      "score": 6529
      }
     ]
    },
@@ -322,22 +322,22 @@
      },
      {
       "place": 9,
+      "name": "Jesse",
+      "team": "Frozen Fang",
+      "side": "red",
+      "score": 2602,
+      "sessions": 1
+     },
+     {
+      "place": 10,
       "name": "Ashley",
       "team": "Shadow Squad",
       "side": "red",
       "score": 2532,
       "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Jude",
-      "team": "Stormbringers",
-      "side": "red",
-      "score": 2515,
-      "sessions": 1
      }
     ],
-    "total": 287
+    "total": 289
    }
   },
   {
@@ -1005,7 +1005,7 @@
       "sessions": 1
      }
     ],
-    "total": 490
+    "total": 492
    }
   },
   {
@@ -1777,14 +1777,6 @@
      },
      {
       "place": 2,
-      "name": "Pavneet",
-      "team": "Rogue Rangers",
-      "side": null,
-      "score": 106,
-      "sessions": 1
-     },
-     {
-      "place": 2,
       "name": "Manjot",
       "team": "Rogue Rangers",
       "side": null,
@@ -1792,11 +1784,11 @@
       "sessions": 1
      },
      {
-      "place": 3,
-      "name": "Alefiyah",
-      "team": "The Ascenders",
+      "place": 2,
+      "name": "Pavneet",
+      "team": "Rogue Rangers",
       "side": null,
-      "score": 90,
+      "score": 106,
       "sessions": 1
      },
      {
@@ -1808,11 +1800,11 @@
       "sessions": 1
      },
      {
-      "place": 4,
-      "name": "Daelin",
-      "team": "The New Dawn",
+      "place": 3,
+      "name": "Alefiyah",
+      "team": "The Ascenders",
       "side": null,
-      "score": 88,
+      "score": 90,
       "sessions": 1
      },
      {
@@ -1824,8 +1816,16 @@
       "sessions": 1
      },
      {
+      "place": 4,
+      "name": "Daelin",
+      "team": "The New Dawn",
+      "side": null,
+      "score": 88,
+      "sessions": 1
+     },
+     {
       "place": 5,
-      "name": "Maybelle",
+      "name": "Lennyn",
       "team": "The Untamed",
       "side": null,
       "score": 59,
@@ -1833,7 +1833,7 @@
      },
      {
       "place": 5,
-      "name": "Lennyn",
+      "name": "Maybelle",
       "team": "The Untamed",
       "side": null,
       "score": 59,

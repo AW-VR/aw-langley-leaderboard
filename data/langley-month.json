@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2026-12-31T02:42:41.780Z",
+ "generatedAt": "2026-12-31T10:55:45.571Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -154,31 +154,31 @@
      },
      {
       "place": 7,
+      "name": "Frozen Fang",
+      "side": "red",
+      "raw": "Frozen Fang R",
+      "score": 4123
+     },
+     {
+      "place": 8,
       "name": "Quantum Quest B & Quantum Quest",
       "side": "red",
       "raw": "Quantum Quest B & Quantum Quest R",
       "score": 3954
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Rogue Rangers",
       "side": "red",
       "raw": "Rogue Rangers R",
       "score": 3558
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Frozen Armada",
       "side": "red",
       "raw": "Frozen Armada R",
       "score": 2747
-     },
-     {
-      "place": 10,
-      "name": "Rogue Rangers B & Rogue Rangers",
-      "side": "red",
-      "raw": "Rogue Rangers B & Rogue Rangers R",
-      "score": 0
      }
     ]
    },
@@ -194,6 +194,14 @@
      },
      {
       "place": 2,
+      "name": "Jesse",
+      "team": "Frozen Fang",
+      "side": "red",
+      "score": 2602,
+      "sessions": 1
+     },
+     {
+      "place": 3,
       "name": "Isha",
       "team": "The Pulse",
       "side": "red",
@@ -201,7 +209,7 @@
       "sessions": 1
      },
      {
-      "place": 3,
+      "place": 4,
       "name": "Levi",
       "team": "Tundra Tigers",
       "side": "red",
@@ -209,7 +217,7 @@
       "sessions": 1
      },
      {
-      "place": 4,
+      "place": 5,
       "name": "Liam",
       "team": "Shadow Sabers",
       "side": "red",
@@ -217,7 +225,7 @@
       "sessions": 1
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Manpreet",
       "team": "Tundra Tigers",
       "side": "red",
@@ -225,7 +233,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Corey",
       "team": "Rogue Rangers",
       "side": "red",
@@ -233,7 +241,15 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
+      "name": "Eric",
+      "team": "Frozen Fang",
+      "side": "red",
+      "score": 1521,
+      "sessions": 1
+     },
+     {
+      "place": 9,
       "name": "Jonathan",
       "team": "Phoenix Talon",
       "side": "red",
@@ -241,31 +257,15 @@
       "sessions": 1
      },
      {
-      "place": 8,
+      "place": 10,
       "name": "Jude",
       "team": "Quantum Quest B & Quantum Quest",
       "side": "red",
       "score": 1461,
       "sessions": 1
-     },
-     {
-      "place": 9,
-      "name": "Lukah",
-      "team": "Tundra Tigers",
-      "side": "red",
-      "score": 1316,
-      "sessions": 1
-     },
-     {
-      "place": 10,
-      "name": "Arshdeep",
-      "team": "Tundra Tigers",
-      "side": "red",
-      "score": 1127,
-      "sessions": 1
      }
     ],
-    "total": 78
+    "total": 80
    }
   },
   {
@@ -317,7 +317,7 @@
       "name": "Cyber Storm",
       "side": null,
       "raw": "Cyber Storm",
-      "score": 1240
+      "score": 15857
      },
      {
       "place": 7,
@@ -731,20 +731,27 @@
      },
      {
       "place": 7,
+      "name": "Frozen Fang",
+      "side": null,
+      "raw": "Frozen Fang",
+      "score": 2785
+     },
+     {
+      "place": 8,
       "name": "The Untamed",
       "side": null,
       "raw": "The Untamed",
       "score": 1320
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Rift Riders",
       "side": null,
       "raw": "Rift Riders",
       "score": 1085
      },
      {
-      "place": 9,
+      "place": 10,
       "name": "Burning Aces",
       "side": null,
       "raw": "Burning Aces",
@@ -780,6 +787,14 @@
      },
      {
       "place": 4,
+      "name": "Ben",
+      "team": "Frozen Fang",
+      "side": null,
+      "score": 1755,
+      "sessions": 1
+     },
+     {
+      "place": 5,
       "name": "Hulk",
       "team": "Rogue Rangers",
       "side": null,
@@ -787,7 +802,7 @@
       "sessions": 2
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Blitzen",
       "team": "Rogue Rangers",
       "side": null,
@@ -795,7 +810,7 @@
       "sessions": 2
      },
      {
-      "place": 5,
+      "place": 6,
       "name": "Damon",
       "team": "Tundra Tigers",
       "side": null,
@@ -803,7 +818,7 @@
       "sessions": 1
      },
      {
-      "place": 6,
+      "place": 7,
       "name": "Shawn",
       "team": "Tundra Tigers",
       "side": null,
@@ -811,7 +826,7 @@
       "sessions": 1
      },
      {
-      "place": 7,
+      "place": 8,
       "name": "Donner",
       "team": "Rogue Rangers",
       "side": null,
@@ -819,23 +834,15 @@
       "sessions": 2
      },
      {
-      "place": 8,
+      "place": 9,
       "name": "Doctor Strange",
       "team": "Rogue Rangers",
       "side": null,
       "score": 1340,
       "sessions": 2
-     },
-     {
-      "place": 9,
-      "name": "Landon B.",
-      "team": "The Forge",
-      "side": null,
-      "score": 1325,
-      "sessions": 1
      }
     ],
-    "total": 45
+    "total": 47
    }
   },
   {
