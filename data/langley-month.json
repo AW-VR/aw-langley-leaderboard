@@ -2,7 +2,7 @@
  "venue": "Another World VR Langley (3078 275 St, Aldergrove, BC)",
  "period": "month",
  "periodLabel": "This month",
- "generatedAt": "2027-01-02T06:15:48.414Z",
+ "generatedAt": "2027-01-02T13:51:28.467Z",
  "source": "https://v2.another-world.com/en/leaderboard",
  "errors": [],
  "boards": [
@@ -29,11 +29,60 @@
    "image": "../img/kernel-safe-night-remake.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/0dce09d6-f40b-11ed-a573-37ed5aeb30eb?modeId=SurvivalSafeNight&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": []
+    "rows": [
+     {
+      "place": 1,
+      "name": "Crimson Lions",
+      "side": "red",
+      "raw": "Crimson Lions R",
+      "score": 4774
+     }
+    ]
    },
    "players": {
-    "rows": [],
-    "total": null
+    "rows": [
+     {
+      "place": 1,
+      "name": "Vicky",
+      "team": "Crimson Lions",
+      "side": "red",
+      "score": 1971,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Ben",
+      "team": "Crimson Lions",
+      "side": "red",
+      "score": 1408,
+      "sessions": 1
+     },
+     {
+      "place": 3,
+      "name": "Luke",
+      "team": "Crimson Lions",
+      "side": "red",
+      "score": 674,
+      "sessions": 1
+     },
+     {
+      "place": 4,
+      "name": "Steve",
+      "team": "Crimson Lions",
+      "side": "red",
+      "score": 589,
+      "sessions": 1
+     },
+     {
+      "place": 5,
+      "name": "Connie",
+      "team": "Crimson Lions",
+      "side": "red",
+      "score": 132,
+      "sessions": 1
+     }
+    ],
+    "total": 5
    }
   },
   {
@@ -44,11 +93,36 @@
    "image": "../img/starbase-expedition.webp",
    "sourceUrl": "https://v2.another-world.com/en/leaderboard/game/f72a0ae8-83fb-11ec-b677-036020e1a2e8?modeId=Story&country=Canada&city=Langley&location=Langley&dateFilterType=Month",
    "teams": {
-    "rows": []
+    "rows": [
+     {
+      "place": 1,
+      "name": "Galactic Edge",
+      "side": null,
+      "raw": "Galactic Edge",
+      "score": 39290
+     }
+    ]
    },
    "players": {
-    "rows": [],
-    "total": null
+    "rows": [
+     {
+      "place": 1,
+      "name": "Jacob",
+      "team": "Galactic Edge",
+      "side": null,
+      "score": 21245,
+      "sessions": 1
+     },
+     {
+      "place": 2,
+      "name": "Ethan",
+      "team": "Galactic Edge",
+      "side": null,
+      "score": 18045,
+      "sessions": 1
+     }
+    ],
+    "total": 2
    }
   },
   {
